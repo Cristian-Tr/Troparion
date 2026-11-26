@@ -22,7 +22,7 @@ window.dateLuna = {
     "02": {
         nume: "Sf. Mare Mc. Ioan cel Nou de la Suceava",
         tropar: "Viaţa ta pe pământ bine cârmuind, pătimitorule, cu milostenii şi cu neîncetate rugăciuni şi lacrimi şi iarăşi către pătimire bărbăteşte pornindu-te, necredinţa persienească ai mustrat. Drept aceea Bisericii te-ai făcut întărire şi creştinilor laudă, Sfinte Ioane pururea pomenite.",
-        condac: "Plutind pe luciul mării cu neguţătorie, de la răsărit către miazănoapte te-ai nevoit şi chemandu-te Dumnezeu pe tine, precum Matei vama şi tu neguţătoria lăsând, Aceluia ai urmat prin sângele Mc.ei, cu cele vremelnice răscumpărând cele netrecătoare, ai luat cunună de biruinţă.",
+        condac: "Plutind pe luciul mării cu neguţătorie, de la răsărit către miazănoapte te-ai nevoit şi chemandu-te Dumnezeu pe tine, precum Matei vama şi tu neguţătoria lăsând, Aceluia ai urmat prin sângele muceniciei, cu cele vremelnice răscumpărând cele netrecătoare, ai luat cunună de biruinţă.",
         culoare: "deepskyblue"
     },
 
@@ -50,9 +50,9 @@ window.dateLuna = {
     // 05 IUNIE: Sf. Sfințit Mc. Dorotei, Episcopul Tirului
     // ============================================================
     "05": {
-        nume: "Sfânta Cuvioasă Elisabeta de la Pasărea <br> <span style='color: white;'>Sf. Sfințit Mc. Dorotei, Episcopul Tirului</span>",
+        nume: "Sfânta Cuvioasă Elisabeta de la Pasărea <br> <span style='color: white;'>Sf. Sfințit Mucenic Dorotei, Episcopul Tirului</span>",
         tropar: "Şi părtaş obiceiurilor şi următor scaunelor apostolilor fiind, lucrare ai aflat, de Dumnezeu insuflate, spre suirea privirii la cele înalte. Pentru aceasta, cuvântul adevărului drept învăţând şi cu credinţa răbdând până la sânge Sfinţite Mucenice Dorotei, roagă-te lui Hristos Dumnezeu să mântuiască sufletele noastre.",
-        condac: "Cu învăţături ortodoxe, Sfinţite Mucenice Dorotei, propovăduind, dar dumnezeiesc sfânt pe tine însuţi te-ai adus Făcătorului, întâi în pustnicie cu cuviinţă vieţuind, a doua cu Mc.a tare pătimind; şi după lege ai luat răsplătirea biruinţei de la Hristos Dumnezeu.",
+        condac: "Cu învăţături ortodoxe, Sfinţite Mucenice Dorotei, propovăduind, dar dumnezeiesc sfânt pe tine însuţi te-ai adus Făcătorului, întâi în pustnicie cu cuviinţă vieţuind, a doua cu mucenicia tare pătimind; şi după lege ai luat răsplătirea biruinţei de la Hristos Dumnezeu.",
         culoare: "deepskyblue"
     },
 
@@ -77,7 +77,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 08 IUNIE: Aducerea moaștelor Sf.ui Mare Mc. Teodor Stratilat
+    // 08 IUNIE: Aducerea moaștelor Sfântului Mare Mc. Teodor Stratilat
     // ============================================================
     "08": {
         nume: "Sf. Mc. Nicandru și Marcian <br> <span style='color: white;'>Aducerea moaștelor Sf. Mare Mc. Teodor Stratilat</span>",
@@ -90,7 +90,7 @@ window.dateLuna = {
     // 09 IUNIE: Sf. Ier. Chiril, Arhiepiscopul Alexandriei
     // ============================================================
     "09": {
-        nume: "Sf. Ier. Chiril, Arh. Alexandriei <br> Sf. Mc. Tecla",
+        nume: "Sf. Ier. Chiril, Arhiepiscopul Alexandriei <br> Sf. Mc. Tecla",
         tropar: "Al ortodoxiei îndreptătorule, al bunei credințe învăţătorule şi al curăţiei, al lumii luminătorule, podoaba cuvioşilor cea de Dumnezeu insuflată, Chiril, înţelepte, cu învăţăturile tale pe toţi i-ai luminat. Alăută duhovnicească, roagă-te lui Hristos Dumnezeu ca să mântuiască sufletele noastre.",
         condac: "Ierarhilor prea mari ai Bisericii şi vitejilor apărători ai dreptei credinţe în Hristos, păziţi pe toţi cei ce cântă: mântuieşte, Îndurate, pe cei ce Te cinstesc pe Tine, cu credinţă.",
         culoare: "incolor"
@@ -102,7 +102,7 @@ window.dateLuna = {
     "10": {
         nume: "Sfinții Mc. Timotei, Alexandru și Antonina",
         tropar: "Mucenicii Tăi, Doamne, Timotei, Alexandru și Antonina, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Pomenirea cea vrednică de laudă a mucenicilor a strălucit, pe care credincioşii o săvârşim şi o lăudăm cu credinţă, întru cunoştinţă strigând: Tu eşti, Hristoase, întărirea Mc.lor.",
+        condac: "Pomenirea cea vrednică de laudă a mucenicilor a strălucit, pe care credincioşii o săvârşim şi o lăudăm cu credinţă, întru cunoştinţă strigând: Tu eşti, Hristoase, întărirea mucenicilor.",
         culoare: "incolor"
     },
 
@@ -110,7 +110,7 @@ window.dateLuna = {
     // 11 IUNIE: Sfinții Apostoli Bartolomeu și Barnaba
     // ============================================================
     "11": {
-        nume: "Sf. Apostoli Bartolomeu și Barnaba <br> Sf. Ier. Luca, Arh. Crimeei",
+        nume: "Sf. Apostoli Bartolomeu și Barnaba <br> Sf. Ier. Luca, Arhiepiscopul Crimeei",
         tropar: "Sfinţilor Apostoli Bartolomeu și Barnaba rugaţi pe milostivul Dumnezeu ca să dea iertare de greşeli sufletelor noastre.",
         condac: "Arătatu-te-ai mare soare Bisericii, cu strălucirile învăţăturilor şi ale înfricoşătoarelor minuni, la lumină povăţuind pe cei ce te cinstesc pe tine, Sfinte Bartolomeu, Apostole al Domnului.",
         culoare: "incolor"
@@ -171,7 +171,7 @@ window.dateLuna = {
     // ============================================================
     "17": {
         nume: "Sf. Mc. Manuil, Savel şi Ismail",
-        tropar: "Mc.i Tăi, Doamne, Manuil, Savel şi Ismail, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        tropar: "Mucenicii Tăi, Doamne, Manuil, Savel şi Ismail, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
         condac: "Cu credinţa lui Hristos fiind răniţi, preafericiţilor şi paharul Lui cu credinţă bând, închinăciunile perşilor şi îndrăzneala pe pământ aţi surpat, cei întocmai cu numărul Treimii, rugăciuni faceţi pentru noi toţi.",
         culoare: "incolor"
     },
@@ -237,7 +237,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 24 IUNIE: Nașterea Sf.ui Ioan Botezătorul (Sânzienele - Drăgaica)
+    // 24 IUNIE: Nașterea Sfântului Ioan Botezătorul (Sânzienele - Drăgaica)
     // ============================================================
     "24": {
         nume: "Nașterea Sf. Proroc Ioan Botezătorul (Sânzienele)",
@@ -281,7 +281,7 @@ window.dateLuna = {
     // ============================================================
     "28": {
         nume: "Aducerea moaștelor Sf. Mc. Doctori fără de arginți Chir și Ioan",
-        tropar: "Minunile sfinţilor Tăi Mc., zid nebiruit ne-ai dăruit nouă, Hristoase Dumnezeule; pentru rugăciunile lor, sfaturile păgânilor le risipeşte şi sceptrurile Împărăţiei le întăreşte, ca un bun şi iubitor de oameni.",
+        tropar: "Minunile sfinţilor Tăi Mucenici, zid nebiruit ne-ai dăruit nouă, Hristoase Dumnezeule; pentru rugăciunile lor, sfaturile păgânilor le risipeşte şi sceptrurile Împărăţiei le întăreşte, ca un bun şi iubitor de oameni.",
         condac: "Din harul cel dumnezeiesc dar de minuni luând, sfinţilor, faceţi minuni în lume, toate patimile noastre cu doctorie nevăzută, le tăiaţi, Sfinte Mucenice Chir, de Dumnezeu înţelepţite, împreună cu măritul Mucenic Ioan; că voi după adevăr sunteţi doctori dumnezeieşti.",
         culoare: "incolor"
     },

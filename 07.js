@@ -41,7 +41,7 @@ window.dateLuna = {
     // 04 IULIE: Sf. Ier. Andrei, Arhiepiscopul Cretei
     // ============================================================
     "04": {
-        nume: "Sf. Olimpiada din Fărcașa <br> <span style='color: white;'>Sf. Ier. Andrei, Arh. Cretei</span>",
+        nume: "Sf. Olimpiada din Fărcașa <br> <span style='color: white;'>Sf. Ier. Andrei, Arhiepiscopul Cretei</span>",
         tropar: "Al ortodoxiei îndreptătorule, al bunei credințe învăţătorule şi al curăţiei, al lumii luminătorule, podoaba cuvioșilor cea de Dumnezeu insuflată, Andrei, înţelepte, cu învăţăturile tale pe toţi i-ai luminat. Alăută duhovnicească, roagă-te lui Hristos Dumnezeu ca să mântuiască sufletele noastre.",
         condac: "Trâmbiţând luminat dumnezeieştile cântări, cele cu dulceaţă, te-ai arătat luminător prealuminat lumii, cu Lumina Treimii strălucind, Cuvioase Andrei. Pentru aceasta, toţi grăim către tine: nu înceta să te rogi pentru noi toţi.",
         culoare: "deepskyblue"
@@ -83,7 +83,7 @@ window.dateLuna = {
     "08": {
         nume: "Sf. Mc. Epictet și Astion",
         tropar: "Mucenicii Tăi, Doamne, Epictet și Astion, întru nevoințele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au și ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuiește sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Din cer aţi luat dumnezeiescul dar şi tuturor v-aţi făcut izvor de tămăduiri şi sfeşnice prealuminate în calea mântuirii. În dar aţi luat, în dar daţi-ne nouă, sfinţilor Mc. şi doctori fără de arginţi, tămăduind rănile cele trupeşti şi sufleteşti ale celor ce săvârşesc cu dragoste sfântă pomenirea voastră.",
+        condac: "Din cer aţi luat dumnezeiescul dar şi tuturor v-aţi făcut izvor de tămăduiri şi sfeşnice prealuminate în calea mântuirii. În dar aţi luat, în dar daţi-ne nouă, sfinţilor Mucenici şi doctori fără de arginţi, tămăduind rănile cele trupeşti şi sufleteşti ale celor ce săvârşesc cu dragoste sfântă pomenirea voastră.",
         culoare: "deepskyblue"
     },
 
@@ -103,7 +103,7 @@ window.dateLuna = {
     "10": {
         nume: "Sfinții 45 de Mc. din Nicopolea Armeniei",
         tropar: "Mc.i Tăi, Doamne, din Nicopolea Armeniei, întru nevoințele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au și ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuiește sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Multe chinuri aţi suferit pentru Hristos, Mc.lor, toată mulţimea zeilor cea idolească şi toată înşelăciunea învăţăturii celei rele aţi surpat, călcând acestea cu puterea lui Hristos. Iar pe noi, pe toţi, ne-aţi învăţat să cântăm cu credinţă: Aliluia.",
+        condac: "Multe chinuri aţi suferit pentru Hristos, mucenicilor, toată mulţimea zeilor cea idolească şi toată înşelăciunea învăţăturii celei rele aţi surpat, călcând acestea cu puterea lui Hristos. Iar pe noi, pe toţi, ne-aţi învăţat să cântăm cu credinţă: Aliluia.",
         culoare: "incolor"
     },
 
@@ -153,7 +153,7 @@ window.dateLuna = {
     "15": {
         nume: "Sf. Mc. Chiric și Iulita",
         tropar: "Mucenicii Tăi, Doamne, Chiric și Iulita, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "În braţe purtând muceniţa lui Hristos, Sf. Iulita pe Mucenicul Chiric, în privelişte ca o maică bucurându-se, a grăit: Tu eşti, Hristoase, lauda Mc.lor.",
+        condac: "În braţe purtând muceniţa lui Hristos, Sf. Iulita pe Mucenicul Chiric, în privelişte ca o maică bucurându-se, a grăit: Tu eşti, Hristoase, lauda mucenicilor.",
         culoare: "incolor"
     },
 
@@ -172,8 +172,8 @@ window.dateLuna = {
     // ============================================================
     "17": {
         nume: "Sf. Mare Mc. Marina",
-        tropar: "Pe purtătoarea de chinuri și fecioara Marina, care prin curăție sufletul și-a împodobit, lăudând-o să strigăm din adâncul sufletului: Mc. vrednică de laudă, cu rugăciunile tale izbăvește, pe toți cei ce te cinstesc, de foamete și de boală și de toată vătămarea vrăjmașului, ca să săvârșim cu laude dumnezeiești pomenirea ta.",
-        condac: "Cu frumuseţile fecioriei fiind împodobită, fecioară, cu cununi nestricăcioase te-ai încununat, Sfântă Muceniţă Marina; şi cu sângiuirile Mc.ei vopsindu-te şi cu minunile tămăduirilor luminându-te, muceniţă, ai luat cu bună credinţă plată de biruinţă pentru pătimirea ta.",
+        tropar: "Pe purtătoarea de chinuri și fecioara Marina, care prin curăție sufletul și-a împodobit, lăudând-o să strigăm din adâncul sufletului: Muceniță vrednică de laudă, cu rugăciunile tale izbăvește, pe toți cei ce te cinstesc, de foamete și de boală și de toată vătămarea vrăjmașului, ca să săvârșim cu laude dumnezeiești pomenirea ta.",
+        condac: "Cu frumuseţile fecioriei fiind împodobită, fecioară, cu cununi nestricăcioase te-ai încununat, Sfântă Muceniţă Marina; şi cu sângiuirile muceniciei vopsindu-te şi cu minunile tămăduirilor luminându-te, muceniţă, ai luat cu bună credinţă plată de biruinţă pentru pătimirea ta.",
         culoare: "incolor"
     },
 
@@ -228,7 +228,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 23 IULIE: Aducerea moaștelor Sf.ui Sfințit Mucenic Foca
+    // 23 IULIE: Aducerea moaștelor Sfântului Sfințit Mucenic Foca
     // ============================================================
     "23": {
         nume: "Aducerea moaștelor Sf. Sfințit Mc. Foca",

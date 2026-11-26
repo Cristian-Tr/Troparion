@@ -101,8 +101,8 @@ window.dateLuna = {
     // ============================================================
     "10": {
         nume: "Sf. Mc. Terentie, Pompei, African, Maxim, Macarie şi Dima",
-        tropar: "Mc.i Tăi, Doamne, Terentie, Pompei, African, Maxim, Macarie şi Dima, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Astăzi a sosit cinstita pomenire a Mc.lor, a Sf.ui Terentie celui Înţelept şi a însoţitorilor lui, veselind toate. Să ne adunăm dar cu căldură, ca să primim tămăduiri, că aceştia au primit de la Dumnezeu harul Sf.ui Duh, de a tămădui neputinţele sufletelor noastre.",
+        tropar: "Mucenicii Tăi, Doamne, Terentie, Pompei, African, Maxim, Macarie şi Dima, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        condac: "Astăzi a sosit cinstita pomenire a mucenicilor, a Sfântului Terentie celui Înţelept şi a însoţitorilor lui, veselind toate. Să ne adunăm dar cu căldură, ca să primim tămăduiri, că aceştia au primit de la Dumnezeu harul Sfântului Duh, de a tămădui neputinţele sufletelor noastre.",
         culoare: "incolor"
     },
 
@@ -131,8 +131,8 @@ window.dateLuna = {
     // ============================================================
     "13": {
         nume: "Sf. Mc. Sava de la Buzău <br> Sf. Cuv. Filofteia de la Pasărea",
-        tropar: "Purtătorule de chinuri Sfinte Mc. Sava, cel ce în apă ai fost omorât de către goţii păgâni, roagă pe Milostivul Dumnezeu ca să dea iertare de greşeli sufletelor noastre.",
-        condac: "Pe măritul mărturisitor al adevărului, pe viteazul pătimitor și Mc. vestit, pe Sava să-l lăudăm cu glasuri de cântări, că roagă neîncetat pe Milostivul Dumnezeu pentru cei ce se află în nevoi, și scoate din primejdii pe cei ce vin cu umilință, și ocrotește de vrăjmași pe cei ce-l cinstesc pe el.",
+        tropar: "Purtătorule de chinuri Sfinte Mucenic Sava, cel ce în apă ai fost omorât de către goţii păgâni, roagă pe Milostivul Dumnezeu ca să dea iertare de greşeli sufletelor noastre.",
+        condac: "Pe măritul mărturisitor al adevărului, pe viteazul pătimitor și mucenic vestit, pe Sava să-l lăudăm cu glasuri de cântări, că roagă neîncetat pe Milostivul Dumnezeu pentru cei ce se află în nevoi, și scoate din primejdii pe cei ce vin cu umilință, și ocrotește de vrăjmași pe cei ce-l cinstesc pe el.",
         culoare: "deepskyblue"
     },
 
@@ -177,7 +177,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 18 APRILIE: Sf. Cuv. Ioan, ucenicul Sf.ui Grigorie Decapolitul
+    // 18 APRILIE: Sf. Cuv. Ioan, ucenicul Sfântului Grigorie Decapolitul
     // ============================================================
     "18": {
         nume: "Sf. Cuv. Ioan, ucenicul Sf. Grigorie Decapolitul",
@@ -211,8 +211,8 @@ window.dateLuna = {
     // ============================================================
     "21": {
         nume: "Sf. Sfinţit Mc. Ianuarie, Episcop de Benevent",
-        tropar: "Dumnezeul părinţilor noştri Care faci pururea cu noi după blândeţile Tale, nu îndepărta mila Ta de la noi; ci, pentru rugăciunile Sf. Mc. Ianuarie, în pace îndreptează viaţa noastră.",
-        condac: "Cu ungerea preoţiei şi cu sângele Mc.ei v-aţi împodobit, Măriţilor Mc. Ianuarie şi Teodor şi întru cele de sus locuind, pretutindenea străluciţi. Căutaţi spre noi, cei ce am venit în Biserica voastră şi într-însa neîncetat strigăm: păziţi-ne pe noi pe toţi, rugând pe Dumnezeu Cel Iubitor de oameni.",
+        tropar: "Dumnezeul părinţilor noştri Care faci pururea cu noi după blândeţile Tale, nu îndepărta mila Ta de la noi; ci, pentru rugăciunile Sf. Mucenic Ianuarie, în pace îndreptează viaţa noastră.",
+        condac: "Cu ungerea preoţiei şi cu sângele muceniciei v-aţi împodobit, Măriţilor Mucenici Ianuarie şi Teodor şi întru cele de sus locuind, pretutindenea străluciţi. Căutaţi spre noi, cei ce am venit în Biserica voastră şi într-însa neîncetat strigăm: păziţi-ne pe noi pe toţi, rugând pe Dumnezeu Cel Iubitor de oameni.",
         culoare: "incolor"
     },
 
@@ -282,7 +282,7 @@ window.dateLuna = {
     "28": {
         nume: "Sf. Mc. Maxim, Cvintilian și Dadas <br> <span style='color: white;'>Sf. Apostoli Iason şi Sosipatru</span>",
         tropar: "Sfinţilor Apostoli rugaţi pe Milostivul Dumnezeu, ca să dea iertare de greşeli sufletelor noastre.",
-        condac: "Luminându-vă cu dogmele Apostolului Pavel, v-aţi făcut luminători lumii, de trei ori fericiţilor, că pururea luminaţi lumea cu minuni, Sfinte Apostole Iason, izvorul tămăduirilor şi Sfinte Apostole Sosipatru, lauda Mc.lor lui Hristos, Apostoli de Dumnezeu purtători, ocrotitori ai celor din nevoi, rugaţi-vă lui Dumnezeu să mântuiască sufletele noastre.",
+        condac: "Luminându-vă cu dogmele Apostolului Pavel, v-aţi făcut luminători lumii, de trei ori fericiţilor, că pururea luminaţi lumea cu minuni, Sfinte Apostole Iason, izvorul tămăduirilor şi Sfinte Apostole Sosipatru, lauda mucenicilor lui Hristos, Apostoli de Dumnezeu purtători, ocrotitori ai celor din nevoi, rugaţi-vă lui Dumnezeu să mântuiască sufletele noastre.",
         culoare: "deepskyblue"
     },
 
@@ -297,7 +297,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 30 APRILIE: Sf. Apostol Iacob, fratele Sf.ui Apostol Ioan Evanghelistul
+    // 30 APRILIE: Sf. Apostol Iacob, fratele Sfântului Apostol Ioan Evanghelistul
     // ============================================================
     "30": {
         nume: "Sf. Apostol Iacob, fratele Sf. Apostol Ioan <br> Sf. Ier. Ignatie Briancianinov",

@@ -7,43 +7,46 @@ window.dateCitate = [
                           Aceasta este marea şi întâia poruncă. Iar a doua, asemenea acesteia, este: «Să iubeşti pe aproapele tău ca pe tine însuţi».
                           În aceste două porunci se cuprind toată Legea şi prorocii. (Matei 22,35)
 
-                          Eu însă vă spun vouă: Să nu vă jurați nicidecum, nici pe cer, fiindcă este tronul lui Dumnezeu, nici pe pământ, fiindcă este așternut al picioarelor Lui, nici pe Ierusalim, fiindcă este cetate a marelui Împărat, nici pe capul tău să nu te juri, fiindcă nu poți să faci un fir de păr alb sau negru.
+                          Să nu vă jurați nicidecum, nici pe cer, fiindcă este tronul lui Dumnezeu, nici pe pământ, fiindcă este așternut al picioarelor Lui, nici pe Ierusalim, fiindcă este cetate a marelui Împărat, nici pe capul tău să nu te juri, fiindcă nu poți să faci un fir de păr alb sau negru.
                           Ci cuvântul vostru să fie: Ceea ce este da, da; și ceea ce este nu, nu; iar ce e mai mult decât acestea, este de la cel viclean. (Matei 5,33)
 
                           Nu vă adunaţi comori pe pământ, unde molia şi rugina le strică şi unde furii le sapă şi le fură.
                           Ci adunaţi-vă comori în cer, unde nici molia, nici rugina nu le strică, unde furii nu le sapă şi nu le fură.
-                          Căci unde este comoara ta, acolo va fi şi inima ta. (Matei 6:19)
+                          Căci unde este comoara ta, acolo va fi şi inima ta. (Matei 6, 19)
 
-                          Tu, însă, când faci milostenie, să nu știe stânga ta ce face dreapta ta, ca milostenia ta să fie într-ascuns, iar Tatăl tău, Care vede în ascuns, îți va răsplăti ție.
-                          Tu însă, când te rogi, intră în cămara ta și, închizând ușa, roagă-te Tatălui tău, Care este în ascuns, și Tatăl tău, Care vede în ascuns, îți va răsplăti ție. (Matei 6, 3)   
+                          Tu, însă, când faci milostenie, să nu știe stânga ta ce face dreapta ta, ca milostenia ta să fie într-ascuns, iar Tatăl tău, Care vede în ascuns, îți va răsplăti ție. (Matei 6, 3)
 
-                          Nu judecați, ca să nu fiți judecați; căci cu judecata cu care judecați veți fi judecați, și cu măsura cu care măsurați vi se va măsura. De ce vezi paiul din ochiul fratelui tău, iar bârna din ochiul tău nu o iei în seamă? Sau cum vei zice fratelui tău: Lasă să scot paiul din ochiul tău și, iată, bârna este în ochiul tău? Fățarnice, scoate întâi bârna din ochiul tău și atunci vei vedea să scoți paiul din ochiul fratelui tău.
-                          Nu dați cele sfinte câinilor, nici nu puneți mărgăritarele voastre înaintea porcilor, ca nu cumva să le calce în picioarele și, întorcându-se, să vă sfâșie pe voi. Cereți și vi se va da; căutați și veți afla; bateți și vi se va deschide.
-                          Că oricine cere ia, cel care caută află și celui care bate i se va deschide. (Matei 7, 1-8)
+                          Tu însă, când te rogi, intră în cămara ta și, închizând ușa, roagă-te Tatălui tău, Care este în ascuns, și Tatăl tău, Care vede în ascuns, îți va răsplăti ție. (Matei 6, 5)   
 
-                          Celui care cere de la tine, dă-i; și pe cel ce voiește să se împrumute de la tine, nu întoarce fața ta. Ați auzit că s-a zis: «Să iubești pe aproapele tău și să urăști pe vrăjmașul tău».
-                          Iar Eu vă zic vouă: Iubiți pe vrăjmașii voștri, binecuvântați pe cei ce vă blestemă, faceți bine celor ce vă urăsc și rugați-vă pentru cei ce vă vatămă și vă prigonesc, ca să fiți fiii
-                          Tatălui vostru Celui din ceruri, că El face să răsară soarele peste cei răi și peste cei buni și trimite ploaie peste cei drepți și peste cei nedrepți. Căci, dacă iubiți pe cei ce vă iubesc, ce răsplată veți avea? (Matei 5, 42-48)  
+                          Nu judecați, ca să nu fiți judecați; căci cu judecata cu care judecați veți fi judecați, și cu măsura cu care măsurați vi se va măsura. (Matei 7, 1)
+                          
+                          De ce vezi paiul din ochiul fratelui tău, iar bârna din ochiul tău nu o iei în seamă? (Matei 7, 3)
+                          
+                          Nu dați cele sfinte câinilor, nici nu puneți mărgăritarele voastre înaintea porcilor, ca nu cumva să le calce în picioarele și, întorcându-se, să vă sfâșie pe voi. (Matei 7, 6)
+                          
+                          Cereți și vi se va da; căutați și veți afla; bateți și vi se va deschide. Că oricine cere ia, cel care caută află și celui care bate i se va deschide. (Matei 7, 7-8)
+
+                          Celui care cere de la tine, dă-i; și pe cel ce voiește să se împrumute de la tine, nu întoarce fața ta. (Matei 5, 42)
+                          
+                          Iubiți pe vrăjmașii voștri, binecuvântați pe cei ce vă blestemă, faceți bine celor ce vă urăsc și rugați-vă pentru cei ce vă vatămă și vă prigonesc, ca să fiți fiii
+                          Tatălui vostru Celui din ceruri, că El face să răsară soarele peste cei răi și peste cei buni și trimite ploaie peste cei drepți și peste cei nedrepți. Căci, dacă iubiți pe cei ce vă iubesc, ce răsplată veți avea? (Matei 5, 44-48)  
 
                           Cel ce iubește pe tată ori pe mamă mai mult decât pe Mine nu este vrednic de Mine; cel ce iubește pe fiu, ori pe fiică mai mult decât pe Mine nu este vrednic de Mine, și cel ce nu-și ia crucea și nu-Mi urmează Mie nu este vrednic de Mine. (Matei 10, 37)
                           
                           Vă spun că pentru orice cuvânt deșert pe care-l vor rosti, oamenii vor da socoteală în ziua judecății. Căci din cuvintele tale vei fi găsit drept și din cuvintele tale vei fi osândit. (Matei 12. 36-37)   
 
                           Oricine se mânie pe fratele său, vrednic va fi de osândă; și cine va zice fratelui său:
-                          Netrebnicule! vrednic va fi de judecata soborului; iar cine va zice: Nebunule! vrednic va fi de gheena focului.
-                          Deci, dacă îți vei aduce darul tău la altar și acolo îți vei aduce aminte că fratele tău are ceva împotriva ta, lasă darul tău acolo, înaintea altarului, și mergi întâi și împacă-te cu fratele tău și apoi, venind, adu darul tău. (Matei 5, 22-23)   
-
-                          Eu însă vă spun vouă: Că oricine se uită la femeie, poftind-o, a şi săvârşit adulter cu ea în inima lui. (Matei 5, 28)
+                          Netrebnicule! vrednic va fi de judecata soborului; iar cine va zice: Nebunule! vrednic va fi de gheena focului. (Matei 5, 22)
+                         
 `
     },
     {
         subjectName: "Evanghelia de la Marcu",
         citat: `Învățături din Evanghelia de la Marcu
 
-                          «Să iubești pe Domnul Dumnezeul tău din toată inima ta, din tot sufletul tău, din tot cugetul tău și din toată puterea ta». Aceasta este cea dintâi poruncă. Iar a doua e aceasta: «Să iubești pe aproapele tău ca pe tine însuți». Mai mare decât acestea nu este altă poruncă. (Marcu 12,30)     
+                          Să iubești pe Domnul Dumnezeul tău din toată inima ta, din tot sufletul tău, din tot cugetul tău și din toată puterea ta. Aceasta este cea dintâi poruncă. Iar a doua e aceasta: Să iubești pe aproapele tău ca pe tine însuți. Mai mare decât acestea nu este altă poruncă. (Marcu 12,30)     
 
-                          Zis-a Domnul: Oricine voiește să vină după Mine, să se lepede de sine, să-și ia crucea și să-Mi urmeze Mie. Căci cine va voi să-și scape viața și-o va pierde, iar cine își va pierde viața sa pentru Mine și pentru Evanghelie, acela și-o va mântui. Căci ce-i folosește omului să câștige lumea întreagă, dacă-și pierde sufletul? Sau ce ar putea să dea omul în schimb pentru sufletul său?
-                          Căci de cel ce se va rușina de Mine și de cuvintele Mele în neamul acesta desfrânat și păcătos, și Fiul Omului Se va rușina de el când va veni întru slava Tatălui Său, cu sfinții îngeri. (Marcu 8, 34-38) 
+                          Oricine voiește să vină după Mine, să se lepede de sine, să-și ia crucea și să-Mi urmeze Mie. (Marcu 8, 34) 
 
                           Cel ce va crede şi se va boteza se va mântui; iar cel ce nu va crede se va osândi. (Marcu 16, 16)
                           
@@ -58,11 +61,9 @@ window.dateCitate = [
                           
                           Pentru ce Mă chemați: Doamne, Doamne, și nu faceți ce vă spun? Oricine vine la Mine și aude cuvintele Mele și le face, vă voi arăta cu cine se aseamănă: Asemenea este unui om care, zidindu-și casă, a săpat, a adâncit și i-a pus temelia pe piatră; și, venind apele mari și puhoiul izbind în casa aceea, n-a putut s-o clintească, fiindcă era bine clădită pe piatră. Iar cel ce aude, dar nu face, este asemenea omului care și-a zidit casa pe pământ, fără temelie, și, izbind în ea puhoiul de ape, îndată a căzut și prăbușirea acelei case a fost mare. (Luca 6, 46-49)
                           
-                          Cel ce nu este cu Mine este împotriva Mea; şi cel ce nu adună cu Mine risipeşte. (Luca 11, 23)      
-
-                          ... fericiţi sunt cei ce ascultă cuvântul lui Dumnezeu şi-l păzesc. (Luca 11, 28)
+                          Cel ce nu este cu Mine este împotriva Mea; şi cel ce nu adună cu Mine risipeşte. (Luca 11, 23) 
                           
-                          Şi zic vouă: Oricine va mărturisi pentru Mine înaintea oamenilor, şi Fiul Omului va mărturisi pentru  el înaintea îngerilor lui Dumnezeu. Iar cel ce se va lepăda de Mine înaintea oamenilor, lepădat va fi înaintea îngerilor lui Dumnezeu. Oricui va spune vreun cuvânt împotriva Fiului Omului, i se va ierta; dar celui ce va huli împotriva Duhului Sfânt, nu i se va ierta. (Luca 12, 8-10)      
+                          Oricine va mărturisi pentru Mine înaintea oamenilor, şi Fiul Omului va mărturisi pentru  el înaintea îngerilor lui Dumnezeu. Iar cel ce se va lepăda de Mine înaintea oamenilor, lepădat va fi înaintea îngerilor lui Dumnezeu. Oricui va spune vreun cuvânt împotriva Fiului Omului, i se va ierta; dar celui ce va huli împotriva Duhului Sfânt, nu i se va ierta. (Luca 12, 8-10)      
 
 `
     },
@@ -70,17 +71,17 @@ window.dateCitate = [
         subjectName: "Evanghelia de la Ioan",
         citat: `Învățături din Evanghelia de la Ioan
 
-                          Zis-a Domnul către ucenicii Săi: Căci Dumnezeu așa a iubit lumea, încât pe Fiul Său Cel Unul-Născut L-a dat ca oricine crede în El să nu piară, ci să aibă viață veșnică. Căci n-a trimis Dumnezeu pe Fiul Său în lume ca să judece lumea, ci ca să se mântuiască, prin El, lumea. (Ioan 3, 16-17)
+                          Dumnezeu așa a iubit lumea, încât pe Fiul Său Cel Unul-Născut L-a dat ca oricine crede în El să nu piară, ci să aibă viață veșnică. (Ioan 3, 16)
 
-                          Tatăl iubeşte pe Fiul şi toate le-a dat în mâna Lui. Cel ce crede în Fiul are viaţă veşnică, iar cel ce nu ascultă de Fiul nu va vedea viaţa, ci mânia lui Dumnezeu rămâne peste el. (Ioan 3, 35-26)  
+                          Cel ce crede în Fiul are viaţă veşnică, iar cel ce nu ascultă de Fiul nu va vedea viaţa, ci mânia lui Dumnezeu rămâne peste el. (Ioan 3, 36)  
 
-                          Zis-a Domnul către iudeii care crezuseră într-Însul: Eu sunt Pâinea vieții; cel ce vine la Mine nu va flămânzi și cel ce crede în Mine nu va înseta niciodată. (Ioan 6, 35)
+                          Eu sunt Pâinea vieții; cel ce vine la Mine nu va flămânzi și cel ce crede în Mine nu va înseta niciodată. (Ioan 6, 35)
                           
-                          Eu sunt învierea și Viața; cel ce crede în Mine, chiar dacă va muri, va trăi. Și oricine trăiește și crede în Mine nu va muri în veac. (Ioan Cap. 11)    
+                          Eu sunt învierea și Viața; cel ce crede în Mine, chiar dacă va muri, va trăi. Și oricine trăiește și crede în Mine nu va muri în veac. (Ioan 11, 25)    
 
                           De Mă iubiţi, păziţi poruncile Mele. (Ioan 14, 15)   
 
-                          Aceasta vă poruncesc: Să vă iubiţi unul pe altul. Dacă vă urăşte pe voi lumea, să ştiţi că pe Mine mai înainte decât pe voi M-a urât. (Ioan 15, 17-18)
+                          Să vă iubiţi unul pe altul. Dacă vă urăşte pe voi lumea, să ştiţi că pe Mine mai înainte decât pe voi M-a urât. (Ioan 15, 17-18)
 `
     },
     {
@@ -104,8 +105,8 @@ window.dateCitate = [
                           Nu ține lângă tine prieteni care îndrăgesc mai mult masa ta decât prietenia ta!                       
 
                           Când facem fapte bune, Îl avem pe Dumnezeu datornic pentru aceste fapte bune; dar când nici nu mai ținem cont că am făcut vreo faptă bună, atunci Dumnezeu ne este și mai dator pentru starea noastră sufletească decât pentru faptele noastre bune.
-                          Deci starea sufletească cântărește înaintea lui Dumnezeu mai mult ca faptele bune pe care le-am săvârșit.
-                          Dacă nu avem o astfel de stare sufletească, atunci nici faptele bune nu sunt mari înaintea lui Dumnezeu.
+                          
+                          Starea sufletească cântărește înaintea lui Dumnezeu mai mult ca faptele bune pe care le-am săvârșit. Dacă nu avem o astfel de stare sufletească, atunci nici faptele bune nu sunt mari înaintea lui Dumnezeu.
                         
                           Acela-i mai strălucit care ajunge bun fără să aibă strămoși străluciți.
                           
@@ -133,8 +134,7 @@ window.dateCitate = [
 
                           Să nu ne mândrim cu copii noștri buni, dacă nu avem și noi virtutea lor, nici cu părinții noștri vrednici dacă nu ave, și noi purtarea lor!                    
 
-                          Nu este o mai mare nebunie decât nebunia celui robit de avuții.
-                          Pare că stăpânește dar este stăpânit; pare că e domn dar e rob!
+                          Nu este o mai mare nebunie decât nebunia celui robit de avuții. Pare că stăpânește dar este stăpânit; pare că e domn dar e rob!
 
                           Nimic nu-i mai plăcut decât o conștiință bună și o nădejde tare!
                         
@@ -159,8 +159,8 @@ window.dateCitate = [
                           Nu-s de nici un folos banii când sufletul e sărac; și nu-i nici o pagubă sărăcia când sufletul e bogat.                        
 
                           Hristos nu Se rușinează să intre într-o casă, dacă în ea locuiește un om virtuos chiar dacă aceasta este sărăcăcioasă.
-                          Iar casa care primește pe Stăpânul universului e mai strălucită decât palatele împărătești.
-                          Nu am spus aceaste cuvinte despre bogații care câștigă averile lor în mod cinstit și le întrebuințează cum trebuie, ci de bogații lacomi și zgârciți.
+                          
+                          Casa care primește pe Stăpânul universului e mai strălucită decât palatele împărătești.
 
                           Cum vei putea săruta și cuprinde picioarele lui Hristos când ești împopoțonată? Hristos își întoarce fața de la aceste podoabe!
                           
@@ -204,9 +204,7 @@ window.dateCitate = [
                                                    
                           Ce va spune cineva despre amuletele și despre brățările pe care i le agață de mâna copilului, și de ața roșie, și de celelalte lucruri care sunt pline de multă nesăbuință, în timp ce nu trebuie să așeze nimic altceva în jurul copilului decît crucea, ca să-l ocrotească?                       
 
-                          Să fii cu toți politicos, dulce la vorbă, blând, primitor. Despre nici un om să nu-ți scape vreun cuvânt urât. În felul acesta toți te vor iubi.
-                          Dar și în ziua Judecății Domnului te va afla curat și nepătat.
-                          Căci dacă vom da socoteală pentru orice cuvânt de prisos, cu atât mai mult vom răspunde pentru vorbele noastre de rău.                      
+                          Dacă vom da socoteală pentru orice cuvânt de prisos, cu atât mai mult vom răspunde pentru vorbele noastre de rău.                      
 
                           Dacă vezi un sărac, nu îndemna pe altul să-l miluiască, căci e ca și cum ai găsi un bulgăre de aur și ai zice altuia: Ia-l tu!                   
 
@@ -237,8 +235,6 @@ window.dateCitate = [
                           Copiii evlavioși sunt cea mai mare mângâiere pentru părinții evlavioși: sunt cea mai bună împodobire a părinților vii și cel mai bun monument al părinților morți.
                           
                           Omul nu poate fi cu desăvârșire liber de patimi; dar le poate stăpâni.
-                          
-                          Nu-l invidiați pe cel bogat pentru averea sa, pe cel puternic pentru demnitatea sa și nici pe cel înțelept pentru știința sa, căci toate acestea sunt mijloace de a dobândi virtuțile doar pentru cei care le întrebuințează bine, dar fericirea nu stă în ele însele.
                           
                           Fericit este acela care nu gândește răul.                    
 
@@ -281,15 +277,13 @@ window.dateCitate = [
                           Hrana binelui vine din înfrânare, pâinea ei o formează înțelepciunea, plăcerea ei nu izvorăște din plăcerile trupului.
                           
                           Nu se poate câștiga binele mai înalt dacă nu nimicim în noi dorul după plăceri pământești fără valoare.
-                          Dacă stăm să le căutăm doar pe acestea, pierdem pe cele care sunt mai de preț și dimpotrivă, lepădarea de ele ne va aduce aflarea bunătăților celor mai desăvârșite.                         
-
-                          Dacă eu nu-mi dau consimțământul de bună voie, răul nu poate prinde rădăcină în sufletul meu.                       
+                          
+                          Dacă eu nu-mi dau consimțământul de bună voie, răul nu poate prinde rădăcină în sufletul meu.
 
                           Cât timp lumina e de față, întunericul nu poate fi prezent. Tot așa nici răul nu poate prinde rădăcină de la sine, în ființa noastră, atâta vreme cât trăiește acolo binele.                         
 
                           Pricina relelor de care suferim azi nu poate fi Dumnezeu, care ne-a înzestrat cu o fire liberă și neîngrădită, ci prostia noastră de a alege răul în locul binelui.                       
 
-                          Pentru ce-i ce-și rânduiesc viața după legile virtuții liber acceptate, Dumnezeu a făcăgăduit a răsplată fericirea de a se bucura de bunurile dumnezeiești, dar nesupunând firea omenească bunului Său plac prin forță sau prin silă, târându-l spre bine fără voia lui, ca pe un obiect neînsuflețit.
 `
     },
     {
@@ -303,8 +297,6 @@ window.dateCitate = [
                           Dacă păstrăm pentru noi înșine ceva de care nu avem nevoie devenim nemilostivi.                        
 
                           Mândria este însoțită de nepăsare și de lipsa de dragoste față de ceilalți.
-                          
-                          În vremea postului și a rugăciunii să iertăm dacă avem ceva împotriva altcuiva, să ne înțelegem mai bine unul cu celălalt, să gândim numai cele bune. Astfel postul nostru va fi desăvârșit și cererile noastre vor fi bineprimite.
                           
                           Postul și înfrânarea adorm zburdările trupului, se smerește omul cel din afară și se reînnoiește cel dinlăuntru.                      
 

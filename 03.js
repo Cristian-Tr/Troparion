@@ -32,7 +32,7 @@ window.dateLuna = {
     "03": {
         nume: "Sf. Mc. Eutropie, Cleonic şi Vasilisc",
         tropar: "Mucenicii Tăi, Doamne, Eutropie, Cleonic şi Vasilisc, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Luminători luminoşi v-aţi arătat, Dumnezeieşti Mc., cei trei la număr şi cu strălu­cirile minunilor voastre, lumi­naţi toată zidirea, alungând pu­rurea noaptea cea adâncă a ne­putinţelor şi rugându-vă lui Hristos Dumnezeu să ne dăru­iască nouă mare milă.",
+        condac: "Luminători luminoşi v-aţi arătat, Dumnezeieşti mucenici, cei trei la număr şi cu strălu­cirile minunilor voastre, lumi­naţi toată zidirea, alungând pu­rurea noaptea cea adâncă a ne­putinţelor şi rugându-vă lui Hristos Dumnezeu să ne dăru­iască nouă mare milă.",
         culoare: "incolor"
     },
 
@@ -70,9 +70,9 @@ window.dateLuna = {
     // 07 MARTIE: Sf. Sfințit Mc. Efrem, Episcopul Tomisului
     // ============================================================
     "07": {
-        nume: "Sf. Sfințit Mc. Efrem, Episcopul Tomisului",
-        tropar: "Dumnezeul părinţilor noştri Care faci pururea cu noi după blândeţile Tale, nu îndepărta mila Ta de la noi; ci, pentru rugăciunile Sf.ui Sfințit Mc. Efrem, în pace îndreptează viaţa noastră.",
-        condac: "Astăzi este ziua cea purtă­toare de lumină a păstorilor care în chip luminat au slujit lui Dumnezeu în Cherson. Şi lăudând prăznuirea voastră ca a unora ce aţi pătimit pentru Hristos, sfinţiţilor Mc., rugaţi pe Hristos, Păstorul Cel Mare, ca să ne numere şi pe noi printre oile ce stau de-a dreap­ta şi să cântăm vouă: bucura-ţi-vă, sfinţiţi părinţi, cei ce v-aţi vărsat sângele vostru pentru Hristos.",
+        nume: "Sf. Sfințit Mc. Efrem, Episcopul Tomisului, Vasilevs, Evghenie, Agatodor, Capiton, Elpidie şi Eterie, Episcopi din Cherson",
+        tropar: "Dumnezeul părinţilor noştri Care faci pururea cu noi după blândeţile Tale, nu îndepărta mila Ta de la noi; ci, pentru rugăciunile lor, în pace îndreptează viaţa noastră.",
+        condac: "Astăzi este ziua cea purtă­toare de lumină a păstorilor care în chip luminat au slujit lui Dumnezeu în Cherson. Şi lăudând prăznuirea voastră ca a unora ce aţi pătimit pentru Hristos, sfinţiţilor mucenici, rugaţi pe Hristos, Păstorul Cel Mare, ca să ne numere şi pe noi printre oile ce stau de-a dreap­ta şi să cântăm vouă: bucura-ţi-vă, sfinţiţi părinţi, cei ce v-aţi vărsat sângele vostru pentru Hristos.",
         culoare: "deepskyblue"
     },
 
@@ -92,7 +92,7 @@ window.dateLuna = {
     "09": {
         nume: "Sfinții 40 de Mc. din Sevastia",
         tropar: "Pentru durerile Sfinților care pentru Tine au pătimit, fii milostiv, Doamne, și toate durerile noastre le vindecă, Iubito­rule de oameni, rugămu-ne Ție.",
-        condac: "Toată oştirea lumii pără­sind-o, de Stăpânul Cel din ce­ruri v-aţi lipit, purtătorilor de biruinţă ai Domnului, sfinţilor patruzeci de Mc.. Că, prin foc şi prin apă trecând, fericiţilor, după vrednicie aţi primit mărire din ceruri şi mulţime de cununi.",
+        condac: "Toată oştirea lumii pără­sind-o, de Stăpânul Cel din ce­ruri v-aţi lipit, purtătorilor de biruinţă ai Domnului, sfinţilor patruzeci de mucenici. Că, prin foc şi prin apă trecând, fericiţilor, după vrednicie aţi primit mărire din ceruri şi mulţime de cununi.",
         culoare: "gray"
     },
 
@@ -102,7 +102,7 @@ window.dateLuna = {
     "10": {
         nume: "Sf. Mc. Codrat, Ciprian şi Dionisie",
         tropar: "Mucenicii Tăi, Doamne, Codrat, Ciprian şi Dionisie, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Mărirea cea de şase ori numă­rată a Mc.lor lui Hristos să o lăudăm noi credincioşii, cu cântări: pe Sf. Mc. Codrat şi pe Ciprian, pe Anecton şi pe Crescent, pe Pavel şi pe Dionisie. Că aceştia s-au nevoit până la tăiere şi moarte şi primind cununile nestricăciunii, se roagă pentru sufletele noastre.",
+        condac: "Mărirea cea de şase ori numă­rată a mucenicilor lui Hristos să o lăudăm noi credincioşii, cu cântări: pe Sf. Mucenic Codrat şi pe Ciprian, pe Anecton şi pe Crescent, pe Pavel şi pe Dionisie. Că aceştia s-au nevoit până la tăiere şi moarte şi primind cununile nestricăciunii, se roagă pentru sufletele noastre.",
         culoare: "incolor"
     },
 
@@ -127,7 +127,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 13 MARTIE: Aducerea moaștelor Sf.ui Ier. Nichifor, Patriarh la Constantinopol
+    // 13 MARTIE: Aducerea moaștelor Sfântului Ier. Nichifor, Patriarh la Constantinopol
     // ============================================================
     "13": {
         nume: "Aducerea moaștelor Sf. Ier. Nichifor, Patriarhul Constantinopolului",
@@ -152,7 +152,7 @@ window.dateLuna = {
     "15": {
         nume: "Sf. Mc. Agapie, Plisie şi Timolau",
         tropar: "Mucenicii Tăi, Doamne, Agapie, Plisie şi Timolau, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Ceată cea cu numărul de şapte a sfinţilor Mc., tare aţi pătimit pentru PreaSf. Treime Cea Dumnezeiască şi cu harul aţi pierdut mulţimile vrăjmaşilor celor de gând şi v-aţi împreu­nat, prin Duhul, cu mulţimea Puterilor celor Cereşti. Cu ale voastre rugăciuni să Se milostivească spre noi Iubitorul de oameni.",
+        condac: "Ceată cea cu numărul de şapte a sfinţilor mucenici, tare aţi pătimit pentru PreaSfânta Treime Cea Dumnezeiască şi cu harul aţi pierdut mulţimile vrăjmaşilor celor de gând şi v-aţi împreu­nat, prin Duhul, cu mulţimea Puterilor celor Cereşti. Cu ale voastre rugăciuni să Se milostivească spre noi Iubitorul de oameni.",
         culoare: "incolor"
     },
 
@@ -180,7 +180,7 @@ window.dateLuna = {
     // 18 MARTIE: Sf. Ier. Chiril, Arhiepiscopul Ierusalimului
     // ============================================================
     "18": {
-        nume: "Sf. Ier. Chiril, Arh. Ierusalimului <br> Sf. Ier. Nicolae Velimirovici, Episcopul Ohridei și Jicei",
+        nume: "Sf. Ier. Chiril, Arhiepiscopul Ierusalimului <br> Sf. Ier. Nicolae Velimirovici, Episcopul Ohridei și Jicei",
         tropar: "Îndreptător credinţei şi chip blândeţelor, învăţător înfrânârii te-a arătat pe tine, turmei tale, adevărul lucrurilor. Pentru aceasta ai dobândit cu smerenia cele înalte şi cu sărăcia cele bogate; Părinte Ierarhe Chiril, roagă pe Hristos Dumnezeu să mântuiască sufletele noastre.",
         condac: "Tunet Dumnezeiesc, trâmbiţă duhovnicească, săditorule al dreptei credinţe şi stârpitorule al eresurilor, plăcutule al Preasfintei Treimii, arhiereule mare, Sfinte Chiril, cu înge­rii împreună stând înainte, ne­încetat roagă-te pentru noi toţi.",
         culoare: "incolor"
@@ -197,12 +197,12 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 20 MARTIE: Sfinții Cuvioși Mc. din Mănăstirea Sf.ui Sava cel Sfințit
+    // 20 MARTIE: Sfinții Cuvioși Mc. din Mănăstirea Sfântului Sava cel Sfințit
     // ============================================================
     "20": {
         nume: "Sf. Mc. din Mănăstirea Sf. Sava cel Sfințit",
         tropar: "Mucenicii Tăi, Doamne, din Mănăstirea Sfântului Cuvios Sava cel Sfințit, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Îndulcirea celor pământeşti şi stricăcioase cu adevărat urând, preafericiţilor şi luând asupra voastră viaţa cea sihăstrească, aţi lepădat cele preafrumoase ale lumii şi hrana cea vremel­nică, pentru care v-aţi învred­nicit Împărăţiei celei Cereşti, veselindu-vă împreună cu cete­le Mc.lor şi ale pustnicilor. Pentru aceasta, cinstind pome­nirea voastră, cu osârdie stri­găm către voi: izbăviţi-ne pe noi din nevoi, părinţilor.",
+        condac: "Îndulcirea celor pământeşti şi stricăcioase cu adevărat urând, preafericiţilor şi luând asupra voastră viaţa cea sihăstrească, aţi lepădat cele preafrumoase ale lumii şi hrana cea vremel­nică, pentru care v-aţi învred­nicit Împărăţiei celei Cereşti, veselindu-vă împreună cu cete­le mucenicilor şi ale pustnicilor. Pentru aceasta, cinstind pome­nirea voastră, cu osârdie stri­găm către voi: izbăviţi-ne pe noi din nevoi, părinţilor.",
         culoare: "incolor"
     },
 
@@ -222,7 +222,7 @@ window.dateLuna = {
     "22": {
         nume: "Sf. Sfințit Mc. Vasile din Ancira",
         tropar: "Şi părtaş obiceiurilor şi următor scaunelor Apostolilor fiind, lucrare ai aflat, de Dumnezeu insuflate, spre suirea privirii la cele înalte. Pentru aceasta, cuvântul adevărului drept învăţând şi cu credinţa răbdând până la sânge, Sfinţite Mucenice Vasile, roagă-te lui Hristos Dumnezeu să mântuiască sufletele noastre.",
-        condac: "Săvârşind petrecerea cea după Lege, ai păzit credinţa, Sfinţite Mucenice Vasile. Pentru aceasta, te-ai învrednicit cu­nunilor Mc.ei şi stâlp neclintit te-ai arătat Bisericii, mărturisind pe Fiul Cel fără de început cu Tatăl şi cu Duhul, Treimea Cea Nedespărţită, pe Care roag-O să ne mântuiască din nevoi, pe noi, cei ce te cinştim pe tine, ca să strigăm ţie: bucură-te, Sfinte Vasile, de Dum­nezeu înţelepţite!",
+        condac: "Săvârşind petrecerea cea după Lege, ai păzit credinţa, Sfinţite Mucenice Vasile. Pentru aceasta, te-ai învrednicit cu­nunilor muceniciei şi stâlp neclintit te-ai arătat Bisericii, mărturisind pe Fiul Cel fără de început cu Tatăl şi cu Duhul, Treimea Cea Nedespărţită, pe Care roag-O să ne mântuiască din nevoi, pe noi, cei ce te cinştim pe tine, ca să strigăm ţie: bucură-te, Sfinte Vasile, de Dum­nezeu înţelepţite!",
         culoare: "incolor"
     },
 
@@ -257,7 +257,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 26 MARTIE: Soborul Sf.ui Arhanghel Gavriil
+    // 26 MARTIE: Soborul Sfântului Arhanghel Gavriil
     // ============================================================
     "26": {
         nume: "Sf. Mc. Montanus, preotul și soția sa Maxima <br> <span style='color: white;'>Soborul Sf. Arhanghel Gavriil</span>",
@@ -291,8 +291,8 @@ window.dateLuna = {
     // ============================================================
     "29": {
         nume: "Sf. Sfinţiţi Mc. Marcu, Episcopul Aretuselor şi Chiril, diaconul",
-        tropar: "Mc.i Tăi, Doamne, Marcu şi Chiril, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Luminaţi fiind de harul cel adevărat, cu dreaptă credinţă îndreptaţi, în chip luminat, marginile pământului, sfinţiţi­lor şi măriţilor Mc. Marcu şi Chiril. Pentru aceasta, cu credinţă, vă fe­ricim pe voi.",
+        tropar: "Mucenicii Tăi, Doamne, Marcu şi Chiril, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        condac: "Luminaţi fiind de harul cel adevărat, cu dreaptă credinţă îndreptaţi, în chip luminat, marginile pământului, sfinţiţi­lor şi măriţilor Mucenici Marcu şi Chiril. Pentru aceasta, cu credinţă, vă fe­ricim pe voi.",
         culoare: "incolor"
     },
 

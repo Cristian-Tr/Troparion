@@ -12,7 +12,7 @@ window.dateLuna = {
     "01": {
         nume: "Sf. Mc. Trifon",
         tropar: "Mucenicul Tău, Doamne, Trifon, întru nevoinţa sa, cununa nestricăciunii a dobândit de la Tine, Dumnezeul nostru; că având puterea Ta, pe chinuitori a învins; zdrobit-a şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lui, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Cu întărirea Preasfintei Treimi ai stricat mulţimea idolilor, până la margini, vredniciile de pomenire, cinstit întru Hristos făcându-te; şi biruind pe tirani întru Dumnezeu Mântuitorul, ai primit cununa Mc.ei tale şi darurile Dumnezeieştilor tămăduiri, ca un nebiruit.",
+        condac: "Cu întărirea Preasfintei Treimi ai stricat mulţimea idolilor, până la margini, vredniciile de pomenire, cinstit întru Hristos făcându-te; şi biruind pe tirani întru Dumnezeu Mântuitorul, ai primit cununa muceniciei tale şi darurile Dumnezeieştilor tămăduiri, ca un nebiruit.",
         culoare: "incolor"
     },
 
@@ -82,7 +82,7 @@ window.dateLuna = {
     "08": {
         nume: "Sf. Mare Mc. Teodor Stratilat <br> Sf. Proroc Zaharia",
         tropar: "Strălucit voievod al adevăratei Oşti a Împăratului Ceresc ai ajuns, Fericite Teodor, purtătorule de biruinţă; că înţelepţeşte te-ai luptat cu armele credinţei şi mulţimile demonilor le-ai biruit şi adevărat biruitor te-ai arătat. Pentru aceasta pe tine cu credinţă pururea te fericim.",
-        condac: "Cu bărbăţia sufletului, îmbrăcându-te în credinţă ca într-o platoşă şi în mâini luând cuvântul lui Dumnezeu, ca pe o lance, pe vrăjmaşul l-ai rănit, Fericite Teodor, mare între Mc.; cu care împreună nu înceta a te ruga lui Hristos Dumnezeu, pentru noi toţi.",
+        condac: "Cu bărbăţia sufletului, îmbrăcându-te în credinţă ca într-o platoşă şi în mâini luând cuvântul lui Dumnezeu, ca pe o lance, pe vrăjmaşul l-ai rănit, Fericite Teodor, mare între mucenici; cu care împreună nu înceta a te ruga lui Hristos Dumnezeu, pentru noi toţi.",
         culoare: "incolor"
     },
 
@@ -101,8 +101,8 @@ window.dateLuna = {
     // ============================================================
     "10": {
         nume: "Sf. Sfințit Mucenic Haralambie",
-        tropar: "Arătatu-te-ai, Înţeleptule Haralambie, ca un stâlp neclintit al Bisericii lui Hristos şi ca un sfeşnic pururea luminos al Lumii, strălucit-ai în lume prin Mc.e, fericite şi ai risipit întunecimea idolilor. Drept aceea roagă-te lui Hristos cu îndrăzneală, ca să ne mântuiască pe noi.",
-        condac: "Făcutu-te-ai preoţilor strălucit purtător de lumină şi părinţilor laudă şi cinste înveselitoare, Sfinte Sfinţite Mc.e Haralambie. Că tu păzeşti de vătămare pe robii tăi.",
+        tropar: "Arătatu-te-ai, Înţeleptule Haralambie, ca un stâlp neclintit al Bisericii lui Hristos şi ca un sfeşnic pururea luminos al Lumii, strălucit-ai în lume prin mucenicie, fericite şi ai risipit întunecimea idolilor. Drept aceea roagă-te lui Hristos cu îndrăzneală, ca să ne mântuiască pe noi.",
+        condac: "Făcutu-te-ai preoţilor strălucit purtător de lumină şi părinţilor laudă şi cinste înveselitoare, Sfinte Sfinţite Mucenic Haralambie. Că tu păzeşti de vătămare pe robii tăi.",
         culoare: "gray"
     },
 
@@ -120,7 +120,7 @@ window.dateLuna = {
     // 12 FEBRUARIE: Sf. Ier. Meletie, Arhiepiscopul Antiohiei
     // ============================================================
     "12": {
-        nume: "Sf. Ier. Meletie, Arh. Antiohiei",
+        nume: "Sf. Ier. Meletie, Arhiepiscopul Antiohiei",
         tropar: "Îndreptător credinţei şi chip blândeţelor, învăţător înfrânârii te-a arătat pe tine, turmei tale, adevărul lucrurilor. Pentru aceasta ai dobândit cu smerenia cele înalte şi cu sărăcia cele bogate; Părinte Ierarhe Meletie, roagă pe Hristos Dumnezeu să mântuiască sufletele noastre.",
         condac: "Cu obiceiurile Ortodoxiei împodobindu-te, te-ai arătat ocrotitor şi apărător al Bisericii, Sfinte Preafericite Meletie, luminând marginile cu învăţăturile, luminătorule preastrălucit al Bisericii.",
         culoare: "incolor"
@@ -171,7 +171,7 @@ window.dateLuna = {
     // ============================================================
     "17": {
         nume: "Sf. Mare Mc. Teodor Tiron",
-        tropar: "Mari sunt faptele credinţei! În izvorul văpăii ca într-o apă de odihnă Sf. Mc. Teodor s-a bucurat. Că în foc cu totul fiind ars, ca o pâine plăcută Preasfintei Treimi s-a adus. Pentru rugăciunile lui, Hristoase Dumnezeule, mântuieşte sufletele noastre.",
+        tropar: "Mari sunt faptele credinţei! În izvorul văpăii ca într-o apă de odihnă Sf. Mucenic Teodor s-a bucurat. Că în foc cu totul fiind ars, ca o pâine plăcută Preasfintei Treimi s-a adus. Pentru rugăciunile lui, Hristoase Dumnezeule, mântuieşte sufletele noastre.",
         condac: "Credinţa lui Hristos ca pe o pavăză înăuntru în inima ta primind-o, puterile cele potrivnice le-ai călcat în picioare, pătimitorule şi cu cunună cerească ai fost încununat, în veci, Preafericite Teodor, ca un nebiruit.",
         culoare: "incolor"
     },
@@ -211,7 +211,7 @@ window.dateLuna = {
     // ============================================================
     "21": {
         nume: "Sf. Cuv. Timotei",
-        tropar: "Dumnezeul părinţilor noştri, Care Te porţi pururea cu noi după blândeţile Tale, nu depărta mila Ta de la noi, ci, pentru rugăciunile Sf.ui Cuv. Timotei, îndreptează viaţa noastră în pace.",
+        tropar: "Dumnezeul părinţilor noştri, Care Te porţi pururea cu noi după blândeţile Tale, nu depărta mila Ta de la noi, ci, pentru rugăciunile Sfântului Cuv. Timotei, îndreptează viaţa noastră în pace.",
         condac: "Ca o stea luminoasă de la Răsărit strălucind, ai luminat în inimile credincioşilor faptele bune ale minunilor tale, purtătorule de minuni, de Dumnezeu Înţelepţite Timotei.",
         culoare: "incolor"
     },
@@ -237,7 +237,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 24 FEBRUARIE: Întâia și a doua aflare a Capului Sf.ui Proroc Ioan, Înaintemergătorul și Botezătorul Domnului
+    // 24 FEBRUARIE: Întâia și a doua aflare a Capului Sfântului Proroc Ioan, Înaintemergătorul și Botezătorul Domnului
     // ============================================================
     "24": {
         nume: "Întâia și a doua aflare a Capului Sf. Proroc Ioan <br> <span style='color: deepskyblue;'>Sf. Cuv. Petroniu de la Prodromu</span>",

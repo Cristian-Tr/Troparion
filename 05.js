@@ -16,7 +16,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 02 MAI: Aducerea moaștelor Sf.ui Ier. Atanasie cel Mare în Constantinopol
+    // 02 MAI: Aducerea moaștelor Sfântului Ier. Atanasie cel Mare în Constantinopol
     // ============================================================
     "02": {
         nume: "Sf. Ier. Atanasie al III-lea, Patriarhul Constantinopolului",
@@ -51,7 +51,7 @@ window.dateLuna = {
     "05": {
         nume: "Sfânta Cuvioasă Matrona de la Hurezi <br> <span style='color: white;'>Sf. Mare Mc. Irina</span>",
         tropar: "Mieluşeaua Ta, Iisuse, Irina, strigă cu glas mare: pe Tine, Mirele meu, te iubesc și pe Tine căutându-Te mă chinuiesc și împreună mă răstignesc, și împreună mă îngrop cu Botezul Tău; și pătimesc pentru Tine, ca să împărățesc întru Tine; și mor pentru tine, ca să viez pentru Tine; ci, ca o jertfă fără de prihană, primește-mă pe mine ceea ce cu dragoste mă jertfesc Ție. Pentru rugăciunile ei, ca un milostiv, mântuiește sufletele noastre.",
-        condac: "Fiind împodobită cu frumuseţile fecioriei, Fecioară, şi încununându-te cu stema Mc.lor, Irina, şi stropită fiind cu sângele Mc.ei, şi strălucită cu minunile tămăduirilor, cu dreaptă credinţă muceniţă ai primit harul de biruinţă pentru chinuirea ta.",
+        condac: "Fiind împodobită cu frumuseţile fecioriei, Fecioară, şi încununându-te cu stema mucenicilor, Irina, şi stropită fiind cu sângele Mc.ei, şi strălucită cu minunile tămăduirilor, cu dreaptă credinţă muceniţă ai primit harul de biruinţă pentru chinuirea ta.",
         culoare: "deepskyblue"
     },
 
@@ -91,7 +91,7 @@ window.dateLuna = {
     "09": {
         nume: "Sf. Mc. Hristofor <br> Sf. Proroc Isaia",
         tropar: "Cu haine din sângiuiri împodobindu-te, stai înaintea Domnului împăratul puterilor, Hristofore pururea-mărite, unde cu cetele celor fără de trupuri şi ale Mc.lor cânţi dulce cântare întreit-sfântă şi înfricoşătoare; pentru aceasta prin rugăciunile tale mântuieşte turma ta.",
-        condac: "Săvârşind nevoinţa Mc.ei, ai primit de la Dumnezeu cununa biruinţei, fericite Hristofor; pe Care roagă-L, din nevoi să ne izbăvim noi.",
+        condac: "Săvârşind nevoinţa muceniciei, ai primit de la Dumnezeu cununa biruinţei, fericite Hristofor; pe Care roagă-L, din nevoi să ne izbăvim noi.",
         culoare: "incolor"
     },
 
@@ -221,7 +221,7 @@ window.dateLuna = {
     "22": {
         nume: "Sf. Mc. Vasilisc",
         tropar: "Mucenicul Tău, Doamne, Vasilisc, întru nevoinţa sa, cununa nestricăciunii a dobândit de la Tine, Dumnezeul nostru; că având puterea Ta, pe chinuitori a învins; zdrobit-a şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lui, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Întru răbdare tare şi ca un bărbat te-ai arătat şi întru minuni prea minunat, arătat purtând înainte numele lui Hristos, ai ruşinat pe chinuitor. Pentru aceasta te cinstim pe tine, Sfinte Vasilisc preacinstite, pururea strigând: Bucură-te frumuseţea cea luminoasă a Mc.lor.",
+        condac: "Întru răbdare tare şi ca un bărbat te-ai arătat şi întru minuni prea minunat, arătat purtând înainte numele lui Hristos, ai ruşinat pe chinuitor. Pentru aceasta te cinstim pe tine, Sfinte Vasilisc preacinstite, pururea strigând: Bucură-te frumuseţea cea luminoasă a mucenicilor.",
         culoare: "incolor"
     },
 
@@ -246,7 +246,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 25 MAI: A treia aflare a Capului Sf.ui Ioan, Înaintemergătorul și Botezătorul Domnului
+    // 25 MAI: A treia aflare a Capului Sfântului Ioan, Înaintemergătorul și Botezătorul Domnului
     // ============================================================
     "25": {
         nume: "A treia aflare a Capului Sf. Proroc Ioan",

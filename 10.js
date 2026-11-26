@@ -100,8 +100,8 @@ window.dateLuna = {
     // ============================================================
     "10": {
         nume: "Sf. Mc. Evlampie şi sora sa Evlampia",
-        tropar: "Mc.i Tăi, Doamne, Evlampie și Evlampia, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Pe vitejii Mc. şi fraţi după trup, pe Înţeleptul Evlam­pie şi pe Sf. Evlampia să-i cinstim; că aceştia uneltirile tiranilor le-au ruşinat, cu Puterea Celui Ce S-a răstignit; pentru aceasta s-au arătat Mc.lor mărire, împreună şi laudă.",
+        tropar: "Mucenicii Tăi, Doamne, Evlampie și Evlampia, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        condac: "Pe vitejii Mucenici şi fraţi după trup, pe Înţeleptul Evlam­pie şi pe Sf. Evlampia să-i cinstim; că aceştia uneltirile tiranilor le-au ruşinat, cu Puterea Celui Ce S-a răstignit; pentru aceasta s-au arătat mucenicilor mărire, împreună şi laudă.",
         culoare: "white"
     },
 
@@ -120,8 +120,8 @@ window.dateLuna = {
     // ============================================================
     "12": {
         nume: "Sf. Mc. Prov, Tarah şi Andronic",
-        tropar: "De isprăvile Sfinţilor Mc. Prov, Tarah şi Andronic, Puterile Îngereşti foarte s-au mi­nunat; că fiind un trup muri­tor, pe vrăjmaşul cel fără de trup cu Puterea Crucii nevoindu-se tare, l-au biruit nevăzut. Şi acum se roagă Domnului să se miluiască sufletele noastre.",
-        condac: "A Preasfintei Treimi Mărire arătându-ne nouă, vitejii ostaşi ai lui Hristos, Dumnezeieştii Mc., împreu­nă cu Sf. Tarah, Prov şi Andronic, au înfruntat toată necredinţa tiranilor, nevoindu-se vitejeşte pentru dreapta credinţă.",
+        tropar: "De isprăvile Sfinţilor Mucenici Prov, Tarah şi Andronic, Puterile Îngereşti foarte s-au mi­nunat; că fiind un trup muri­tor, pe vrăjmaşul cel fără de trup cu Puterea Crucii nevoindu-se tare, l-au biruit nevăzut. Şi acum se roagă Domnului să se miluiască sufletele noastre.",
+        condac: "A Preasfintei Treimi Mărire arătându-ne nouă, vitejii ostaşi ai lui Hristos, Dumnezeieştii mucenici, împreu­nă cu Sf. Tarah, Prov şi Andronic, au înfruntat toată necredinţa tiranilor, nevoindu-se vitejeşte pentru dreapta credinţă.",
         culoare: "white"
     },
 
@@ -161,7 +161,7 @@ window.dateLuna = {
     "16": {
         nume: "Sf. Mc. Longhin Sutașul",
         tropar: "Pustniceşte mai înainte pedepsindu-te în munte, taberele vrăjmaşilor cele netrupeşti le-ai pierdut cu arma Crucii, întru tot fericite; şi iarăşi spre chinuire bărbăteşte te-ai îmbră­cat, ucigând pe Copronim cu sabia credinţei. Pentru amân­două acestea te-ai încununat de la Dumnezeu, Preacuvioase Părinte Andrei, pururea lăudate.",
-        condac: "Veselindu-se, s-a bucurat Bi­serica astăzi, întru cinstită po­menirea răbdătorului de patimi, a Sf. Mc. Longhin, cântând: Tu eşti Puterea mea, Hristoase şi Întărirea.",
+        condac: "Veselindu-se, s-a bucurat Bi­serica astăzi, întru cinstită po­menirea răbdătorului de patimi, a Sf. Mucenic Longhin, cântând: Tu eşti Puterea mea, Hristoase şi Întărirea.",
         culoare: "white"
     },
 
@@ -240,7 +240,7 @@ window.dateLuna = {
     // ============================================================
     "24": {
         nume: "Sf. Mare Mc. Areta; Sf. Mc. Valentin",
-        tropar: "Pentru durerile Sf. Mare Mc. Areta şi al celor împreună cu dânsul, care pentru Tine au pătimit, fii Mi­lostiv Doamne şi toate durerile noastre le vindecă, Iubitorule de oameni, rugămu-ne Ţie.",
+        tropar: "Pentru durerile Sf. Mare Mucenic Areta şi al celor împreună cu dânsul, care pentru Tine au pătimit, fii Mi­lostiv Doamne şi toate durerile noastre le vindecă, Iubitorule de oameni, rugămu-ne Ţie.",
         condac: "Pricină de veselie ne-a venit nouă astăzi, praznicul celui purtător de lupte; pe care lăudându-l, slăvim pe Domnul, Cel Ce este întru Înălţime.",
         culoare: "white"
     },
@@ -250,7 +250,7 @@ window.dateLuna = {
     // ============================================================
     "25": {
         nume: "Sf. Mc. Marcian şi Martirie",
-        tropar: "Mc.i Tăi, Doamne, Marcian şi Martirie, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        tropar: "Mucenicii Tăi, Doamne, Marcian şi Martirie, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
         condac: "Cu nevoinţă bună v-aţi ne­voit din pruncie, Sfinte Marcian împreună cu Înţeleptul Martirie şi aţi surpat pe vicleanul Arie, păzind nevătămată credinţa creştină, urmând Apostolului Pavel Înţeleptului vostru învăţător. Pentru aceasta, împreună cu dânsul aţi aflat Viaţa, ca nişte apărători ai Preasfintei Treimi, preaaleşi.",
         culoare: "white"
     },
@@ -261,7 +261,7 @@ window.dateLuna = {
     "26": {
         nume: "Sf. Mare Mc. Dimitrie, Izvorâtorul de mir",
         tropar: "Mare apărător te-a aflat în­tru primejdii lumea, purtătorule de chinuri, pe tine cel ce ai biruit pe păgâni. Donc, precum mândria lui Lie ai surpat şi la luptă îndrăzneţ ai făcut pe Nestor, aşa Sfinte Dimitrie, pe Hristos Dumnezeu roagă-L să ne dăruiască nouă mare milă.",
-        condac: "Cu curgerile sângiurilor tale, Sf. Mare Mc.e Dimitrie, Biserica Dumnezeu a înroşit-o, Cel Ce ţi-a dat ţie tărie nebiruită; şi păzeşte cetatea ta nevătămată, căci tu eşti întă­rirea ei.",
+        condac: "Cu curgerile sângiurilor tale, Sf. Mare Mucenic Dimitrie, Biserica Dumnezeu a înroşit-o, Cel Ce ţi-a dat ţie tărie nebiruită; şi păzeşte cetatea ta nevătămată, căci tu eşti întă­rirea ei.",
         culoare: "red"
     },
 

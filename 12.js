@@ -60,7 +60,7 @@ window.dateLuna = {
     // 06 DECEMBRIE: Sf. Ier. Nicolae, Arhiepiscopul Mirelor Lichiei
     // ============================================================
     "06": {
-        nume: "Sf. Ier. Nicolae, Arh. Mirelor Lichiei",
+        nume: "Sf. Ier. Nicolae, Arhiepiscopul Mirelor Lichiei",
         tropar: "Îndreptător credinţei şi chip blândeţelor, învăţător înfrânârii te-a arătat pe tine, turmei tale, adevărul lucrurilor. Pentru aceasta ai dobândit cu smerenia cele înalte şi cu sărăcia cele bogate; Părinte Ierarhe Nicolae, roagă pe Hristos Dumnezeu să mântuiască sufletele noastre.",
         condac: "În Mira, Sfinte, sfinţitor te-ai arătat; că Evanghelia lui Hristos plinind-o, cuvioase, ţi-ai pus sufletul tău pentru poporul tău; mântuit-ai pe cei nevinovaţi din moarte. Pentru aceasta te-ai sfinţit ca un mare tăinuitor al darului lui Dumnezeu.",
         culoare: "red"
@@ -101,8 +101,8 @@ window.dateLuna = {
     // ============================================================
     "10": {
         nume: "Sf. Mc. Mina, Ermoghen şi Evgraf",
-        tropar: "Cu înfrânarea omorând por­nirile şi îndemnurile cele arză­toare ale patimilor, ucenicii lui Hristos, Sf. Mc. Mina, Ermoghen şi Evgraf, au luat harul de a alun­ga urmările bolilor celor nepu­tincioşi şi a face minuni, atât în viaţă, cât şi după moarte. Minune uimitoare cu adevărat! Că oase goale izvorăsc tămă­duiri. Slavă Ţie, Singurului Dumnezeu şi Ziditorului.",
-        condac: "Ca nişte stele strălucitoare aţi împuţinat în chip desăvârşit noaptea credinţei în idoli şi aţi luminat inimile credincioşilor cu lumina cunoştinţei de Dum­nezeu şi i-aţi arătat vase cin­stite ale Duhului. Pentru aceas­ta lăudăm sfântă pomenirea voastră, Mc.lor preamăriţi.",
+        tropar: "Cu înfrânarea omorând por­nirile şi îndemnurile cele arză­toare ale patimilor, ucenicii lui Hristos, Sf. Mucenici Mina, Ermoghen şi Evgraf, au luat harul de a alun­ga urmările bolilor celor nepu­tincioşi şi a face minuni, atât în viaţă, cât şi după moarte. Minune uimitoare cu adevărat! Că oase goale izvorăsc tămă­duiri. Slavă Ţie, Singurului Dumnezeu şi Ziditorului.",
+        condac: "Ca nişte stele strălucitoare aţi împuţinat în chip desăvârşit noaptea credinţei în idoli şi aţi luminat inimile credincioşilor cu lumina cunoştinţei de Dum­nezeu şi i-aţi arătat vase cin­stite ale Duhului. Pentru aceas­ta lăudăm sfântă pomenirea voastră, mucenicilor preamăriţi.",
         culoare: "incolor"
     },
 
@@ -111,7 +111,7 @@ window.dateLuna = {
     // ============================================================
     "11": {
         nume: "Sf. Cuv. Daniil Stâlpnicul",
-        tropar: "Stâlp al răbdării ai fost râv­nindstrămoşilor, cuvioase: Dreptului Iov întru patimi, Sf.ui Iosif întru ispite; şi în trup viaţa celor fără de trup având, Sfinte Preacuvioase Daniil, părintele nostru, roagă-te lui Hristos Dumnezeu să mântuiască sufle­tele noastre.",
+        tropar: "Stâlp al răbdării ai fost râv­nindstrămoşilor, cuvioase: Dreptului Iov întru patimi, Sfântului Iosif întru ispite; şi în trup viaţa celor fără de trup având, Sfinte Preacuvioase Daniil, părintele nostru, roagă-te lui Hristos Dumnezeu să mântuiască sufle­tele noastre.",
         condac: "Suindu-te pe stâlp, fericite, ai luminat lumea cu sfintele tale fapte şi ca o stea mult strălucitoare, ai depărtat, părinte, în­tunericul înşelăciunii. Pentru aceasta te rugăm pe tine, luminează şi acum, în inimile robi­lor tăi, lumina cea neapusă a cunoştinţei.",
         culoare: "incolor"
     },
@@ -212,7 +212,7 @@ window.dateLuna = {
     "21": {
         nume: "Sf. Mc. Iuliana din Nicomidia",
         tropar: "Mieluşeaua Ta, Iisuse, Iuliana, strigă cu glas mare: pe Tine, Mirele meu, te iubesc și pe Tine căutându-Te mă chinuiesc și împreună mă răstignesc și împreună mă îngrop cu Botezul Tău; și pătimesc pentru Tine, ca să împărățesc întru Tine; și mor pentru tine, ca să viez pentru Tine; ci, ca o jertfă fără de prihană, primește-mă pe mine ceea ce cu dragoste mă jertfesc Ție. Pentru rugăciunile ei, ca un Milostiv, mântuiește sufletele noastre.",
-        condac: "Cu frumuseţile fecioriei împodobindu-te, fecioară şi cu cununa Mc.ei acum încununându-te, Sfântă Muceniţă Iuliana, dăruieşti tămăduiri celor ce sunt în nevoi şi boli şi izbăvire celor ce se apropie de racla ta, din care Hristos, izvorăşte Dumnezeiesc dar şi viaţa cea veşnică.",
+        condac: "Cu frumuseţile fecioriei împodobindu-te, fecioară şi cu cununa muceniciei acum încununându-te, Sfântă Muceniţă Iuliana, dăruieşti tămăduiri celor ce sunt în nevoi şi boli şi izbăvire celor ce se apropie de racla ta, din care Hristos, izvorăşte Dumnezeiesc dar şi viaţa cea veşnică.",
         culoare: "incolor"
     },
 

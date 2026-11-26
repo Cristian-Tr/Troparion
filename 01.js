@@ -67,7 +67,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 07 IANUARIE: Soborul Sf.ui Proroc Ioan Botezătorul și Înaintemergătorul Domnului
+    // 07 IANUARIE: Soborul Sfântului Proroc Ioan Botezătorul și Înaintemergătorul Domnului
     // ============================================================
     "07": {
         nume: "Soborul Sf. Proroc Ioan Botezătorul",
@@ -101,7 +101,7 @@ window.dateLuna = {
     // ============================================================
     "10": {
         nume: "Sf. Cuv. Antipa de la Calapodești <br> <span style='color: white;'>Sf. Ier. Grigorie, Episcopul Nyssei</span>",
-        tropar: "Povățuitor preaînțelept al călugărilor și înger pământesc te-ai arătat, Sfinte Cuvioase Părinte Antipa, înfrângându-ți trupul cu nepătimirea și luminând inimile credincioșilor cu strălucirea virtuților tale. Pentru aceasta te-ai făcut locaș preacinstit al Sf.ui Duh și în ceruri ai aflat plata ostenelilor tale de la Dumnezeu, pe Care roagă-L să ne dăruiască nouă mare milă.",
+        tropar: "Povățuitor preaînțelept al călugărilor și înger pământesc te-ai arătat, Sfinte Cuvioase Părinte Antipa, înfrângându-ți trupul cu nepătimirea și luminând inimile credincioșilor cu strălucirea virtuților tale. Pentru aceasta te-ai făcut locaș preacinstit al Sfântului Duh și în ceruri ai aflat plata ostenelilor tale de la Dumnezeu, pe Care roagă-L să ne dăruiască nouă mare milă.",
         condac: "Din frământătura ostenelilor înmuiate cu lacrimile milostivirii tale, ai dospit rugăciunea cea mult roditoare, Părintele nostru Antipa. Adu-ți aminte și de neamul nostru din care ai odrăslit, Preafericite, și ocrotește patria ta cu mijlocirile tale către Dumnezeu, ca să-ți cântăm ție: Bucură-te, odrasla Moldovei, iubitorule de pustnicie!",
         culoare: "deepskyblue"
     },
@@ -131,8 +131,8 @@ window.dateLuna = {
     // ============================================================
     "13": {
         nume: "Sf. Mc. Ermil şi Stratonic",
-        tropar: "Mc.i Tăi, Doamne, Ermil şi Stratonic, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "De zbuciumul cel lumesc aţi fugit şi la limanul cel lin v-aţi mutat, prin sângiurile Mc.ei; şi cu ostenelile pustniciei v-aţi încununat. Pentru aceasta v-aţi şi arătat cu Mc.i şi cuvioşii împreună locuitori.",
+        tropar: "Mucenicii Tăi, Doamne, Ermil şi Stratonic, întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        condac: "De zbuciumul cel lumesc aţi fugit şi la limanul cel lin v-aţi mutat, prin sângiurile muceniciei; şi cu ostenelile pustniciei v-aţi încununat. Pentru aceasta v-aţi şi arătat cu Mc.i şi cuvioşii împreună locuitori.",
         culoare: "deepskyblue"
     },
 
@@ -140,7 +140,7 @@ window.dateLuna = {
     // 14 IANUARIE: Sfinții Cuvioși Mc. din Sinai și Rait
     // ============================================================
     "14": {
-        nume: "Sf. Cuv. Sava, Arh. Serbiei",
+        nume: "Sf. Cuv. Sava, Arhiepiscopul Serbiei",
         tropar: "Îndrumător al vieții fiind, cel dintâi ierarh și învățător, venit-ai și ai luminat patria ta, Sfinte Ierarhe Sava, renăscându-o pe ea prin Duhul Sfânt și răsădind pe fiii tăi duhovnicești precum măslinii în raiul cel ceresc. Cel ce ești de aceeași cinstire cu apostolii și cu sfinții ierarhi, roagă-te lui Hristos Dumnezeu să ne dăruiască nouă mare milă.",
         condac: "Ca pe întâiul mare ierarh și împreună-lucrător cu Apostolii, Biserica te mărește; și ca cel ce ai aflat la Hristos milă, cu rugăciunile tale de toate necazurile ne păzește, ca să strigăm ție: Bucură-te, Părinte Sava, de Dumnezeu înțelepțite.",
         culoare: "incolor"
@@ -157,7 +157,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 16 IANUARIE: Cinstirea lanțului Sf.ui Apostol Petru
+    // 16 IANUARIE: Cinstirea lanțului Sfântului Apostol Petru
     // ============================================================
     "16": {
         nume: "Cinstirea lanțului Sf. Apostol Petru",
@@ -180,7 +180,7 @@ window.dateLuna = {
     // 18 IANUARIE: Sf. Ier. Atanasie, Arhiepiscopul Alexandriei
     // ============================================================
     "18": {
-        nume: "Sf. Ier. Atanasie și Chiril, Arh. Alexandriei",
+        nume: "Sf. Ier. Atanasie și Chiril, Arhiepiscopul Alexandriei",
         tropar: "Pe ierarhii Domnului, pe tâlcuitorii dogmelor; pe păstorii alexandrinilor propovăduitori ai adevărului, perechea cea iubită de Dumnezeu; pe străluciţii luminători, risipitori ai întunericului celor nelegiuiţi: pe Sf. Atanasie cel Mare, secerătorul ereticilor, împreună cu Sf. Ierarh Chiril, cel ce a cinstit precum se cuvine pe Născătoarea de Dumnezeu, veniţi toţi iubitorii de prăznuire şi adunându-ne cu veselie şi cu cântări să-i cinstim; că ei se roagă neîncetat lui Dumnezeu pentru noi toţi.",
         condac: "Învăţăturile dreptei credinţe sădind şi spinii relei credinţe tăind, ai înmulţit sămânţa credinţei cu ploaia Duhului, cuvioase. Pentru aceasta pe tine te lăudăm Sfinte Ierarhe Atanasie.",
         culoare: "gray"
@@ -232,7 +232,7 @@ window.dateLuna = {
     "23": {
         nume: "Sf. Sfințit Mc. Clement, Episcopul Ancirei <br> Sf. Mc. Agatanghel",
         tropar: "Viţă de cuvioşie şi stâlpare de luptă grea, floare preasfinţită şi rod de Dumnezeu dăruit, de-a pururi înfloritor ai fost dat credincioşilor, preasfinţite Mucenic Clement. Ci, ca cel ce eşti cu Mc.i împreună luptător şi cu ierarhii împreună locuitor, roagă-te lui Hristos Dumnezeu să mântuiască sufletele noastre.",
-        condac: "Mlădiţă cinstită a viţei lui Hristos te-ai făcut, Prealăudate Mucenice Clement, biruitorule în multe lupte. Pentru aceasta cu cel ce împreună ai pătimit, ai strigat: Hristoase, Tu eşti Bucuria Mc.lor.",
+        condac: "Mlădiţă cinstită a viţei lui Hristos te-ai făcut, Prealăudate Mucenice Clement, biruitorule în multe lupte. Pentru aceasta cu cel ce împreună ai pătimit, ai strigat: Hristoase, Tu eşti Bucuria mucenicilor.",
         culoare: "incolor"
     },
 
@@ -250,7 +250,7 @@ window.dateLuna = {
     // 25 IANUARIE: Sf. Ier. Grigorie Teologul, Arhiepiscop la Constantinopol
     // ============================================================
     "25": {
-        nume: "Sf. Ier. Grigorie Teologul, Arh. Constantinopolului <br> <span style='color: deepskyblue;'>Sf. Ier. Bretanion, Episcopul Tomisului</span>",
+        nume: "Sf. Ier. Grigorie Teologul, Arhiepiscopul Constantinopolului <br> <span style='color: deepskyblue;'>Sf. Ier. Bretanion, Episcopul Tomisului</span>",
         tropar: "Fluierul cel păstoresc al teologiei tale a biruit trâmbiţele ritorilor; că ţie, celui ce ai încercat adâncurile duhului, ţi s-au adăugat şi Frumuseţile Cuvântului. Ci, roagă pe Hristos Dumnezeu, Sfinte Părinte Grigorie, să mântuiască sufletele noastre.",
         condac: "Cu limba ta cea de Dumnezeu grăitoare, încurcăturile ritorilor dezlegând, mărite, ai împodobit Biserica cu veşmântul Ortodoxiei, cel ţesut de sus; pe care şi purtându-l, strigă împreună cu noi, fiii tăi: bucură-te părinte, mintea cea preaînaltă a teologiei.",
         culoare: "gray"
@@ -261,16 +261,16 @@ window.dateLuna = {
     // ============================================================
     "26": {
         nume: "Sf. Ier. Iosif cel Milostiv, Mitr. Moldovei",
-        tropar: "Curăția ta și rugăciunea, milostenia și înfrânarea vas ales al Sf.ui Duh te-au făcut; pentru aceasta, Moldovei fiind păstor, urmai cu totul Păstorului Celui bun; Sfinte mare Ierarhe, milostive Iosif, roagă pe Hristos Dumnezeu să ne dăruiască nouă mare milă.",
+        tropar: "Curăția ta și rugăciunea, milostenia și înfrânarea vas ales al Sfântului Duh te-au făcut; pentru aceasta, Moldovei fiind păstor, urmai cu totul Păstorului Celui bun; Sfinte mare Ierarhe, milostive Iosif, roagă pe Hristos Dumnezeu să ne dăruiască nouă mare milă.",
         condac: "Milostivirii lui Hristos urmând, Părinte, tuturor toate te-ai făcut, precum Apostolul, Ierarhe Iosif, cu milostivirea; deci în ceruri, fericite, odihnindu-te, te rogi pentru cei ce-ți cântă cu evlavie, zicând: Bucură-te, Sfinte Iosif, de Hristos înțelepțite!",
         culoare: "deepskyblue"
     },
 
     // ============================================================
-    // 27 IANUARIE: Aducerea moaștelor Sf.ui Ioan Gură de Aur
+    // 27 IANUARIE: Aducerea moaștelor Sfântului Ioan Gură de Aur
     // ============================================================
     "27": {
-        nume: "Aducerea moaștelor Sf.ui Ioan Gură de Aur",
+        nume: "Aducerea moaștelor Sfântului Ioan Gură de Aur",
         tropar: "Din gura ta ca o văpaie de foc strălucind harul, lumea a luminat; vistieriile neiubirii de argint lumii a câştigat; înălţimea gândului smerit nouă ne-a arătat. Ci, cu cuvintele tale învăţându-ne, Sfinte Părinte Ioan Gură de Aur, roagă pe Hristos Cuvântul să mântuiască sufletele noastre.",
         condac: "Veselitu-s-a în Taină Cinstita Biserică de întoarcerea cinstitelor tale moaşte; şi pe acestea ascunzându-le ca pe nişte aur de mult preţ, dăruieşte celor ce te laudă pe tine neîncetat, prin rugăciunile tale, harul tămăduirilor, Sfinte Părinte Ioan Gură de Aur.",
         culoare: "gray"
@@ -287,7 +287,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 29 IANUARIE: Aducerea moaștelor Sf.ui Sfințit Mc. Ignatie Teoforul
+    // 29 IANUARIE: Aducerea moaștelor Sfântului Sfințit Mc. Ignatie Teoforul
     // ============================================================
     "29": {
         nume: "Aducerea moaștelor Sf. Sfințit Mc. Ignatie Teoforul",

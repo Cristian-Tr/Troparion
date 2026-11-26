@@ -47,7 +47,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 05 SEPTEMBRIE: Sf. Proroc Zaharia, tatăl Sf.ui Ioan Botezătorul
+    // 05 SEPTEMBRIE: Sf. Proroc Zaharia, tatăl Sfântului Ioan Botezătorul
     // ============================================================
     "05": {
         nume: "Sf. Proroc Zaharia, tatăl Sf. Ioan Botezătorul",
@@ -57,7 +57,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 06 SEPTEMBRIE: Pomenirea minunii Sf.ui Arhanghel Mihail în Colose
+    // 06 SEPTEMBRIE: Pomenirea minunii Sfântului Arhanghel Mihail în Colose
     // ============================================================
     "06": {
         nume: "Pomenirea minunii Sf. Arhanghel Mihail în Colose",
@@ -171,7 +171,7 @@ window.dateLuna = {
     // ============================================================
     "17": {
         nume: "Sf. Ier. Dionisie, Episcopul Cetății Albe <br> <span style='color: white;'>Sf. Mc. Sofia cu fiicele Pistis, Elpis şi Agapis</span>",
-        tropar: "Mieluşele cuvântătoare, Sfântă Muceniţă Sofia cu fiicele Pistis, Elpis şi Agapis, prin Mc.e v-aţi adus Mielului şi Păstorului, săvârşind călătoria cea către Hristos şi credinţa păzind-o. Pentru aceea, cu suflet vesel astăzi săvârşind pomenirea voastră cea sfântă, minunatelor, pe Hristos Îl slăvim.",
+        tropar: "Mieluşele cuvântătoare, Sfântă Muceniţă Sofia cu fiicele Pistis, Elpis şi Agapis, prin mucenicie v-aţi adus Mielului şi Păstorului, săvârşind călătoria cea către Hristos şi credinţa păzind-o. Pentru aceea, cu suflet vesel astăzi săvârşind pomenirea voastră cea sfântă, minunatelor, pe Hristos Îl slăvim.",
         condac: "Sfinţitele ramuri ale Cinstitei Sofia: Sfintele Pistis, Elpis şi Agapis, cu darul au arătat că înţelepciunea elinilor este nebunie. Şi prin nevoinţe arătându-se biruitoare, s-au încununat cu cunună nepieritoare, de la Stăpânul tuturor, Hristos.",
         culoare: "deepskyblue"
     },
@@ -191,7 +191,7 @@ window.dateLuna = {
     // ============================================================
     "19": {
         nume: "Sf. Mc. Trofim, Savatie şi Dorimedont",
-        tropar: "Dumnezeu Cel Lăudat în Treime a preamărit treimea Mc.lor; pe Sf. Trofim, pe Sf. Savatie şi pe Sf. Dorimedont; căci, întru Dânsul crezând, au surpat pe vrăjmaşul. Prin rugăciunile lor, Hristoase Dumnezeule, miluieşte-ne pe noi.",
+        tropar: "Dumnezeu Cel Lăudat în Treime a preamărit treimea mucenicilor; pe Sf. Trofim, pe Sf. Savatie şi pe Sf. Dorimedont; căci, întru Dânsul crezând, au surpat pe vrăjmaşul. Prin rugăciunile lor, Hristoase Dumnezeule, miluieşte-ne pe noi.",
         condac: "Ca unul ce eşti întărire nevoitorilor şi reazem al dreptei credinţe, Biserica cinsteşte şi laudă nevoinţa ta cea luminată, pururea pomenite, pătimitorule, viteazule Mărite Mucenice Trofim. Împreună cu cei ce s-au nevoit cu tine, fericite, cere milostivire pentru cei ce te laudă pe tine, ca unul ce eşti nebiruit.",
         culoare: "incolor"
     },
@@ -201,8 +201,8 @@ window.dateLuna = {
     // ============================================================
     "20": {
         nume: "Sf. Mare Mc. Eustatie cu soţia Teopisti și fii Agapie şi Teopist",
-        tropar: "Mc.i Tăi, Doamne, Eustatie, Teopista, Agapie și Teopist întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
-        condac: "Aievea râvnind Patimilor Lui Hristos şi cu credinţă bând paharul Lui, te-ai făcut părtaş şi împreună moştenitor măririi Lui, Sfinte Mc.e Eustatie; de la Însuşi Dumnezeul tuturor, luând dintru înălţime Dumnezeiască iertare.",
+        tropar: "Mucenicii Tăi, Doamne, Eustatie, Teopista, Agapie și Teopist întru nevoinţele lor, cununile nestricăciunii au dobândit de la Tine, Dumnezeul nostru. Că având tăria Ta, pe chinuitori au învins; zdrobit-au şi ale demonilor neputincioase îndrăzniri. Pentru rugăciunile lor, mântuieşte sufletele noastre, Hristoase Dumnezeule.",
+        condac: "Aievea râvnind Patimilor Lui Hristos şi cu credinţă bând paharul Lui, te-ai făcut părtaş şi împreună moştenitor măririi Lui, Sfinte Mucenic Eustatie; de la Însuşi Dumnezeul tuturor, luând dintru înălţime Dumnezeiască iertare.",
         culoare: "incolor"
     },
 
@@ -227,7 +227,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 23 SEPTEMBRIE: Zămislirea Sf.ui Prooroc Ioan Botezătorul
+    // 23 SEPTEMBRIE: Zămislirea Sfântului Prooroc Ioan Botezătorul
     // ============================================================
     "23": {
         nume: "Zămislirea Sf. Prooroc Ioan Botezătorul",
@@ -271,7 +271,7 @@ window.dateLuna = {
     // ============================================================
     "27": {
         nume: "Sf. Ier. Martir Antim Ivireanul, Mitr. Țării Românești",
-        tropar: "Sfinte Părinte Ierarhe Antim, după vrednicie ai fost rânduit păstor şi învăţător turmei tale, şi cu înţelepciune dumnezeiască ai revărsat râurile sfintelor tale cuvinte. Viaţa ai pus-o pentru păstoriţii tăi şi cununa Mc.ei ai dobândit de la Hristos Dumnezeu, pe Care roagă-L, Sfinte Părinte Ierarhe Antim, să dăruiască pace şi mare milă celor ce săvârşesc sfântă pomenirea ta.",
+        tropar: "Sfinte Părinte Ierarhe Antim, după vrednicie ai fost rânduit păstor şi învăţător turmei tale, şi cu înţelepciune dumnezeiască ai revărsat râurile sfintelor tale cuvinte. Viaţa ai pus-o pentru păstoriţii tăi şi cununa muceniciei ai dobândit de la Hristos Dumnezeu, pe Care roagă-L, Sfinte Părinte Ierarhe Antim, să dăruiască pace şi mare milă celor ce săvârşesc sfântă pomenirea ta.",
         condac: "În ţara noastră sfinţitor te-ai arătat, Sfinte Ierarhe Antim. Că Evanghelia lui Hristos cu râvnă o ai împlinit, pe poporul cel credincios l-ai luminat, lăcaşuri Sfintei Treimi ai ridicat, sufletul ţi-ai pus pentru turma lui Hristos. Pentru aceasta te-ai încununat de la Hristos Dumnezeu cu daruri netrecătoare.",
         culoare: "deepskyblue"
     },

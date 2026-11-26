@@ -21,8 +21,8 @@ window.dateLuna = {
     // ============================================================
     "02": {
         nume: "Sf. Mc. Achindin, Pigasie, Aftonie şi Elpidifor",
-        tropar: "Purtătorilor de lupte ai Domnului, Sfinţilor Mc. Achindin, Pigasie, Aftonie şi Elpidifor, fericit este pământul care s-a adăpat cu sângele vostru şi sfinte locaşurile care au primit trupurile voastre. Că în privelişte pe vrăjmaşi aţi biruit şi pe Hristos cu îndrăznire aţi propovăduit, pe Acela ca pe un Bun rugaţi-L să mântuiască sufletele noastre.",
-        condac: "Pe Mc.i cei binecredincioşi şi de Dumnezeu purtători, ca pe cei ce toate cele de pe pământ le-au dispreţuit, i-ai primit întru desfătarea bunătăţilor Tale şi în odihnă: pe Achindin, Pigasie, cu ei şi pe Aftonie şi pe Elpidifor, Însuţi Cel Ce eşti Preabun.",
+        tropar: "Purtătorilor de lupte ai Domnului, Sfinţilor Mucenici Achindin, Pigasie, Aftonie şi Elpidifor, fericit este pământul care s-a adăpat cu sângele vostru şi sfinte locaşurile care au primit trupurile voastre. Că în privelişte pe vrăjmaşi aţi biruit şi pe Hristos cu îndrăznire aţi propovăduit, pe Acela ca pe un Bun rugaţi-L să mântuiască sufletele noastre.",
+        condac: "Pe Mucenicii cei binecredincioşi şi de Dumnezeu purtători, ca pe cei ce toate cele de pe pământ le-au dispreţuit, i-ai primit întru desfătarea bunătăţilor Tale şi în odihnă: pe Achindin, Pigasie, cu ei şi pe Aftonie şi pe Elpidifor, Însuţi Cel Ce eşti Preabun.",
         culoare: "incolor"
     },
 
@@ -130,7 +130,7 @@ window.dateLuna = {
     // 13 NOIEMBRIE: Sf. Ier. Ioan Gură de Aur, Arhiepiscop la Constantinopol
     // ============================================================
     "13": {
-        nume: "Sf. Ier. Ioan Gură de Aur, Arh. Constantinopolului",
+        nume: "Sf. Ier. Ioan Gură de Aur, Arhiepiscopul Constantinopolului",
         tropar: "Din gura ta ca o lumină de foc strălucind harul, lumea a luminat. Vistieriile neiubirii de argint lumii a căştigat. Înălţimea gândului smerit nouă ne-a arătat. Şi cu cuvintele tale învăţându-ne, Sfinte Părinte Ioan Gură de Aur, roagă pe Cuvântul Hristos Dumnezeu să mântuiască sufletele noastre.",
         condac: "Din ceruri ai luat Dumnezeiescul har şi cu buzele tale pe toţi înveţi să se închine în Treime Unuia Dumnezeu, Sfinte Ioan Gură de Aur, preafericite cuvioase, după vrednicie te lăudăm pe tine, că eşti îndreptător, ca cel ce arăţi cele Dumnezeieşti.",
         culoare: "gray"
@@ -252,7 +252,7 @@ window.dateLuna = {
     "25": {
         nume: "Sf. Mare Mc. Ecaterina <br> <span style='color: white;'>Sf. Mare Mc. Mercurie</span>",
         tropar: "Cu înțelepciunea ca și cu razele soarelui ai luminat pe filosofii păgâni și ca o lună prealuminoasă, care strălucea în noaptea necredinței, întunericul l-ai gonit; iar pe împărăteasa o ai încredințat, dimpreună și pe prigonitorul l-ai mustrat, de Dumnezeu chemată, fericită Ecaterino! Cu bucurie ai alergat la cămara cea cerească, către Hristos, Mirele cel preafrumos, și de la Dânsul te-ai încununat cu cunună împărătească, înaintea Căruia împreună cu îngerii stând, roagă-te pentru noi, cei ce cinstim sfântă pomenirea ta.",
-        condac: "Ceată cinstită ridicaţi acum Dumnezeieşte, iubitorilor de Mc., cinstind pe Preaînţeleapta Ecaterina. Că aceasta în locul luptei pe Hristos a propovăduit şi pe balaurul l-a zdrobit, cunoştinţa ritorilor ruşinând.",
+        condac: "Ceată cinstită ridicaţi acum Dumnezeieşte, iubitorilor de mucenici, cinstind pe Preaînţeleapta Ecaterina. Că aceasta în locul luptei pe Hristos a propovăduit şi pe balaurul l-a zdrobit, cunoştinţa ritorilor ruşinând.",
         culoare: "gray"
     },
 
@@ -261,7 +261,7 @@ window.dateLuna = {
     // ============================================================
     "26": {
         nume: "Sf. Cuv. Alipie Stâlpnicul",
-        tropar: "Al răbdării stâlp ai fost, râvnind părinţilor celor mai dinainte, cuvioase, Sf.ui Iov întru patimi, Sf.ui Iosif întru ispite şi vieţii celor fără de trup, fiind în trup, Sfinte Alipie, părintele nostru. Roagă-te lui Hristos Dumnezeu să mântuiască sufletele noastre.",
+        tropar: "Al răbdării stâlp ai fost, râvnind părinţilor celor mai dinainte, cuvioase, Sfântului Iov întru patimi, Sfântului Iosif întru ispite şi vieţii celor fără de trup, fiind în trup, Sfinte Alipie, părintele nostru. Roagă-te lui Hristos Dumnezeu să mântuiască sufletele noastre.",
         condac: "Ca un temei al faptelor bune şi împodobire a sihaştrilor, Biserica te măreşte pe tine astăzi şi te laudă, Sfinte Alipie. Cu rugăciunile tale, dă celor ce cinstesc din dragoste vitejiile şi luptele tale, scăpare din cumplite greşeli, ca cel ce eşti cu numele neîntristării numit.",
         culoare: "incolor"
     },
@@ -271,7 +271,7 @@ window.dateLuna = {
     // ============================================================
     "27": {
         nume: "Sf. Mare Mc. Iacob Persul",
-        tropar: "Cu Mc.a cea neobişnuită şi înfricoşătoare şi cu vitejiile răbdării, pe toţi i-ai minunat, mult-pătimitorule, cu tăierea fiecărei părţi din trup, rugăciuni de mulţumire preaminunat ai dat lui Dumnezeu. Pentru aceasta, în pătimirea ta cunună ai luat, şi te-ai suit către tronul Împăratului ceresc, al lui Hristos Dumnezeu, Iacob. Pe Acela roagă-L să mântuiască sufletele noastre.",
+        tropar: "Cu mucenicia cea neobişnuită şi înfricoşătoare şi cu vitejiile răbdării, pe toţi i-ai minunat, mult-pătimitorule, cu tăierea fiecărei părţi din trup, rugăciuni de mulţumire preaminunat ai dat lui Dumnezeu. Pentru aceasta, în pătimirea ta cunună ai luat, şi te-ai suit către tronul Împăratului ceresc, al lui Hristos Dumnezeu, Iacob. Pe Acela roagă-L să mântuiască sufletele noastre.",
         condac: "Îndemnat fiind de bună soţia ta, ca cel cu suflet răbdător şi de înfricoşătoarea judecată temându-te, porunca perşilor şi îngrozirea ai surpat-o, Sfinte Iacov şi te-ai arătat mucenic minunat, la trup ca o viţă fiind tăiat.",
         culoare: "incolor"
     },

@@ -11,18 +11,18 @@ window.dateLuna = {
     // ============================================================
     "01": {
         nume: "Sf. 7 frați Mc. Macabei cu mama lor Solomoni și dascălul Eleazar",
-        tropar: "Pentru durerile sfinţilor 7 frați Mc. Macabei cu mama lor Solomoni și dascălul Eleazar, care pentru Tine au pătimit, fii Milostiv Doamne şi toate durerile noastre le vindecă, Iubitorule de oameni, rugămu-ne Ţie.",
-        condac: "Stâlpii înţelepciunii lui Dumnezeu, cei şapte cu numărul şi sfeşnicele Dumnezeieştii Lumini, cei cu şapte luminări, fraţi Macabei Preaînţelepţi, cei ce sunteţi mai înainte de Mc. preamari Mc.. Cu aceia împreună la Dumnezeul tuturor cereţi să mântuiască pe cei ce vă laudă pe voi.",
+        tropar: "Pentru durerile sfinţilor 7 frați Mucenici Macabei cu mama lor Solomoni și dascălul Eleazar, care pentru Tine au pătimit, fii Milostiv Doamne şi toate durerile noastre le vindecă, Iubitorule de oameni, rugămu-ne Ţie.",
+        condac: "Stâlpii înţelepciunii lui Dumnezeu, cei şapte cu numărul şi sfeşnicele Dumnezeieştii Lumini, cei cu şapte luminări, fraţi Macabei Preaînţelepţi, cei ce sunteţi mai înainte de mucenici preamari mucenici. Cu aceia împreună la Dumnezeul tuturor cereţi să mântuiască pe cei ce vă laudă pe voi.",
         culoare: "incolor"
     },
 
     // ============================================================
-    // 02 AUGUST: Aducerea moaştelor Sf.ui întâiului Mc. şi Arhidiacon Ştefan
+    // 02 AUGUST: Aducerea moaştelor Sfântului Întâi Mc. şi Arhidiacon Ştefan
     // ============================================================
     "02": {
         nume: "Aducerea moaştelor Sf. Întâi Mucenic și Arhidiacon Ștefan",
-        tropar: "Cu împărătească cunună a fost încununat creştetul tău, din chinurile cele pe care le-ai răbdat pentru Hristos Dumnezeu, întâi pătimitorule între Mc. Sfinte Arhidiacon Ştefan. Că tu, mustrând nebunia iudeilor, ai văzut pe Mântuitorul tău de-a dreapta Tatălui. Pe Acela roagă-L pentru sufletele noastre.",
-        condac: "Întâi tu ai fost semănat pe pământ de Cerescul Lucrător de pământ, prealăudate. Cel dintâi tu pe pământ ţi-ai vărsat pentru Hristos sângele, fericite. Cel dintâi tu cu cunună de biruinţă de Dânsul ai fost încununat în ceruri, începătorule al pătimitorilor, purtătorule de cunună, cel ce mai înainte decât Mc.i ai pătimit.",
+        tropar: "Cu împărătească cunună a fost încununat creştetul tău, din chinurile cele pe care le-ai răbdat pentru Hristos Dumnezeu, întâi pătimitorule între mecenici Sfinte Arhidiacon Ştefan. Că tu, mustrând nebunia iudeilor, ai văzut pe Mântuitorul tău de-a dreapta Tatălui. Pe Acela roagă-L pentru sufletele noastre.",
+        condac: "Întâi tu ai fost semănat pe pământ de Cerescul Lucrător de pământ, prealăudate. Cel dintâi tu pe pământ ţi-ai vărsat pentru Hristos sângele, fericite. Cel dintâi tu cu cunună de biruinţă de Dânsul ai fost încununat în ceruri, începătorule al pătimitorilor, purtătorule de cunună, cel ce mai înainte decât mucenicii ai pătimit.",
         culoare: "incolor"
     },
 
@@ -127,7 +127,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 13 AUGUST: Mutarea moaștelor Sf.ui Cuv. Maxim Mărturisitorul
+    // 13 AUGUST: Mutarea moaștelor Sfântului Cuv. Maxim Mărturisitorul
     // ============================================================
     "13": {
         nume: "Mutarea moaștelor Sf. Cuv. Maxim Mărturisitorul",
@@ -182,7 +182,7 @@ window.dateLuna = {
     "18": {
         nume: "Sf. Mc. Flor şi Lavru",
         tropar: "Pe preaîmpodobita şi de Dumnezeu înţelepţita doime cea prealuminoasă, pe Fericitul Flor şi pe Preacinstitul Lavru, după vrednicie să-i lăudăm credincioşii, căci aceştia cu osârdie au propovăduit în chip văzut tuturor, pe Treimea Cea Nezidită. Pentru aceasta, pătimind până la sânge, s-au încununat cu cunună prealuminoasă şi se roagă lui Hristos Dumnezeu, ca să mântuiască sufletele noastre.",
-        condac: "Pe Mc.i cei binecredincioşi şi cugetători de Dumnezeu, pătimitorii lui Hristos, cu preamărire îi cinstim astăzi pe Sf. Mc. Flor şi pe Lavru, ca să câştigăm prin rugăciunile lor dar şi milă şi să ne mântuim de năpaste şi din primejdii, de urgie şi de mâhnire, în ziua judecăţii.",
+        condac: "Pe Mucenicii cei binecredincioşi şi cugetători de Dumnezeu, pătimitorii lui Hristos, cu preamărire îi cinstim astăzi pe Sf. Mucenici Flor şi pe Lavru, ca să câştigăm prin rugăciunile lor dar şi milă şi să ne mântuim de năpaste şi din primejdii, de urgie şi de mâhnire, în ziua judecăţii.",
         culoare: "incolor"
     },
 
@@ -287,7 +287,7 @@ window.dateLuna = {
     },
 
     // ============================================================
-    // 29 AUGUST: Tăierea Capului Sf.ui Proroc Ioan Botezătorul (Post)
+    // 29 AUGUST: Tăierea Capului Sfântului Proroc Ioan Botezătorul (Post)
     // ============================================================
     "29": {
         nume: "Tăierea Capului Sf. Proroc Ioan Botezătorul",
