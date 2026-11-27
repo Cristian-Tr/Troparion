@@ -125,6 +125,7 @@ h2 {
     font-size: 1.25em;
     font-weight: 700;
     text-align: justify;
+    padding: 1px 7px;
     max-width: 100%;
     display: block;
     text-shadow: 0.7px 0.7px 0.7px black;
@@ -159,6 +160,7 @@ h3 {
     padding-top: 7px;
     padding-bottom: 9px;
     text-shadow: 1px 1px 1px black;
+    text-align: center;
 }
 
 h4 {
@@ -185,25 +187,18 @@ main {
 
 /* --- CHENAR TABLOU PENTRU CUVÂNT DE FOLOS --- */
 #randomCuvant {
-    margin: 10px auto 14px auto;
-    padding: 8px;
-    border-radius: 6px;
-    background: linear-gradient(to bottom, #003366, #000a1a);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    margin: 10px auto 25px auto;
+    border: 7px solid #003377;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
     display: flex;
     flex-direction: column;
-}
-
-#randomCuvant #cuvant-scurt {
     flex: 1;
-    background: burlywood;
-    background-image: url('./papirus-background.webp');
     background-size: 100% 100%;
-    color: black;
+    color: white;
+    font-size: 1.25em;
+    text-shadow: .7px .7px .7px black;
     color-scheme: only light;
     padding: 14px 12px;
-    border-radius: 4px;
     text-align: justify;
     font-weight: 700;
     line-height: 1.45;
@@ -212,25 +207,18 @@ main {
 
 /* --- CHENAR TABLOU PENTRU REȚETĂ DE TIHNA --- */
 #randomReteta {
-    margin: 10px auto 14px auto;
-    padding: 8px;
-    border-radius: 6px;
-    background: linear-gradient(to bottom, #4d0000, #1a0000);
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    margin: 10px auto 25px auto;
+    border: 7px solid #4d0000;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
     display: flex;
     flex-direction: column;
-}
-
-#randomReteta #reteta-rapida {
     flex: 1;
-    background: burlywood;
-    background-image: url('./papirus-background.webp');
     background-size: 100% 100%;
-    color: black;
+    color: white;
+    font-size: 1.25em;
+    text-shadow: .7px .7px .7px black;
     color-scheme: only light;
     padding: 14px 12px;
-    border-radius: 4px;
     text-align: justify;
     font-weight: 700;
     line-height: 1.45;
