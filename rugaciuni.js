@@ -1441,6 +1441,7 @@ Dacă se cântă:
 Dumnezeu este Domnul şi S-a arătat nouă;
 Bine este cuvântat Cel ce vine întru numele Domnului.,
 Atunci se spune:
+
 Slavă Tatălui și Fiului și Sfântului Duh,
 
 Troparul praznicului din ziua respectivă,
@@ -1449,6 +1450,7 @@ Troparul praznicului din ziua respectivă,
 
 Născătoare de Dumnezeu, tu ești vița cea adevărată, care ai odrăslit Rodul vieții; ție ne rugăm: Roagă-te Stăpână cu Sfinții Apostoli, să miluiască sufletele noastre.
 Domnul Dumnezeu bine este cuvântat. Bine este cuvântat Domnul, ziua, în toate zilele; să facă priicioase cele ale noastre Dumnezeul mântuirii noastre, Dumnezeul nostru, Dumnezeul mântuirii.
+
 <span style="color: red; display: block; margin-bottom: 10px;">
 Dacă este Aliluia sau Postul Mare, se cântă troparul acesta pe glasul al 6-lea:
 Doamne, Cel ce pe Preasfântul Tău Duh, în ceasul al treilea, L-ai trimis Apostolilor Tăi, pe Acela, Bunule, nu-L lua de la noi, ci Îl înnoieste întru noi, cei ce ne rugăm Ție.
@@ -1583,8 +1585,11 @@ Dacă se cântă:
 Dumnezeu este Domnul şi S-a arătat nouă;
 Bine este cuvântat Cel ce vine întru numele Domnului.,
 Atunci se spune:
+
 Troparul Praznicului din ziua respectivă.
+
 Slavă Tatălui și Fiului și Sfântului Duh, și acum și pururea și în vecii vecilor. Amin.
+
 Neavând îndrăzneală pentru păcatele noastre cele multe, tu, pe Cel ce S-a născut din tine roagă-L, Născătoare de Dumnezeu Fecioară, că mult poate rugăciunea Maicii spre îmblânzirea Stăpanului.
 Nu trece cu vederea rugăciunile păcătoșilor Preacurată, că Milostiv este și poate să mântuiască, Cel ce a voit a pătimi pentru noi.
 
@@ -1780,11 +1785,14 @@ Dacă se cântă:
 Dumnezeu este Domnul şi S-a arătat nouă;
 Bine este cuvântat Cel ce vine întru numele Domnului.
 Atunci se spune:
+
 Slavă Tatălui și Fiului și Sfântului Duh,
+
 Troparul praznicului din ziua respectivă,
+
 Și acum și pururea și în vecii vecilor. Amin.
-Cel ce pentru noi Te-ai născut din Fecioara și răstignire ai răbdat.
-Bunule, Care cu moartea pe moarte ai prădat și învierea ai arătat, ca un Dumnezeu, nu trece cu vederea pe cei ce i-ai zidit cu mâna Ta.
+
+Cel ce pentru noi Te-ai născut din Fecioara și răstignire ai răbdat Bunule, Care cu moartea pe moarte ai prădat și învierea ai arătat, ca un Dumnezeu, nu trece cu vederea pe cei ce i-ai zidit cu mâna Ta.
 Arată iubirea Ta de oameni, Milostive, primește pe Născătoarea de Dumnezeu, ceea ce Te-a născut pe Tine, care se roagă pentru noi, și mântuiește, Mântuitorul nostru, pe poporul cel deznădăjduit.
 Nu ne lăsa pe noi până în sfârșit pentru numele Tău cel sfânt și nu strica legătura Ta și nu depărta mila Ta de la noi, pentru Avraam cel iubit de Tine, și pentru Isaac, robul Tău, și Israel, sfântul Tău.
 
