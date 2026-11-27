@@ -260,7 +260,7 @@ window.dateLuna = {
     // 26 NOIEMBRIE: Sf. Cuv. Stelian Paflagonul, ocrotitorul pruncilor
     // ============================================================
     "26": {
-        nume: "Sf. Cuv. Alipie Stâlpnicul",
+        nume: "Sf. Cuv. Alipie Stâlpnicul  <br> Sf. Cuv. Stelian Paflagonul",
         tropar: "Al răbdării stâlp ai fost, râvnind părinţilor celor mai dinainte, cuvioase, Sfântului Iov întru patimi, Sfântului Iosif întru ispite şi vieţii celor fără de trup, fiind în trup, Sfinte Alipie, părintele nostru. Roagă-te lui Hristos Dumnezeu să mântuiască sufletele noastre.",
         condac: "Ca un temei al faptelor bune şi împodobire a sihaştrilor, Biserica te măreşte pe tine astăzi şi te laudă, Sfinte Alipie. Cu rugăciunile tale, dă celor ce cinstesc din dragoste vitejiile şi luptele tale, scăpare din cumplite greşeli, ca cel ce eşti cu numele neîntristării numit.",
         culoare: "incolor"

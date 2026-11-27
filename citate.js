@@ -3,8 +3,8 @@ window.dateCitate = [
         subjectName: "Evanghelia de la Matei",
         citat: `Învățături din Evanghelia de la Matei
 
-                          «Să iubeşti pe Domnul Dumnezeul tău cu toată inima ta, cu tot sufletul tău şi cu tot cugetul tău».
-                          Aceasta este marea şi întâia poruncă. Iar a doua, asemenea acesteia, este: «Să iubeşti pe aproapele tău ca pe tine însuţi».
+                          Să iubeşti pe Domnul Dumnezeul tău cu toată inima ta, cu tot sufletul tău şi cu tot cugetul tău.
+                          Aceasta este marea şi întâia poruncă. Iar a doua, asemenea acesteia, este: Să iubeşti pe aproapele tău ca pe tine însuţi.
                           În aceste două porunci se cuprind toată Legea şi prorocii. (Matei 22,35)
 
                           Să nu vă jurați nicidecum, nici pe cer, fiindcă este tronul lui Dumnezeu, nici pe pământ, fiindcă este așternut al picioarelor Lui, nici pe Ierusalim, fiindcă este cetate a marelui Împărat, nici pe capul tău să nu te juri, fiindcă nu poți să faci un fir de păr alb sau negru.
@@ -12,7 +12,7 @@ window.dateCitate = [
 
                           Nu vă adunaţi comori pe pământ, unde molia şi rugina le strică şi unde furii le sapă şi le fură.
                           Ci adunaţi-vă comori în cer, unde nici molia, nici rugina nu le strică, unde furii nu le sapă şi nu le fură.
-                          Căci unde este comoara ta, acolo va fi şi inima ta. (Matei 6, 19)
+                          Căci unde este comoara ta, acolo va fi şi inima ta. (Matei 6, 19-21)
 
                           Tu, însă, când faci milostenie, să nu știe stânga ta ce face dreapta ta, ca milostenia ta să fie într-ascuns, iar Tatăl tău, Care vede în ascuns, îți va răsplăti ție. (Matei 6, 3)
 
@@ -36,7 +36,8 @@ window.dateCitate = [
                           Vă spun că pentru orice cuvânt deșert pe care-l vor rosti, oamenii vor da socoteală în ziua judecății. Căci din cuvintele tale vei fi găsit drept și din cuvintele tale vei fi osândit. (Matei 12. 36-37)   
 
                           Oricine se mânie pe fratele său, vrednic va fi de osândă; și cine va zice fratelui său:
-                          Netrebnicule! vrednic va fi de judecata soborului; iar cine va zice: Nebunule! vrednic va fi de gheena focului. (Matei 5, 22)
+                          Netrebnicule! vrednic va fi de judecata soborului; iar cine va zice:
+                          Nebunule! vrednic va fi de gheena focului. (Matei 5, 22)
                          
 `
     },
@@ -44,13 +45,13 @@ window.dateCitate = [
         subjectName: "Evanghelia de la Marcu",
         citat: `Învățături din Evanghelia de la Marcu
 
-                          Să iubești pe Domnul Dumnezeul tău din toată inima ta, din tot sufletul tău, din tot cugetul tău și din toată puterea ta. Aceasta este cea dintâi poruncă. Iar a doua e aceasta: Să iubești pe aproapele tău ca pe tine însuți. Mai mare decât acestea nu este altă poruncă. (Marcu 12,30)     
+                          Să iubești pe Domnul Dumnezeul tău din toată inima ta, din tot sufletul tău, din tot cugetul tău și din toată puterea ta. Aceasta este cea dintâi poruncă. Iar a doua e aceasta: Să iubești pe aproapele tău ca pe tine însuți. Mai mare decât acestea nu este altă poruncă. (Marcu 12,30-31)     
 
                           Oricine voiește să vină după Mine, să se lepede de sine, să-și ia crucea și să-Mi urmeze Mie. (Marcu 8, 34) 
 
                           Cel ce va crede şi se va boteza se va mântui; iar cel ce nu va crede se va osândi. (Marcu 16, 16)
                           
-                          Nu este nimic din afară de om care, intrând în el, să poată să-l spurce. Dar cele ce ies din om, acelea sunt care îl spurcă..... Căci dinăuntru, din inima omului, ies cugetele cele rele, desfrânările, hoţiile, uciderile, Adulterul, lăcomiile, vicleniile, înşelăciunea, neruşinarea, ochiul pizmaş, hula, trufia, uşurătatea Toate aceste rele ies dinăuntru şi spurcă pe om. (Marcu 7, 15-23)
+                          Nu este nimic din afară de om care, intrând în el, să poată să-l spurce. Dar cele ce ies din om, acelea sunt care îl spurcă..... Căci dinăuntru, din inima omului, ies cugetele cele rele, desfrânările, hoţiile, uciderile, Adulterul, lăcomiile, vicleniile, înşelăciunea, neruşinarea, ochiul pizmaş, hula, trufia, uşurătatea. Toate aceste rele ies dinăuntru şi spurcă pe om. (Marcu 7, 15-23)
 `
     },
     {
@@ -59,11 +60,19 @@ window.dateCitate = [
 
                           Fiţi milostivi, precum şi Tatăl vostru este milostiv. Nu judecaţi şi nu veţi fi judecaţi; nu osândiţi şi nu veţi fi osândiţi; iertaţi şi veţi fi iertaţi. Daţi şi se va da. (Luca 6, 36-38)
                           
-                          Pentru ce Mă chemați: Doamne, Doamne, și nu faceți ce vă spun? Oricine vine la Mine și aude cuvintele Mele și le face, vă voi arăta cu cine se aseamănă: Asemenea este unui om care, zidindu-și casă, a săpat, a adâncit și i-a pus temelia pe piatră; și, venind apele mari și puhoiul izbind în casa aceea, n-a putut s-o clintească, fiindcă era bine clădită pe piatră. Iar cel ce aude, dar nu face, este asemenea omului care și-a zidit casa pe pământ, fără temelie, și, izbind în ea puhoiul de ape, îndată a căzut și prăbușirea acelei case a fost mare. (Luca 6, 46-49)
+                          Pentru ce Mă chemați: Doamne, Doamne, și nu faceți ce vă spun? (Luca 6, 46)
+                          
+                          Oricine vine la Mine și aude cuvintele Mele și le face, vă voi arăta cu cine se aseamănă: Asemenea este unui om care, zidindu-și casă, a săpat, a adâncit și i-a pus temelia pe piatră; și, venind apele mari și puhoiul izbind în casa aceea, n-a putut s-o clintească, fiindcă era bine clădită pe piatră. (Luca 6, 47-48)
+                          
+                          Iar cel ce aude, dar nu face, este asemenea omului care și-a zidit casa pe pământ, fără temelie, și, izbind în ea puhoiul de ape, îndată a căzut și prăbușirea acelei case a fost mare. (Luca 6, 49)
                           
                           Cel ce nu este cu Mine este împotriva Mea; şi cel ce nu adună cu Mine risipeşte. (Luca 11, 23) 
                           
-                          Oricine va mărturisi pentru Mine înaintea oamenilor, şi Fiul Omului va mărturisi pentru  el înaintea îngerilor lui Dumnezeu. Iar cel ce se va lepăda de Mine înaintea oamenilor, lepădat va fi înaintea îngerilor lui Dumnezeu. Oricui va spune vreun cuvânt împotriva Fiului Omului, i se va ierta; dar celui ce va huli împotriva Duhului Sfânt, nu i se va ierta. (Luca 12, 8-10)      
+                          Oricine va mărturisi pentru Mine înaintea oamenilor, şi Fiul Omului va mărturisi pentru  el înaintea îngerilor lui Dumnezeu. (Luca 12, 8)
+                          
+                          Iar cel ce se va lepăda de Mine înaintea oamenilor, lepădat va fi înaintea îngerilor lui Dumnezeu. (Luca 12, 9)
+                          
+                          Oricui va spune vreun cuvânt împotriva Fiului Omului, i se va ierta; dar celui ce va huli împotriva Duhului Sfânt, nu i se va ierta. (Luca 12, 10)
 
 `
     },
@@ -122,17 +131,15 @@ window.dateCitate = [
 
                           Bogăția obișnuiește să meargă după cel ce o alungă, dar fuge de cel ce o urmărește. Nu cinstește atât pe cel ce o urmărește cât pe cel o disprețuiește!                     
 
-                          Dacă suntem păcătoși, suntem cei mai ticăloși oameni, chiar dacă nimeni nu ne vorbește de rău dar dacă suntem virtuți suntem cei mai de invidiat, chiar dacă întreaga lume ne-ar vorbi de rău!                     
-
                           Nu trebuie să criticăm cu trufie ci să îndreptăm cu dragoste.                   
 
                           Virtutea nu-l face bogat pe cel sărac, dar îl face pe sărac mai fericit decât pe cel bogat!                     
 
                           Sufletul este acoperit de trup ca de o mască. De aceea dacă ai văzut niște ochi frumoși, caută mai întâi să afli cum sunt ochii sufletului.
                           Dacă aceia nu sunt frumoși, disprețuiește-i!
-                          Căci niciodată n-ai să te îndrăgostești de o femeie urâtă, care și-a pus pe față o mască frumoasă!                      
+                          Căci niciodată n-ai să te îndrăgostești de o femeie urâtă, care și-a pus pe față o mască frumoasă!
 
-                          Să nu ne mândrim cu copii noștri buni, dacă nu avem și noi virtutea lor, nici cu părinții noștri vrednici dacă nu ave, și noi purtarea lor!                    
+                          Să nu ne mândrim cu copii noștri buni, dacă nu avem și noi virtutea lor, nici cu părinții noștri vrednici dacă nu avem, și noi purtarea lor!                    
 
                           Nu este o mai mare nebunie decât nebunia celui robit de avuții. Pare că stăpânește dar este stăpânit; pare că e domn dar e rob!
 
@@ -148,11 +155,11 @@ window.dateCitate = [
 
                           Dacă urâm pe alții ne pedepsim pe noi înșine, după cum dacă iubim pe alții ne facem nouă înșine bine.
                           
-                          Dacă ai făcut fapte bune, vei căpăta mai multă înfrăznire înaintea lui Dumnezeu.
+                          Dacă ai făcut fapte bune, vei căpăta mai multă îndrăznire înaintea lui Dumnezeu.
                           
                           Cel mândru vrea să fie mai mare decât toți și oricâtă cinste i s-ar da, dorește și mai multă; disprețuiește pe oameni dar dorește să fie cinstit de ei.                         
 
-                          Impozitul pe care îl plătești fiscului este o obligație; impozitul pe care-l plătești cerului (prin faptele tale bune) este un împrumut căci împrumuți pe Dumnezeu.                        
+                          Impozitul pe care îl plătești fiscului este o obligație; impozitul pe care-l plătești cerului (prin fapte bune) este un împrumut căci împrumuți pe Dumnezeu.                        
 
                           Ce iertare putem avea când din averile pe care o să le părăsim negreșit când vom pleca din lumea aceasta, nu dăm săracilor cu atâta dărnicie cu câtă dărnicie dau alții celor ce cântă pe scenă!
                           
@@ -258,7 +265,7 @@ window.dateCitate = [
                           
                           Celor ce văd numai prezentul stomacul le este măsura binelui.
                           
-                          Deșertăciune este sau un cuvânt nesocotit sau o acșiune prostească, sau în general, tot ce nu folosește la nimic.
+                          Deșertăciune este sau un cuvânt nesocotit sau o acțiune prostească, sau în general, tot ce nu folosește la nimic.
                           
                           Deșertăciune este lipsa de folos a celor făcute fără scop (goana după vânt).                        
 
@@ -334,8 +341,7 @@ window.dateCitate = [
                           
                           Orice credincios râvnitor se desăvârșește prin răbdarea durerilor și a ispitelor.
                           
-                          Viața cea veșnică și adevărată are începutul ei în viața pământească.
-                          Cel ce nu voiește să dobândească viața adevărată aici, să nu se înșele că o va lua acolo.                   
+                          Viața cea veșnică și adevărată are începutul ei în viața pământească. Cel ce nu voiește să dobândească viața adevărată aici, să nu se înșele că o va lua acolo.                   
 
                           Odată cu Învierea ce va avea loc la sfârșitul veacurilor și trupul va scăpa de moarte și va lua viață veșnică, care este nesfârșită, nestricăcioasă, fărăde tristețe și cu adevărat nemuritoare.
                           
@@ -401,10 +407,9 @@ window.dateCitate = [
 
                           Rugăciunea este soarele ochilor nematerialnici ai sufletului. După cum soarele este lumină pentru trup, rugăciunea este lumină pentru suflet.
                           
-                          Iubirea este scara care îl ridică pe om la desăvârșire și-l arată cu adevărat chip și  asemănare a lui Dumnezeu."                    
+                          Iubirea este scara care îl ridică pe om la desăvârșire și-l arată cu adevărat chip și asemănare a lui Dumnezeu."                    
 
                           Dumnezeu ştie cât poate răbda fiecare dintre noi şi îngăduie ispitele după puterea noastră.
-                          Însă trebuie ca şi noi să fim cu luare-aminte, ca să nu intrăm singuri în ispită.
                           
                           După încercări urmează bucuria duhovnicească.
                           Domnul ia aminte la cei ce rabdă încercările şi întristările pentru dragostea Sa.
@@ -419,10 +424,7 @@ window.dateCitate = [
                           
                           Cel ce se spovedeşte înaintează duhovniceşte.
                           
-                          Spovedania este doctoria mântuitoare a societăţii.
-                          
-                          Patimile au drept punct de pornire „cugetele".
-                          Atunci când un astfel de cuget este primit în minte el devine pătimaş.                   
+                          Spovedania este doctoria mântuitoare a societăţii.            
 
                           Luptătorul cu patimile izbândește atunci când, pe lângă trezvia lăuntrică şi luptă, recurge la rugăciune.
                           
@@ -432,14 +434,14 @@ window.dateCitate = [
 
                           Nu lăsaţi sugestiile diavolești să lâncezească în mintea voastră, nu consimţiţi cu ele, ci alungaţi-le de îndată şi rugaţi-vă neîncetat.
                           
-                          Mânia este după fire, şi deci, bună atunci când o îndreptăm împotriva vreunui obicei rău de-al nostru, pentru a scăpa de el. Mânia este împotriva firii atunci când o îndreptăm împotriva semenilor noştri.
+                          Mânia este după fire, şi deci, bună atunci când o îndreptăm împotriva vreunui obicei rău de-al nostru, pentru a scăpa de el.
+                          
+                          Mânia este împotriva firii atunci când o îndreptăm împotriva semenilor noştri.
                           Acelaşi lucru este valabil în cazul urii.
                           
                           Mândria este un viciu care dă naştere la alte vicii. Ea otrăveşte şi amorţeşte orice virtute.                        
 
                           Să lucrăm prin a ne cerceta inima dacă nu cumva zace într-însa mândria, precum un şarpe otrăvitor.
-                          Trebuie să o căutăm pe ea şi viciile ce răsar din ea.
-                          Trebuie să i ne împotrivim şi s-o alungăm şi să dobândim virtutea opusă ei, smerenia.
                           
                           Smerenia aduce cu sine toate celelalte virtuţi. Smerenia înalţă sufletul de la pământ la cer.
                           
@@ -481,10 +483,8 @@ window.dateCitate = [
         subjectName: "Antim Ivireanul",
         citat: `Învățăturile Sfântului Ierarh Antim Ivireanul
 
-                          Ce folos este a fi galbeni și ofiliți de post, iar de pizmă și ură să fim aprinși?
-                          Ce folos este a nu bea vin și a fi beți de veninul mâniei?
-                          Ce folos este a nu mânca cineva carne și cu hulele a rupe carnea fraților noștri?
-                          
+                          Ce folos este a fi galbeni și ofiliți de post, iar de pizmă și ură să fim aprinși? Ce folos este a nu bea vin și a fi beți de veninul mâniei?
+
                           Dumnezeu pe aceia îi iubește și îi cinstește, care se feresc de cele oprite.
                           
                           Se cuvine întâi să lăsăm răutatea, jafurile, strâmbătăţile, urâciunea, vrajba, zavistia şi atunci să ne rugăm, pentru că atunci vom afla ascultătoare urechile lui Dumnezeu.
@@ -507,16 +507,16 @@ window.dateCitate = [
                           
                           Cu rugăciunea să cerem de la Dumnezeu mântuire sufletelor noastre.
                           
-                          Cu postul să ne ușurăm trupul, să ne limpezim mintea și să ne bucurăm sufletul, ca să vină darul lui Dumnezeu asupra noastră, Iar postul să-l facem cu rugăciuni amestecat.
-                          Că precum nu sunt dulci bucatele fără sare, așa nici postul fără rugăciune.
+                          Cu postul să ne ușurăm trupul, să ne limpezim mintea și să ne bucurăm sufletul, ca să vină darul lui Dumnezeu asupra noastră.
+                          
+                          Iar postul să-l facem cu rugăciuni amestecat. Că precum nu sunt dulci bucatele fără sare, așa nici postul fără rugăciune.
 
-                          Cu milostenia să îmblânzim pe Dumnezeu, dând cu dragoste din milă economiile noastre cele drepte.
-                          Atunci și noi vom fi miluiți de Dumnezeu.
+                          Cu milostenia să îmblânzim pe Dumnezeu, dând cu dragoste din milă economiile noastre cele drepte. Atunci și noi vom fi miluiți de Dumnezeu.
                           Iar de vom da milă din jafuri, mai multă osândă vom câștiga.
                           
                           Fără de credință nu este cu putință să ne mântuim. Locașul ei este inima omului și viața ei sunt faptele cele bune.
                           
-                          Credința, rezemându-se pe dragoste, crește, se mărește și face roade bunătăților, că pământul  credinței este dragostea.
+                          Credința, rezemându-se pe dragoste, crește, se mărește și face roade bunătăților, că pământul credinței este dragostea.
                           
                           Nu este cu putință să împărățească cineva împreună cu Hristos în cer, de nu va urma aici pe urmele lui Hristos cu Crucea.
                           
@@ -529,7 +529,7 @@ window.dateCitate = [
 
                           Dumnezeu nu caută la binele săvârșit, ci la scopul pentru care a fost făcut.                       
 
-                          Nici binele nu este bine, când nu se lucrează bine, ci bine este cu adevărat când nu-şi  aşteaptă plată.
+                          Nici binele nu este bine, când nu se lucrează bine, ci bine este cu adevărat când nu-şi aşteaptă plată.
                           
                           Invidia este mâhnirea provocată de bunurile altora.  
                           
@@ -553,7 +553,7 @@ window.dateCitate = [
                           
                           Dumnezeu poate câte vrea, dar nu vrea câte poate.
                           
-                          Pentru că prin pom a venit moartea, trebuia ca printr-un lemn să se dăruiască viaţa şi  învierea.
+                          Pentru că prin pom a venit moartea, trebuia ca printr-un lemn să se dăruiască viaţa şi învierea.
 `
     },
     {
@@ -584,11 +584,12 @@ window.dateCitate = [
 
                           După cum amintirea focului nu-ţi încălzeşte trupul, tot astfel credinţa fără dragoste nu-ţi va încălzi sufletul.                        
 
-                          Slava deşartă e alungată prin săvîrșirea faptelor bune întru ascuns iar mândria, prin voinţa de-a pune pe seama lui Dumnezeu toate isprăvile.
+                          Slava deşartă e alungată prin săvârșirea faptelor bune întru ascuns iar mândria, prin voinţa de-a pune pe seama lui Dumnezeu toate isprăvile.
                           
                           Rugăciunea este singura ce ne poate înalţa la cunoaşterea lui Dumnezeu.
                           
-                          Nu mâncărurile sunt rele, ci lăcomia pântecelui; nici facerea de prunci, ci curvia; nici banii, ci iubirea de bani; nici slava, ci slava deşartă. Iar dacă-i aşa, nimic nu e rău din cele ce sunt, decât reaua întrebuinţare.                      
+                          Nu mâncărurile sunt rele, ci lăcomia pântecelui; nici facerea de prunci, ci curvia; nici banii, ci iubirea de bani; nici slava, ci slava deşartă.
+                          Iar dacă-i aşa, nimic nu e rău din cele ce sunt, decât reaua întrebuinţare.
 
                           Trei sunt lucrurile în jurul cărora se învârteşte tot ce-i lumesc: mâncarea, avuţia şi slava.
                           
@@ -613,8 +614,6 @@ window.dateCitate = [
                           După cum amintirea focului nu-ţi încălzeşte trupul, tot astfel credinţa fără dragoste nu-ţi va încălzi sufletul.
                           
                           Folosirea greşită a gândurilor duce la întrebuinţarea greşită a lucrurilor.
-                          
-                          Mulţi sunt prietenii, dar la vreme bună. În vremea încercărilor însă abia de vei afla vreunul.
 `
     },
     {
@@ -668,7 +667,7 @@ window.dateCitate = [
 
                           Când gândurile vă necăjesc, să nu le daţi absolut nici o importanţă. Lăsaţi câinii să latre.
                           
-                          Mirenii, orice lucru îl au de făcut, duminică se hotărăsc să-l facă. Caută vre-o duminică pentru lucrul acesta, vreo sărbătoare pentru celălalt, și vine peste ei urgia lui Dumnezeu.
+                          Mirenii, orice lucru îl au de făcut, duminică se hotărăsc să-l facă. Caută vreo duminică pentru lucrul acesta, vreo sărbătoare pentru celălalt, și vine peste ei urgia lui Dumnezeu.
                           
                           Lucrurile mai presus de fire pot fi înţelese doar prin puterea credinţei.
                           
@@ -704,7 +703,8 @@ window.dateCitate = [
                           
                           Nu există om mai nesocotit decât lacomul de bani, care adună mereu şi totdeauna trăieşte în lipsă şi în cele din urmă îşi cumpără iadul cu economiile pe care şi le-a adunat.
                           
-                          Dragostea trupească îi uneşte la exterior pe oamenii lumeşti, dar numai atâta vreme cât există factori lumeşti, şi îi desparte atunci când ele dispar, ducându-i astfel la pierzare; în timp ce, atunci când există dragostea duhovnicească, cea scumpă, chiar dacă unul dintre soţi îşi pierde aceşti factori, aceasta nu numai că nu-i desparte, ci îi uneşte şi mai mult.                        
+                          Dragostea trupească îi uneşte la exterior pe oamenii lumeşti, dar numai atâta vreme cât există factori lumeşti, şi îi desparte atunci când ele dispar, ducându-i astfel la pierzare;
+                          Atunci când există dragostea duhovnicească, cea scumpă, chiar dacă unul dintre soţi îşi pierde aceşti factori, aceasta nu numai că nu-i desparte, ci îi uneşte şi mai mult.
 
                           Numai lângă Dumnezeu află omul bucuria cea adevărată şi veşnică.                       
 
@@ -732,7 +732,7 @@ window.dateCitate = [
                           
                           Cea mai mare faptă bună este a îngriji de cei bolnavi. Mare lucru este a ne alătura cu cel ce pătimește, să luăm parte la durerea lui.
                           
-                          Canonul bolnavului este patul, patul suferinţei. Să rabzi boala cu mulţumire şi te mântuieşti.
+                          Canonul bolnavului este patul suferinţei. Să rabzi boala cu mulţumire şi te mântuieşti.
                           
                           Precum este focul pentru aur, aşa sunt ispitele vieţii pentru noi. Ne întăresc, ne călesc, ne dau mai multă credinţă, ne smeresc şi ne învaţă să ne rugăm şi să cerem sfat.
                           
@@ -758,7 +758,7 @@ window.dateCitate = [
                           
                           Smerenia se naște din ascultare fără cârtire.
                           
-                          Rugăciunea nu este condiționată de timp sau de loc. Rugăiunea este hrana și viața sufletului.
+                          Rugăciunea nu este condiționată de timp sau de loc. Rugăciunea este hrana și viața sufletului.
                           Precum trupul, fără mâncare și băutura, moare; tot așa și sufletul, fără rugăciune, moare.                        
 
                           Nici un lucru să nu faci, până nu te însemnezi cu Sfânta Cruce! Și nu te vei mai teme atunci de farmece sau de descântece sau de vrăji.
@@ -783,7 +783,7 @@ window.dateCitate = [
                           
                           Rugăciunea, citirea cărţilor bune, ascultarea şi respectul faţă de părinţi, frica de Dumnezeu şi exemplul personal dat de tata şi mama sunt cele mai sigure căi şi mijloace de educare şi creştere creştinească a copiilor.
                           
-                          Omul care are frica de Dumnezeu nu trebuie să-l păzească nimeni să nu fure, sau să nu fie curvar, sau beţiv, sau hoţ, sau să nu facă rău. Cel ce are frica lui Dumnezeu şi ziua şi noaptea pururea veghează asupra lui: să nu gândesc ceva rău asupra omului, să nu vorbesc ceva rău că-i păcat, să nu fac ceva rău că-i păcat!                      
+                          Omul care are frică de Dumnezeu nu trebuie să-l păzească nimeni să nu fure, sau să nu fie curvar, sau beţiv, sau hoţ, sau să nu facă rău. Cel ce are frica lui Dumnezeu şi ziua şi noaptea pururea veghează asupra lui: să nu gândesc ceva rău asupra omului, să nu vorbesc ceva rău că-i păcat, să nu fac ceva rău că-i păcat!                      
 
                           Să trăim aici pentru Rai, pentru bucuria cea fără de margini care ne aşteaptă dincolo de mormânt!
                           
@@ -792,8 +792,7 @@ window.dateCitate = [
                           
                           Milostenia și postul sunt aripile rugăciunii. Rugăciunea noastră niciodată nu zboară mai repede la Dumnezeu ca atunci când e ajutată de post și milostenie.                      
 
-                          Să nu socotim vreodată că am făcut început bun. Ci să ne rugăm ca să punem început bun.
-                          Niciodată nu este prea târziu pentru a pune început bun.
+                          Să nu socotim vreodată că am făcut început bun. Ci să ne rugăm ca să punem început bun. Niciodată nu este prea târziu pentru a pune început bun.
 `
     },
     {
@@ -836,8 +835,8 @@ window.dateCitate = [
                           
                           Diavolul este un tolerat, nu este o putere. Atacă permanent, dar dacă te rogi cu insistență, nu are nici un fel de putere.Dacă te închini, închinarea și crucea au o foarte mare putere asupra lui.
                           
-                          Atunci când facem crucea ne plecăm Sfintei Treimi. De aceea fuge dracul de cruce! Dar dacă o
-                          faci aşa, ca şi cum ai cânta la mandolină, atunci nu ştiu care draci vor mai fugi, mai mult îi încurajezi.
+                          Atunci când facem crucea ne plecăm Sfintei Treimi. De aceea fuge dracul de cruce!
+                          Dar dacă o faci aşa, ca şi cum ai cânta la mandolină, atunci nu ştiu care draci vor mai fugi, mai mult îi încurajezi.
                           
                           Orice clipă poate fi un timp grozav de important pentru mântuirea noastră și, dacă nu trăim clipa prezentă nu o trăim nici pe următoarea, și asa mai departe.
                           

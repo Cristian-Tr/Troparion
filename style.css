@@ -183,6 +183,60 @@ main {
     }
 }
 
+/* --- CHENAR TABLOU PENTRU CUVÂNT DE FOLOS --- */
+#randomCuvant {
+    margin: 10px auto 14px auto;
+    padding: 8px;
+    border-radius: 6px;
+    background: linear-gradient(to bottom, #003366, #000a1a);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-direction: column;
+}
+
+#randomCuvant #cuvant-scurt {
+    flex: 1;
+    background: burlywood;
+    background-image: url('./papirus-background.webp');
+    background-size: 100% 100%;
+    color: black;
+    color-scheme: only light;
+    padding: 14px 12px;
+    border-radius: 4px;
+    text-align: justify;
+    font-weight: 700;
+    line-height: 1.45;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
+/* --- CHENAR TABLOU PENTRU REȚETĂ DE TIHNA --- */
+#randomReteta {
+    margin: 10px auto 14px auto;
+    padding: 8px;
+    border-radius: 6px;
+    background: linear-gradient(to bottom, #4d0000, #1a0000);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-direction: column;
+}
+
+#randomReteta #reteta-rapida {
+    flex: 1;
+    background: burlywood;
+    background-image: url('./papirus-background.webp');
+    background-size: 100% 100%;
+    color: black;
+    color-scheme: only light;
+    padding: 14px 12px;
+    border-radius: 4px;
+    text-align: justify;
+    font-weight: 700;
+    line-height: 1.45;
+    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.25);
+}
+
 /* --- BUTOANE MENIU --- */
 .menu-1,
 .menu-2 {
