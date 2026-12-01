@@ -51,6 +51,7 @@ h2 {
     text-transform: uppercase;
     text-shadow: 1px 1px 1px black;
 }
+
 /* ANIMATIE TITLU */
 .stralucire-h1 {
     color: cyan;
@@ -69,7 +70,7 @@ h2 {
     50% {
         stroke-width: 1px;
         filter: drop-shadow(0 0 1px rgba(255, 255, 255, .7));
-        text-shadow: 0 0 4px rgba(255, 255, 255, .9);
+        text-shadow: 0 0 3px rgba(255, 255, 255, .9);
     }
 }
 
@@ -108,6 +109,7 @@ h2 {
 .menuType {
     margin-top: -.2em;
 }
+
 /* STILURI TROPAR SI CONDAC */
 #troparTitle,
 #condacTitle {
@@ -183,57 +185,6 @@ main {
         max-width: 1000px !important;
         margin: 0 auto !important;
     }
-}
-
-/* --- CHENAR TABLOU PENTRU CUVÂNT DE FOLOS --- */
-#randomCuvant {
-    margin: 10px auto 25px auto;
-    border: 7px solid #003377;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    background-size: 100% 100%;
-    color: white;
-    font-size: 1.2em;
-    text-shadow: .7px .7px .7px black;
-    color-scheme: only light;
-    padding: 14px 12px;
-    text-align: justify;
-    font-weight: 700;
-    line-height: 1.45;
-    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.25);
-}
-
-/* --- CHENAR TABLOU PENTRU REȚETĂ DE TIHNA --- */
-#randomReteta {
-    margin: 10px auto 25px auto;
-    border: 7px solid #4d0000;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
-    display: flex;
-    flex-direction: column;
-    flex: 1;
-    background-size: 100% 100%;
-    color: white;
-    font-size: 1.2em;
-    text-shadow: .7px .7px .7px black;
-    color-scheme: only light;
-    padding: 14px 12px;
-    text-align: justify;
-    font-weight: 700;
-    line-height: 1.45;
-    box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.25);
-}
-
-/* --- BUTOANE MENIU --- */
-.menu-1,
-.menu-2 {
-    background: linear-gradient(to bottom, #1e90ff, #001020);
-    color: cyan;
-    cursor: pointer;
-    border: 1px solid #1e90ff;
-    margin-bottom: 0;
-    width: 100%;
 }
 
 /* --- SECȚIUNILE ACORDEON --- */
@@ -313,29 +264,25 @@ article.column-page .menu-content {
 }
 
 .menu-1 {
-    background: linear-gradient(to bottom, #003366, #000a1a);
-    color: #00ffff;
+    background: linear-gradient(to bottom, #0280ff, #000a1a);
+    color: cyan;
     padding: 12px;
     cursor: pointer;
     margin-top: 10px;
     text-align: center;
     transition: all 0.01s;
+    transition: filter 0.3s ease, transform 0.2s ease !important;
 }
 
 .menu-2 {
-    background: linear-gradient(to bottom, #4d0000, #1a0000);
-    color: #ffcc66;
+    background: linear-gradient(to bottom, #aa0101, #1a0000);
+    color: cyan;
     padding: 12px;
     cursor: pointer;
     margin-top: 10px;
     text-align: center;
     transition: all 0.2s ease;
-}
-
-.menu-1,
-.menu-2 {
     transition: filter 0.3s ease, transform 0.2s ease !important;
-    border: 1px solid rgba(255, 255, 255, 0.2) !important;
 }
 
 .menu-1:hover,
@@ -347,10 +294,6 @@ article.column-page .menu-content {
 .menu-1:hover h3,
 .menu-2:hover h3 {
     color: white !important;
-}
-
-.menu-1 h3,
-.menu-2 h3 {
     margin: 0;
     transition: color 0.1s ease;
 }
@@ -449,15 +392,18 @@ article.column-page .menu-content {
 /* --- Container cu scroll pentru Calendarul Lunar (aprox. 7 rânduri vizibile) --- */
 #containerTabelLunar {
     max-height: 471px;
-    overflow-y: auto; /* Activare scroll vertical doar când este nevoie */
+    overflow-y: auto;
+    /* Activare scroll vertical doar când este nevoie */
     margin: 1px auto;
-    max-width: 750px;  /* Spațiu pentru bara de scroll */
+    max-width: 750px;
+    /* Spațiu pentru bara de scroll */
 }
 
 /* Stiluri bara de scroll pe papirus */
 #containerTabelLunar::-webkit-scrollbar {
     width: 0;
 }
+
 /* --- Stil 3D Embosat pentru Ziua Curentă în Calendar (Sus -> Jos) --- */
 .zi-curenta-3d {
     background: linear-gradient(to bottom, burlywood 0%, tan 100%) !important;

@@ -89,6 +89,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
+
 document.addEventListener('DOMContentLoaded', function () {
 
 
@@ -450,7 +451,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
     if (typeof genereazaEnciclopedia === "function") genereazaEnciclopedia();
     if (typeof activeazaMeniuri === "function") activeazaMeniuri();
-    if (typeof afiseazaElementeAleatorii === "function") afiseazaElementeAleatorii();
 
 
     // ============================================================
@@ -657,63 +657,6 @@ document.addEventListener('DOMContentLoaded', function () {
 // FUNCȚII AUXILIARE GLOBALE (ZONA 2)
 // ============================================================
 // ============================================================
-
-// RANDOM CUVANT SI RETETA
-let ultimaCheieCuvant = null;
-let ultimaCheieReteta = null;
-
-function alegeCheieAleatorie(obiectDate, cheieAnterioara) {
-    if (!obiectDate || typeof obiectDate !== 'object') return null;
-    const chei = Object.keys(obiectDate);
-    if (chei.length === 0) return null;
-    if (chei.length === 1) return chei[0];
-
-    const variante = chei.filter(k => k !== cheieAnterioara);
-    const indexAleator = Math.floor(Math.random() * variante.length);
-    return variante[indexAleator];
-}
-
-function egaleazaInaltimeChenare() {
-    const boxCuvant = document.getElementById('randomCuvant');
-    const boxReteta = document.getElementById('randomReteta');
-    if (!boxCuvant || !boxReteta) return;
-
-    // Resetăm mai întâi ca să putem măsura înălțimea naturală a conținutului
-    boxCuvant.style.minHeight = "";
-    boxReteta.style.minHeight = "";
-
-    // Egalăm doar pe ecrane medii/mari (unde sunt pe aceeași linie, col-md-6)
-    if (window.innerWidth >= 768) {
-        const inaltimeMaxima = Math.max(boxCuvant.offsetHeight, boxReteta.offsetHeight);
-        boxCuvant.style.minHeight = inaltimeMaxima + "px";
-        boxReteta.style.minHeight = inaltimeMaxima + "px";
-    }
-}
-
-function afiseazaElementeAleatorii() {
-    const containerCuvant = document.getElementById('cuvant-scurt');
-    if (containerCuvant && window.dateCuvant) {
-        const cheieCuvant = alegeCheieAleatorie(window.dateCuvant, ultimaCheieCuvant);
-        if (cheieCuvant && window.dateCuvant[cheieCuvant]) {
-            ultimaCheieCuvant = cheieCuvant;
-            containerCuvant.innerHTML = window.dateCuvant[cheieCuvant].textCuvant;
-        }
-    }
-
-    const containerReteta = document.getElementById('reteta-rapida');
-    if (containerReteta && window.dateReteta) {
-        const cheieReteta = alegeCheieAleatorie(window.dateReteta, ultimaCheieReteta);
-        if (cheieReteta && window.dateReteta[cheieReteta]) {
-            ultimaCheieReteta = cheieReteta;
-            containerReteta.innerHTML = window.dateReteta[cheieReteta].textReteta;
-        }
-    }
-
-    egaleazaInaltimeChenare();
-}
-
-window.addEventListener('load', egaleazaInaltimeChenare);
-window.addEventListener('resize', egaleazaInaltimeChenare);
 
 function genereazaEnciclopedia() {
     const config = [
