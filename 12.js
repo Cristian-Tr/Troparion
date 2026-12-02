@@ -20,7 +20,7 @@ window.dateLuna = {
     // 02 DECEMBRIE: Sf. Proroc Avacum
     // ============================================================
     "02": {
-        nume: "Sf. Cuv. Cleopa și Paisie de la Sihăstria <br> <span style='color: white;'>Sf. Cuv. Porfirie Kavsokalivitul; Sf. Proroc Avacum</span>",
+        nume: "Sf. Cuv. Cleopa și Paisie de la Sihăstria <br> <span style='color: white;'>Sf. Cuv. Porfirie Kavsokalivitul</span>",
         tropar: "Pe-ai Moldovei luceferi și pe stâlpii smereniei, care pe pământ cu credință într-un gând nevoitu-s-au, pe marele Cleopa cel smerit, pe gura tunătoare-a lui Hristos, și pe Paisie duhovnicul cel preablând cu râvnă să-i cinstim, zicând: Slavă Celui ce v-a slăvit pe voi, slavă Celui ce v-a întărit, slavă Celui ce minunați v-a arătat și rugători pentru noi.",
         condac: "Cu-a nevoințelor cunună-mpodobindu-vă, încununat-ați cu viețile Biserica, fericiților Paisie și Cleopa, ci luminii lui Hristos părtași făcându-vă, luminarea pocăinței străluciți-ne, să strigăm: Bucurați-vă, de-a pururi pomeniților.",
         culoare: "deepskyblue"

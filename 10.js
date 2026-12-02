@@ -239,7 +239,7 @@ window.dateLuna = {
     // 24 OCTOMBRIE: Sf. Mare Mc. Areta şi al celor împreună cu dânsul
     // ============================================================
     "24": {
-        nume: "Sf. Mare Mc. Areta; Sf. Mc. Valentin",
+        nume: "Sf. Mare Mc. Areta <br> Sf. Mc. Valentin",
         tropar: "Pentru durerile Sf. Mare Mucenic Areta şi al celor împreună cu dânsul, care pentru Tine au pătimit, fii Mi­lostiv Doamne şi toate durerile noastre le vindecă, Iubitorule de oameni, rugămu-ne Ţie.",
         condac: "Pricină de veselie ne-a venit nouă astăzi, praznicul celui purtător de lupte; pe care lăudându-l, slăvim pe Domnul, Cel Ce este întru Înălţime.",
         culoare: "white"

@@ -210,7 +210,7 @@ window.dateLuna = {
     // 21 AUGUST: Sf. Apostol Tadeu
     // ============================================================
     "21": {
-        nume: "Sf. Mc. Donat, Romul, Silvan şi Venust; <span style='color: white;'>Sf. Apostol Tadeu</span>",
+        nume: "Sf. Mc. Donat, Romul, Silvan şi Venust <br> <span style='color: white;'>Sf. Apostol Tadeu</span>",
         tropar: "Sfinte Apostol Tadeu, roagă pe Milostivul Dumnezeu, ca să dăruiască iertare de greşeli sufletelor noastre.",
         condac: "Prăznuirea Apostolului cea de bucurie a sosit, să o săvârşim astăzi cu veselie. Că el dă, celor ce-l cinstesc pe dânsul cu credinţă, izbăvire de păcate şi Dumnezeiască Tărie, căci are îndrăzneală ca un Dumnezeiesc tăinuitor al darului lui Hristos.",
         culoare: "deepskyblue"
@@ -300,7 +300,7 @@ window.dateLuna = {
     // 30 AUGUST: Sf. Ier. Varlaam, Mitropolitul Moldovei
     // ============================================================
     "30": {
-        nume: "Sf. Ier. Varlaam, Mitr. Moldovei; <span style='color: white;'>Sf. Ier. Alexandru, Patriarhul Constantinopolului</span>",
+        nume: "Sf. Ier. Varlaam, Mitr. Moldovei <br> <span style='color: white;'>Sf. Ier. Alexandru, Patriarhul Constantinopolului</span>",
         tropar: "Vrednic slujitor al lui Hristos și înțelept apărător al dreptei credințe, mare cinstitor al Sfintei Cuvioase Parascheva și credincios luminător al neamului românesc, Sfinte Ierarhe Varlaam, roagă pe Hristos-Dumnezeu să ocrotească și să mântuiască sufletele noastre.",
         condac: "Cu dumnezeieștile învățături strălucind, Părinte Sfinte, ai păstorit Biserica neamului tău și ai tâlcuit Evanghelia lui Hristos. Pentru aceasta, te-ai arătat, Sfinte Ierarhe Varlaam, ca un mare apărător al dreptei credințe.",
         culoare: "deepskyblue"
@@ -310,7 +310,7 @@ window.dateLuna = {
     // 31 AUGUST: Așezarea în raclă a brâului Maicii Domnului
     // ============================================================
     "31": {
-        nume: "Sf. Cuv. Macarie Protopsaltul; <span style='color: white;'>Așezarea în raclă a brâului Maicii Domnului</span>",
+        nume: "Sf. Cuv. Macarie Protopsaltul <span style='color: white;'>Așezarea în raclă a brâului Maicii Domnului</span>",
         tropar: "Născătoare de Dumnezeu pururea Fecioară, Acoperământul oamenilor, Veşmântul şi Brâul Preacuratului tău trup, puternic Acoperământ cetăţii tale ai dăruit prin naşterea ta cea fără sămânţă, Nestricată rămânând. Că întru tine şi firea se înnoieşte şi vremea. Pentru aceasta, te rugăm, pace cetăţii tale dăruieşte şi sufletelor noastre mare milă.",
         condac: "Cinstit Brâul tău, care a cuprins pântecele tău cel de Dumnezeu primitor, de Dumnezeu Născătoare, este putere nebiruită cetăţii tale şi vistierie de bunătăţi neîmpuţinată. Căci numai tu Singură ai născut, fiind pururea Fecioară.",
         culoare: "deepskyblue"
