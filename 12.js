@@ -42,7 +42,7 @@ window.dateLuna = {
     "04": {
         nume: "Sf. Mare Mc. Varvara <br> <span style='color: white;'>Sf. Cuv. Ioan Damaschin</span>",
         tropar: "Pe Sf. Mare Muceniţă Varvara să o cin­stim; că a sfărâmat cursele vrăjmasului şi ca o vrăbioară s-a izbăvit dintr-însele, cu ajutorul Armei Crucii, Preacinstita.",
-        condac: "Lui Hristos, Celui în Treime cu evlavie Lăudat, urmându-i tu, purtătoare de biruinţă, ai nimicit templele idolilor; şi luptând în mijlocul locului de pătimire, Sfântă Muceniţă Varvara, nu te-ai temut de ameninţările tiranilor, ceea ce ai avut îndrăznire băr­bătească, cu glas mare cântând pururea: cinstesc PreaSf. Treime, Dumnezeirea Cea Una.",
+        condac: "Lui Hristos, Celui în Treime cu evlavie Lăudat, urmându-i tu, purtătoare de biruinţă, ai nimicit templele idolilor; şi luptând în mijlocul locului de pătimire, Sfântă Muceniţă Varvara, nu te-ai temut de ameninţările tiranilor, ceea ce ai avut îndrăznire băr­bătească, cu glas mare cântând pururea: cinstesc PreaSfânta Treime, Dumnezeirea Cea Una.",
         culoare: "gray"
     },
 
