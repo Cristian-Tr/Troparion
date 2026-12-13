@@ -89,7 +89,6 @@ document.addEventListener('DOMContentLoaded', function () {
 
 
 
-
 document.addEventListener('DOMContentLoaded', function () {
 
 
@@ -358,6 +357,11 @@ document.addEventListener('DOMContentLoaded', function () {
         return { text: "", culoare: "white" };
     }
 
+    function apliceazaRosuPeDuminicaHtml(htmlText) {
+        if (!htmlText) return "";
+        return htmlText.replace(/color\s*:\s*[^;"']+/gi, "color: red");
+    }
+
     function ruleazaAfisajMacheta() {
         const crossElem = document.getElementById("colorCross");
         const memorialElem = document.querySelector(".prazniculZilei");
@@ -406,18 +410,27 @@ document.addEventListener('DOMContentLoaded', function () {
         }
 
         if (dateDeAfisat) {
-            if (memorialElem) memorialElem.innerHTML = dateDeAfisat.nume;
+            let numeAfisat = dateDeAfisat.nume;
+            if (ziSaptamanii === 0) {
+                numeAfisat = apliceazaRosuPeDuminicaHtml(numeAfisat);
+            }
+
+            if (memorialElem) memorialElem.innerHTML = numeAfisat;
             if (descElem) descElem.innerText = dateDeAfisat.tropar;
             if (condacElem) condacElem.innerText = dateDeAfisat.condac || "";
 
             let culoareFinala = dateDeAfisat.culoare || "white";
 
-            if (ziSaptamanii === 0 && (culoareFinala === "white" || culoareFinala === "incolor")) {
+            if (ziSaptamanii === 0) {
                 culoareFinala = "red";
             }
 
             if (crossElem) {
-                if (culoareFinala === "incolor") {
+                if (ziSaptamanii === 0) {
+                    crossElem.style.visibility = "visible";
+                    crossElem.style.opacity = "1";
+                    crossElem.style.color = "red";
+                } else if (culoareFinala === "incolor") {
                     crossElem.style.visibility = "hidden";
                     crossElem.style.opacity = "0";
                     culoareFinala = "white";
@@ -577,8 +590,9 @@ document.addEventListener('DOMContentLoaded', function () {
                 }
             }
 
-            if (ziSaptamaniiIterata === 0 && (culoareZi === "white" || culoareZi === "incolor")) {
+            if (ziSaptamaniiIterata === 0) {
                 culoareZi = "red";
+                numeSarbatoare = apliceazaRosuPeDuminicaHtml(numeSarbatoare);
             }
 
             let stilCruce = `margin-right: 3px;`;
