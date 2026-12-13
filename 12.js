@@ -111,7 +111,7 @@ window.dateLuna = {
     // ============================================================
     "11": {
         nume: "Sf. Cuv. Daniil Stâlpnicul",
-        tropar: "Stâlp al răbdării ai fost râv­nindstrămoşilor, cuvioase: Dreptului Iov întru patimi, Sfântului Iosif întru ispite; şi în trup viaţa celor fără de trup având, Sfinte Preacuvioase Daniil, părintele nostru, roagă-te lui Hristos Dumnezeu să mântuiască sufle­tele noastre.",
+        tropar: "Stâlp al răbdării ai fost râv­nind strămoşilor, cuvioase: Dreptului Iov întru patimi, Sfântului Iosif întru ispite; şi în trup viaţa celor fără de trup având, Sfinte Preacuvioase Daniil, părintele nostru, roagă-te lui Hristos Dumnezeu să mântuiască sufle­tele noastre.",
         condac: "Suindu-te pe stâlp, fericite, ai luminat lumea cu sfintele tale fapte şi ca o stea mult strălucitoare, ai depărtat, părinte, în­tunericul înşelăciunii. Pentru aceasta te rugăm pe tine, luminează şi acum, în inimile robi­lor tăi, lumina cea neapusă a cunoştinţei.",
         culoare: "incolor"
     },
