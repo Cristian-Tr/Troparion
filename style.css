@@ -1,28 +1,121 @@
+/* --- RESET MINIM --- */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+:root {
+    color-scheme: only light;
+}
+
 body {
     margin: 0;
     padding: 0;
-    background-color: black !important;
+    background-color: black;
     color-scheme: only light;
     overflow-x: hidden;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    line-height: 1.5;
 }
 
-/* ANIMATIE LITERA T */
-.stralucire-contur {
-    animation: culoare-contur 4.5s ease-in-out infinite;
+h1,
+h2,
+h3,
+h4,
+dl,
+dd,
+dt,
+hr {
+    margin: 0;
 }
 
-@keyframes culoare-contur {
+.text-center {
+    text-align: center;
+}
+
+/* --- HEADER & BRAND LOCKUP --- */
+.brand-header {
+    width: 100%;
+    padding-top: clamp(14px, 3vw, 32px);
+    padding-bottom: clamp(12px, 2.5vw, 24px);
+}
+
+.brand-wrap {
+    width: 100%;
+    padding: 0 8px;
+    text-align: center;
+}
+
+.brand-lockup {
+    display: inline-flex;
+    align-items: center;
+    gap: clamp(8px, 2.5vw, 14px);
+    text-align: left;
+    max-width: 100%;
+}
+
+.brand-logo {
+    height: auto;
+    width: clamp(40px, 10.5vw, 62px);
+    flex-shrink: 0;
+}
+
+.brand-texts {
+    width: clamp(220px, 68vw, 370px);
+}
+
+.brand-texts h1 {
+    color: cyan;
+    font-weight: 700;
+    line-height: 1;
+    text-transform: uppercase;
+}
+
+.brand-texts h1 svg,
+.brand-texts h2 svg {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.brand-texts h1 text {
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 35px;
+}
+
+.brand-texts h2 {
+    color: cyan;
+    font-weight: 300;
+    margin-top: 4px;
+    line-height: 1;
+}
+
+.brand-texts h2 text {
+    font-family: inherit;
+    font-weight: 300;
+    font-size: 25px;
+}
+
+/* ANIMATIE TITLU (optimizată pentru Lighthouse) */
+.stralucire-h1 {
+    color: cyan;
+    animation: pulseazaAlb 4.5s ease-in-out infinite;
+    will-change: opacity;
+}
+
+@keyframes pulseazaAlb {
 
     0%,
     100% {
-        stroke-width: 1px;
-        filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
+        opacity: 0.92;
+        text-shadow: 0 0 0px rgba(255, 255, 255, 0);
     }
 
     50% {
-        stroke-width: 1px;
-        filter: drop-shadow(0 0 7px rgba(255, 255, 255, .7));
+        opacity: 1;
+        text-shadow: 0 0 8px rgba(255, 255, 255, 0.85), 0 0 14px rgba(0, 255, 255, 0.6);
     }
 }
 
@@ -34,65 +127,22 @@ body {
     stroke-linejoin: round;
 }
 
-h1 {
-    color: cyan !important;
-    font-weight: 700;
-    margin-top: 9px;
-    text-shadow: 1px 1px 1px black;
-    text-transform: uppercase;
-    letter-spacing: .1em;
-}
-
-h2 {
-    color: cyan;
-    font-weight: 400;
-    text-transform: uppercase;
-    text-shadow: 1px 1px 1px black;
-}
-
-/* ANIMATIE TITLU */
-.stralucire-h1 {
-    color: cyan;
-    animation: pulseazaAlb 4.5s ease-in-out infinite;
-}
-
-@keyframes pulseazaAlb {
-
-    0%,
-    100% {
-        stroke-width: 1px;
-        filter: drop-shadow(0 0 0px rgba(255, 255, 255, 0));
-        text-shadow: 0 0 0px rgba(255, 255, 255, 0);
-    }
-
-    50% {
-        stroke-width: 1px;
-        filter: drop-shadow(0 0 1px rgba(255, 255, 255, .7));
-        text-shadow: 0 0 3px rgba(255, 255, 255, .9);
-    }
-}
-
 /* --- HEADER CU PAPIRUS --- */
 #papirus-header {
     width: 97%;
     max-width: 1000px;
-    margin: 1px auto;
-    margin-top: 17px;
-    margin-bottom: 17px;
-    background: burlywood;
-    background-image: url('./papirus-vertical.webp');
-    background-size: 100% 100%;
+    margin: 17px auto;
+    background: burlywood url('./papirus-vertical.webp') no-repeat center / 100% 100%;
     min-height: 35vw;
-    animation: fadeInEfect 1s ease-out;
-
-    /* Blocare înălțime minimă fixă pentru ecrane mari (peste 850px) */
-    @media (min-width: 990px) {
-        min-height: 330px;
-        /* Afisare completa papirusul pe desktop */
-    }
-
-    padding: 81px 7px 81px 7px;
+    padding: 81px 7px;
     color: white;
+    animation: fadeInEfect 1s ease-out;
+}
+
+@media (min-width: 990px) {
+    #papirus-header {
+        min-height: 330px;
+    }
 }
 
 /* STILURI CRUCE */
@@ -104,17 +154,13 @@ h2 {
     font-weight: bold;
 }
 
-.menuType {
-    margin-top: -.2em;
-}
-
 /* STILURI TROPAR SI CONDAC */
 #troparTitle,
 #condacTitle {
     color: white;
     font-size: 1.2em;
     font-weight: 700;
-    margin-top: .3em;
+    margin-top: 0.3em;
     margin-bottom: 0.1em;
     text-shadow: 0.7px 0.7px 0.7px black;
 }
@@ -127,36 +173,40 @@ h2 {
     text-align: justify;
     padding: 1px 7px;
     max-width: 100%;
+    margin: 0 auto;
     display: block;
     text-shadow: 0.7px 0.7px 0.7px black;
 }
 
 b {
-    text-shadow: .7px .7px .7px black;
+    text-shadow: 0.7px 0.7px 0.7px black;
 }
 
 .prazniculZilei {
     font-size: 1.25em;
     font-weight: 900;
-    margin-top: -.2em;
-    margin-bottom: .3em;
+    margin-top: -0.2em;
+    margin-bottom: 0.3em;
     display: block;
-    text-shadow: .7px .7px .7px black;
+    text-shadow: 0.7px 0.7px 0.7px black;
 }
 
 .menuType {
     font-size: 1.2em;
     font-weight: 700;
-    margin-bottom: .3em;
+    margin-top: -0.2em;
+    margin-bottom: 0.3em;
     display: block;
-    text-shadow: .7px .7px .7px black;
+    text-shadow: 0.7px 0.7px 0.7px black;
     min-height: 1.5em;
     line-height: 1.5em;
 }
 
 h3 {
+    text-transform: uppercase;
     color: cyan;
     font-weight: 400;
+    font-size: 1.35rem;
     padding-top: 7px;
     padding-bottom: 9px;
     text-shadow: 1px 1px 1px black;
@@ -170,22 +220,58 @@ h4 {
 
 small {
     color: cyan;
+    font-size: 0.875em;
 }
 
-/* ANIMATII */
+/* --- CONTINUT & GRILA RESPONSIVA --- */
 header,
 main {
     animation: fadeInEfect 1s ease-out;
 }
 
-@media (min-width: 992px) {
-    #secondZone {
-        max-width: 1000px !important;
-        margin: 0 auto !important;
+#secondZone {
+    width: 97%;
+    max-width: 1000px;
+    margin: 16px auto;
+}
+
+.columns-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+}
+
+@media (min-width: 768px) {
+    .columns-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
     }
 }
 
+.column-box {
+    min-width: 0;
+}
+
+.section-icon {
+    display: inline-block;
+    width: 75px;
+    height: 75px;
+    vertical-align: middle;
+}
+
+.icon-suflet {
+    padding: 7px 7px 9px 7px;
+}
+
+.section-heading {
+    margin-bottom: 17px;
+}
+
 /* --- SECȚIUNILE ACORDEON --- */
+article.column-page {
+    margin-bottom: 4px;
+}
+
 article.column-page .menu-content {
     display: none;
     padding: 0;
@@ -193,44 +279,36 @@ article.column-page .menu-content {
 }
 
 .category dl {
-    margin: 10px auto;
+    margin: 0;
     padding: 0;
-    max-height: 700px;
-    overflow-y: auto;
+    max-height: none;
+    overflow-y: visible;
 }
 
 .category dt {
     position: sticky;
     top: 0;
     z-index: 10;
-    text-shadow: .7px .7px .7px black;
-    background: burlywood;
-    background-image: url('./papirus-half.webp');
-    background-size: 100% 100%;
+    text-shadow: 0.7px 0.7px 0.7px black;
+    background: burlywood url('./papirus-half.webp') no-repeat center / 100% 100%;
     padding: 7px;
     margin-top: 1.2px;
     cursor: pointer;
     display: block;
 }
 
-/* TITLURI LISTE CONTINUTURI */
 .category dt .titlu-subiect {
     color: black !important;
     color-scheme: only light;
     font-weight: 700;
     font-size: 1.35em;
-    text-shadow: .3px .3px .3px black;
-    margin-top: .3em;
-    margin-bottom: -.2em;
-    margin-left: 0;
-    margin-right: 0;
+    text-shadow: 0.3px 0.3px 0.3px black;
+    margin: 0.3em 0 -0.2em 0;
     display: block;
 }
 
 .category dd {
-    background: burlywood;
-    background-image: url('./papirus-background.webp');
-    background-size: 100% 100%;
+    background: burlywood url('./papirus-background.webp') no-repeat center / 100% 100%;
     padding: 17px 7px 7px 7px;
     margin-top: 1.25px;
     font-weight: 700;
@@ -239,46 +317,40 @@ article.column-page .menu-content {
     z-index: 1;
 }
 
-/* CONTINUT LISTE */
 .category dd .text-continut {
     color: black !important;
     color-scheme: only light;
     font-weight: 700;
     font-size: 1.25em;
-    text-shadow: .1px .1px .1px black;
+    text-shadow: 0.1px 0.1px 0.1px black;
     text-align: justify;
     white-space: pre-line;
     word-wrap: break-word;
-    margin-bottom: .3em;
-    margin-left: 0;
-    margin-right: 0;
+    margin: 0 0 0.3em 0;
     display: block;
 }
 
-.category dl {
-    max-height: none !important;
-    overflow-y: visible !important;
-    padding-right: 0;
+.menu-1,
+.menu-2 {
+    color: cyan;
+    padding: 12px;
+    cursor: pointer;
+    margin-top: 10px;
+    text-align: center;
+    transition: filter 0.3s ease, transform 0.2s ease;
 }
 
 .menu-1 {
     background: linear-gradient(to bottom, #0280ff, #000a1a);
-    color: cyan;
-    padding: 12px;
-    cursor: pointer;
-    margin-top: 10px;
-    text-align: center;
-    transition: filter 0.3s ease, transform 0.2s ease !important;
 }
 
 .menu-2 {
     background: linear-gradient(to bottom, #aa0101, #1a0000);
-    color: cyan;
-    padding: 12px;
-    cursor: pointer;
-    margin-top: 10px;
-    text-align: center;
-    transition: filter 0.3s ease, transform 0.2s ease !important;
+}
+
+.menu-1 h3,
+.menu-2 h3 {
+    padding: 0;
 }
 
 .menu-1:hover,
@@ -289,8 +361,7 @@ article.column-page .menu-content {
 
 .menu-1:hover h3,
 .menu-2:hover h3 {
-    color: white !important;
-    margin: 0;
+    color: white;
     transition: color 0.1s ease;
 }
 
@@ -350,29 +421,60 @@ article.column-page .menu-content {
     }
 }
 
-/* --- Stiluri Papirus pentru Calendar Lunar --- */
+/* --- CALENDAR LUNAR PAPIRUS --- */
 .calendar-lunar-papirus {
     width: 100%;
     max-width: 1000px;
-    margin: 1px auto;
-    margin-top: 43px;
-    background: burlywood;
-    background-image: url('./papirus-vertical.webp');
-    background-size: 100% 100%;
+    margin: 43px auto 1px auto;
+    background: burlywood url('./papirus-vertical.webp') no-repeat center / 100% 100%;
     color: #2b1d0c;
-    box-sizing: border-box;
-    padding: 57px 0px 71px 0px;
+    padding: 57px 0 71px 0;
     animation: fadeInEfect 1s ease-out;
 }
 
-/* Stil pentru tabelul așezat pe papirus */
+.calendar-controls {
+    margin-top: 2px;
+    margin-bottom: 17px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    align-items: center;
+}
+
+.calendar-control-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cal-arrow {
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-shadow: 1px 1px 1px black;
+    font-size: 1.25em;
+    color: white;
+}
+
+.cal-display {
+    font-size: 1em;
+    color: white;
+    font-weight: bold;
+    text-shadow: 1px 1px 1px black;
+    padding: 7px;
+    border: 1px solid white;
+    border-radius: 3px;
+    min-width: 80px;
+    background: transparent;
+}
+
 #tabelCalendarLunar {
     width: 100%;
     border-collapse: collapse;
     margin: 3px auto;
     text-align: left;
     color: #2b1d0c;
-    text-shadow: .7px .7px .7px black;
+    text-shadow: 0.7px 0.7px 0.7px black;
 }
 
 #tabelCalendarLunar tr {
@@ -384,22 +486,17 @@ article.column-page .menu-content {
     vertical-align: middle;
 }
 
-/* --- Container cu scroll pentru Calendarul Lunar (aprox. 7 rânduri vizibile) --- */
 #containerTabelLunar {
     max-height: 471px;
     overflow-y: auto;
-    /* Activare scroll vertical doar când este nevoie */
     margin: 1px auto;
     max-width: 750px;
-    /* Spațiu pentru bara de scroll */
 }
 
-/* Stiluri bara de scroll pe papirus */
 #containerTabelLunar::-webkit-scrollbar {
     width: 0;
 }
 
-/* --- Stil 3D Embosat pentru Ziua Curentă în Calendar (Sus -> Jos) --- */
 .zi-curenta-3d {
     background: linear-gradient(to bottom, burlywood 0%, tan 100%) !important;
     border-top: 1px solid rgba(255, 255, 255, 0.4);
@@ -412,11 +509,30 @@ article.column-page .menu-content {
     position: relative;
 }
 
-/* Asigurăm că rândul curent nu moștenește linia maro de jos de la tabel */
 #tabelCalendarLunar tr.zi-curenta-3d {
     border-bottom: none !important;
 }
 
-:root {
-    color-scheme: only light;
+/* --- FOOTER --- */
+.site-footer {
+    width: 97%;
+    max-width: 1000px;
+    margin: 35px auto 0 auto;
+    padding-bottom: 60px;
+    color: cyan;
+    opacity: 0.7;
+    font-size: 0.95em;
+}
+
+.footer-divider {
+    border: 0;
+    border-top: 1px solid cyan;
+    width: 30%;
+    margin: 17px auto;
+}
+
+.author-photo {
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 4px;
 }
