@@ -5,7 +5,7 @@ window.dateCitate = [
 
                           Să iubeşti pe Domnul Dumnezeul tău cu toată inima ta, cu tot sufletul tău şi cu tot cugetul tău.
                           Aceasta este marea şi întâia poruncă. Iar a doua, asemenea acesteia, este: Să iubeşti pe aproapele tău ca pe tine însuţi.
-                          În aceste două porunci se cuprind toată Legea şi prorocii. (Matei 22,35)
+                          În aceste două porunci se cuprind toată Legea şi prorocii. (Matei 22,37-39)
 
                           Să nu vă jurați nicidecum, nici pe cer, fiindcă este tronul lui Dumnezeu, nici pe pământ, fiindcă este așternut al picioarelor Lui, nici pe Ierusalim, fiindcă este cetate a marelui Împărat, nici pe capul tău să nu te juri, fiindcă nu poți să faci un fir de păr alb sau negru.
                           Ci cuvântul vostru să fie: Ceea ce este da, da; și ceea ce este nu, nu; iar ce e mai mult decât acestea, este de la cel viclean. (Matei 5,33)
@@ -66,7 +66,9 @@ window.dateCitate = [
                           
                           Iar cel ce aude, dar nu face, este asemenea omului care și-a zidit casa pe pământ, fără temelie, și, izbind în ea puhoiul de ape, îndată a căzut și prăbușirea acelei case a fost mare. (Luca 6, 49)
                           
-                          Cel ce nu este cu Mine este împotriva Mea; şi cel ce nu adună cu Mine risipeşte. (Luca 11, 23) 
+                          Să iubeşti pe Domnul Dumnezeul tău din toată inima ta şi din tot sufletul tău şi din toată puterea ta şi din tot cugetul tău, iar pe aproapele tău ca pe tine însuţi. (Luca 10, 27)
+                          
+                          Cel ce nu este cu Mine este împotriva Mea; şi cel ce nu adună cu Mine risipeşte. (Luca 11, 23)
                           
                           Oricine va mărturisi pentru Mine înaintea oamenilor, şi Fiul Omului va mărturisi pentru  el înaintea îngerilor lui Dumnezeu. (Luca 12, 8)
                           
@@ -218,17 +220,6 @@ window.dateCitate = [
                           Bărbatul căsătorit este lucrătorul dinafară, femeia căsătorită este grija dinăuntru.
                           
                           Se tem de moarte doar aceia care nu cred în Inviere!
-`
-    },
-    {
-        subjectName: "Grigorie Teologul",
-        citat: `Învățăturile Sfântului Ierarh Grigorie Teologul
-
-                          Nimic nu e mai jalnic ca vorbirea despre Dumnezeu, stând în afară de Dumnezeu.
-                          
-                          Cel mai bogat om, este cel care se mulțumește cu ce are.                
-
-                          Pe unii oameni îi vindeci cu cuvântul; pe alții numai cu pilda vieții tale.
 `
     },
     {
@@ -480,50 +471,6 @@ window.dateCitate = [
 `
     },
     {
-        subjectName: "Antim Ivireanul",
-        citat: `Învățăturile Sfântului Ierarh Antim Ivireanul
-
-                          Ce folos este a fi galbeni și ofiliți de post, iar de pizmă și ură să fim aprinși? Ce folos este a nu bea vin și a fi beți de veninul mâniei?
-
-                          Dumnezeu pe aceia îi iubește și îi cinstește, care se feresc de cele oprite.
-                          
-                          Se cuvine întâi să lăsăm răutatea, jafurile, strâmbătăţile, urâciunea, vrajba, zavistia şi atunci să ne rugăm, pentru că atunci vom afla ascultătoare urechile lui Dumnezeu.
-                          
-                          Să nu ne trufim întru inimile noastre, pentru orice ce bine am face, că ne vom pierde plata ostenelii şi în scurt să ne ferim de toate lucrurile cele rele şi necuvioase, care ne vatămă la suflet şi se bucură vrăjmaşul nostru diavolul de ele, ci numai să poftim pururea să facem fapte bune şi plăcute lui Dumnezeu, pentru că rămân fără de moarte şi vom lua plată la ceruri pentru ele."
-                          
-                          Să nu ne lunecăm cu firea spre lucrurile cele deşarte ale lumii, pentru că sunt toate trecătoare şi mincinoase.
-                          
-                          Cuvine-se omului să se bucure de bunătatea cea mare a lui Dumnezeu și să se teamă cu cutremur de mărirea Lui.
-                          Încă să ceară ajutorul și mila Lui cea bogată. Că, fără mila Lui, nu vom putea face nimic spre mântuirea sufletelor noastre.
-                          
-                          Precum nu este cu putință a trăi cineva pe pământ fără de hrană trupească, fără îmbrăcăminte și fără somn, așa nu poate trăi nici fără aceste trei bunătăți, care sunt credința, nădejdea și dragostea.
-                          
-                          Precum cere împăratul dăjdii (impozite) de la noi, așa ne cere și Dumnezeu credință și fapte bune.
-                          
-                          Să ne spălăm păcatele cu spovedania, mărturisindu-ne înaintea duhovnicilor noștri cu frică și cu inima înfrântă, pârându-ne pe noi înșine, ca înaintea lui Dumnezeu, Să nu dăm pricina (vina) pe alții, sau să zicem că de nevoie sau din neputință am făcut păcatul, că nu ne va folosi la nimic, precum nu s-a folosit nici Adam.
-                          Că vrând Dumneu să-l aducă la pocăință, în loc a-și cunoaște greșeala și a-și mărturisi păcatul, el făcea pe Dumnezeu vinovat că i-a dat femeie.                     
-
-                          Spovedania să o facem cu gândul de a nu mai greși de acum înainte.
-                          
-                          Cu rugăciunea să cerem de la Dumnezeu mântuire sufletelor noastre.
-                          
-                          Cu postul să ne ușurăm trupul, să ne limpezim mintea și să ne bucurăm sufletul, ca să vină darul lui Dumnezeu asupra noastră.
-                          
-                          Iar postul să-l facem cu rugăciuni amestecat. Că precum nu sunt dulci bucatele fără sare, așa nici postul fără rugăciune.
-
-                          Cu milostenia să îmblânzim pe Dumnezeu, dând cu dragoste din milă economiile noastre cele drepte. Atunci și noi vom fi miluiți de Dumnezeu.
-                          Iar de vom da milă din jafuri, mai multă osândă vom câștiga.
-                          
-                          Fără de credință nu este cu putință să ne mântuim. Locașul ei este inima omului și viața ei sunt faptele cele bune.
-                          
-                          Credința, rezemându-se pe dragoste, crește, se mărește și face roade bunătăților, că pământul credinței este dragostea.
-                          
-                          Nu este cu putință să împărățească cineva împreună cu Hristos în cer, de nu va urma aici pe urmele lui Hristos cu Crucea.
-                          
-                          Precum nu poate trăi trupul omului fără de hrană simțitoare, așa nici sufletul nu poate trăi fără hrana cea duhovnicească, care ste cuvântul lui Dumnezeu.
-`
-    },
-    {
         subjectName: "Ioan Damaschin",
         citat: `Învățăturile Sfântului Cuvios Ioan Damaschin
 
@@ -554,25 +501,6 @@ window.dateCitate = [
                           Dumnezeu poate câte vrea, dar nu vrea câte poate.
                           
                           Pentru că prin pom a venit moartea, trebuia ca printr-un lemn să se dăruiască viaţa şi învierea.
-`
-    },
-    {
-        subjectName: "Simeon Noul Teolog",
-        citat: `Învățăturile Sfântului Cuvios Simeon Noul Teolog
-
-                          Binele nu e bine când nu se face bine.
-                          
-                          Postul este doctorul sufletelor noastre.                     
-
-                          Când nu vom mai stăpâni nimic din lumea aceasta, atunci le vom fi dobândit pe toate prin credinţă.
-                          
-                          Să-ţi fie conştiinţa oglinda supunerii tale şi-ţi va fi de ajuns.                       
-
-                          Să nu te tulburi de cazi în fiecare zi, nici să ieşi din luptă. Ci stai bărbăteşte şi, cu siguranţă, îngerul care te păzeşte va preţui răbdarea ta. Rana ta este uşor de tămăduit cât este încă proaspătă  şi caldă. Dar cele învechite, neîngrijite şi învârtoşate, sunt greu de vindecat şi au nevoie de  multă osteneală, de fier, de brici şi de focul ce le însoţeşte pentru vindecare.
-                          
-                          Blândeţea este starea nemişcată a sufletului care rămâne aceeaşi în necinstiri ca şi în laude.
-                          
-                          Domnul a primit să ia asupra Sa chipul fiecărui om lipsit și să Se unească pe Sine cu fiecare, ca fiecare, văzând pe fratele său ca pe Dumnezeu, să-l primească și să-l socotească ca pe Acela și să deșerte avutul său spre slujirea lui, precum și Hristos Și-a vărsat sângele Său pentru mântuirea noastră.
 `
     },
     {
@@ -655,292 +583,6 @@ window.dateCitate = [
                           Cine a împlinit o poruncă să aştepte ispita pentru ea, căci dragostea faţă de Hristos se probează prin cele potrivnice.                      
 
                           Rugăciunea este maica tuturor virtuţilor.
-`
-    },
-    {
-        subjectName: "Paisie Aghioritul",
-        citat: `Învățături ale Sfântului Cuvios Paisie Aghioritul
-
-                          Atunci când celălalt este mânios, orice i-ai spune nu poţi face nimic. Este mai bine ca în clipa aceea să taci şi să te rogi.
-                          
-                          Oamenii depărtați de Dumnezeu sunt cei mai nefericiți din lume și în viața aceasta și în cea viitoare, cea veșnică.                         
-
-                          Când gândurile vă necăjesc, să nu le daţi absolut nici o importanţă. Lăsaţi câinii să latre.
-                          
-                          Mirenii, orice lucru îl au de făcut, duminică se hotărăsc să-l facă. Caută vreo duminică pentru lucrul acesta, vreo sărbătoare pentru celălalt, și vine peste ei urgia lui Dumnezeu.
-                          
-                          Lucrurile mai presus de fire pot fi înţelese doar prin puterea credinţei.
-                          
-                          Oamenii care au dragoste și bunătate se aseamănă cu îngerii care transmit bucurie și veselie, oriunde s-ar afla.
-                          
-                          Pentru cei întru Hristos, diavolul seamănă cu un câine fără dinţi.
-                          
-                          Frica este consecinţa minciunii.
-                          
-                          Dragostea şi smerenia sunt grele pentru diavol şi uşoare pentru om.                      
-
-                          Paşaportul pentru Rai are neapărată nevoie de viza încercărilor.
-                          
-                          Când lucrăm în zile de sărbătoare, dăm drepturi diavolului şi de la început intră în lucrările noastre.
-                          
-                          Când omul îşi recunoaşte cu smerenie starea sa păcătoasă, atunci este recunoscut de oameni ca fiind un om al lui Dumnezeu.
-                          
-                          În fiecare acţiune a ta, chiar şi în cea mai mică mişcare a ta, Dumnezeu să fie centrul.
-                          Îndreaptă către Dumnezeu întreaga ta fiinţă.
-                          
-                          Dacă te îndrepţi pe tine însuţi, imediat se îndreaptă o părticică din Biserică.
-                          Dacă aceasta ar fi făcut-o toţi, Biserica s-ar fi îndreptat.
-                          Însă astăzi oamenii se preocupă de toate celelalte subiecte, dar nu se preocupă de ei înşişi.
-                          Pentru că a te preocupa de alţii este mai uşor.
-                          
-                          În vremurile noastre, păcatul a devenit modă.
-                          
-                          Femeia este doamna casei, dar şi o mare servitoare, iar bărbatul este stăpânul casei, dar şi hamalul ei.                          
-
-                          Războiul trupesc, firesc se retrage cu postul, privegherea, rugăciunea, dar numai atunci când nu există mândrie.                       
-
-                          Când omul nu acceptă laudele oamenilor, ci lucrează numai pentru Dumnezeu, atunci este răsplătit de Dumnezeu în această viaţă cu Harul Său îmbelşugat, iar în cealaltă cu bunătăţile Raiului.
-                          
-                          Nu există om mai nesocotit decât lacomul de bani, care adună mereu şi totdeauna trăieşte în lipsă şi în cele din urmă îşi cumpără iadul cu economiile pe care şi le-a adunat.
-                          
-                          Dragostea trupească îi uneşte la exterior pe oamenii lumeşti, dar numai atâta vreme cât există factori lumeşti, şi îi desparte atunci când ele dispar, ducându-i astfel la pierzare;
-                          Atunci când există dragostea duhovnicească, cea scumpă, chiar dacă unul dintre soţi îşi pierde aceşti factori, aceasta nu numai că nu-i desparte, ci îi uneşte şi mai mult.
-
-                          Numai lângă Dumnezeu află omul bucuria cea adevărată şi veşnică.                       
-
-                          Simplificaţi-vă viaţa ca să se îndepărteze stresul.                       
-
-                          Dumnezeu face minuni când cineva participă cu inima sa la durerea celuilalt.
-`
-    },
-    {
-        subjectName: "Paisie Olaru",
-        citat: `Învățăturile Sfântului Cuvios Paisie Olaru de la Mânăstirea Sihăstria
-
-                          Uneori Dumnezeu pe cei tineri îi ridică din trup devreme, ca să nu greșească, iar pe unii din bătrâni îi îngăduie și îi rabdă să trăiască mai mult ca să se pocăiască.
-                          
-                          Lumea este plină de vorbe, dar puţini sunt care pun poruncile Evangheliei în practică.
-
-                          Dacă fugi de copii, fugi de mântuire. Nici să nu rămâi la un singur copil, ca să nu-l pierzi și pe acela. Mai sănătoși sunt copiii mulți în casă.
-                          
-                          Femeia ucigaşă de copii şi plină de păcate să-şi plângă toată viaţa păcatele, cu post şi lacrimi şi prin milostenie să îngrijească de copii orfani şi de bolnavi, după sfatul duhovnicului ei.                      
-
-                          După lepădarea de credinţă, cel mai mare păcat care se face în lume este uciderea de prunci.
-                          Aceste două păcate atrag grabnica mânie și pedeapsă a lui Dumnezeu peste oameni.
-                          
-                          Tinerețea este ca o floare de primăvară, iar bătrânețea este ca soarele la asfințit.
-                          
-                          Cea mai mare faptă bună este a îngriji de cei bolnavi. Mare lucru este a ne alătura cu cel ce pătimește, să luăm parte la durerea lui.
-                          
-                          Canonul bolnavului este patul suferinţei. Să rabzi boala cu mulţumire şi te mântuieşti.
-                          
-                          Precum este focul pentru aur, aşa sunt ispitele vieţii pentru noi. Ne întăresc, ne călesc, ne dau mai multă credinţă, ne smeresc şi ne învaţă să ne rugăm şi să cerem sfat.
-                          
-                          Cine este bun, mai bun să se facă şi cine a biruit ispita, să se roage pentru cel care este în ispită. Ispitele le biruim prin rugăciune, prin post, prin spovedanie şi îndelungă răbdare.
-                          
-                          După furtună vine şi senin, cu darul lui Hristos.
-                          
-                          Să te mărturisești regulat, că da­că mături casa mai des, ți-i drag să stai în ea.
-                          Dacă speli cămașa, ți-i drag s-o îmbraci. Căci dacă se face mult gunoi în casă, este mai greu de scos afară. Să te mărturisești mai des — dacă nu în fiecare săptămână, măcar în fiecare lună
-                          
-                          Dacă am putea face noi tot ce învăţăm pe alţii, am fi sfinţi!
-
-                          Boala intră cu căruța și iese cu lingurița.
-`
-    },
-    {
-        subjectName: "Cleopa Ilie",
-        citat: `Învățături ale Sfântului Cuvios Cleopa Ilie de la Mânăstria Sihăstria
-
-                          Să aveți către Dumnezeu inimă de fiu, către voi minte de judecător și către aproapele inimă de mamă!
-                          
-                          Rugăciunea curată este atunci când zici cu gura, înțelegi cu mintea și simți cu inima.
-                          
-                          Smerenia se naște din ascultare fără cârtire.
-                          
-                          Rugăciunea nu este condiționată de timp sau de loc. Rugăciunea este hrana și viața sufletului.
-                          Precum trupul, fără mâncare și băutura, moare; tot așa și sufletul, fără rugăciune, moare.                        
-
-                          Nici un lucru să nu faci, până nu te însemnezi cu Sfânta Cruce! Și nu te vei mai teme atunci de farmece sau de descântece sau de vrăji.
-                          
-                          Ferice de cel ce rabdă boala cu mulţumire, că Dumnezeu, văzând asta, îl vindecă fără doctori.
-                          Cine mulțumește lui Dumnezeu în boală, este un martir de bunăvoie.
-                          
-                          Nimic nu este mai uşor decât a învăţa pe alţii şi nimic nu este mai greu decât a face ceea ce înveţi pe alţii.                      
-
-                          Postu-i maica sănătăţii şi lungimea vieţii!
-                          
-                          Niciodată să nu dai sfat nimănui, până când nu l-ai trăit tu! Cel ce dă sfat, dar el nu l-a trăit, este ca izvorul de apă pictat pe perete.                        
-
-                          Omul se mântuieşte oriunde dacă are trei fapte bune: credinţa dreaptă în Iisus Hristos, faptele bune şi smerenia. Iar cine nu le are pe acestea nu se mântuieşte nicăieri.
-                          
-                          Când faci pomelnic pune şi unul sau doi săraci, sau o văduvă pe care nu are cine o pomeni şi a murit săraca. Este mare pomană.
-                          Asta se cheamă milostenie  duhovnicească.
-                          Este mai mare decât aceea când îi dai o haină sau o mâncare omului, că-l ajuţi dincolo, în veşnicie.                       
-
-                          Nu pune bază că azi eşti sănătos, că eşti frumos, că eşti bogat, că eşti tânăr!
-                          Viaţa noastră este scurtă. Să trăim aici pentru viaţa cea veşnică.
-                          
-                          Rugăciunea, citirea cărţilor bune, ascultarea şi respectul faţă de părinţi, frica de Dumnezeu şi exemplul personal dat de tata şi mama sunt cele mai sigure căi şi mijloace de educare şi creştere creştinească a copiilor.
-                          
-                          Omul care are frică de Dumnezeu nu trebuie să-l păzească nimeni să nu fure, sau să nu fie curvar, sau beţiv, sau hoţ, sau să nu facă rău. Cel ce are frica lui Dumnezeu şi ziua şi noaptea pururea veghează asupra lui: să nu gândesc ceva rău asupra omului, să nu vorbesc ceva rău că-i păcat, să nu fac ceva rău că-i păcat!                      
-
-                          Să trăim aici pentru Rai, pentru bucuria cea fără de margini care ne aşteaptă dincolo de mormânt!
-                          
-                          Patru anotimpuri are viaţa noastră. Primăvara este copilăria; vara este tinereţea; toamna este bătrâneţea.
-                          Şi iarna, gata, este sfârşitul aproape!
-                          
-                          Milostenia și postul sunt aripile rugăciunii. Rugăciunea noastră niciodată nu zboară mai repede la Dumnezeu ca atunci când e ajutată de post și milostenie.                      
-
-                          Să nu socotim vreodată că am făcut început bun. Ci să ne rugăm ca să punem început bun. Niciodată nu este prea târziu pentru a pune început bun.
-`
-    },
-    {
-        subjectName: "Neagoe Basarab",
-        citat: `Învățăturile Sfântului Domnitor Neagoe Basarab
-
-                          Dragostea face sufletele să vorbească cu îngerii.
-                          
-                          Cu cinstea nici un bine nu se aseamănă.
-                          
-                          Precum viermele și volbura se înfășoară pe pom și-l usucă și nu face rod, așa și trufia strică rodul cel bun.                    
-                          
-                          Cine-şi păzeşte gura, acela îşi ridică mintea sus.
-                          
-                          Lumea e o groapă care este plină de cursele morţii.
-                          
-                          Şi de ai făcut lucruri bune, tu nu te lăuda.
-`
-    },
-    {
-        subjectName: "Arsenie Papacioc",
-        citat: `Învățături ale Părintelui Arsenie Papacioc
-
-                          Se spune că Maica Domnului este supărată pe toți aceia care nu-i cer niciodată nimic!
-                          Ea este o nouă lume și cât poate Dumnezeu cu puterea, poate și Maica Domnului cu rugăciunea.
-                          
-                          Să fiţi veseli! Oricare ar fi motivul unei întristări sau al unei mâhniri, este numai de la draci! N-avem motive.
-                          
-                          În iad cei mai mulţi sunt dintre cei care au vorbit de rău. Vorbesc de rău şi se motivează: Ce, numai eu vorbesc? Da, ce, eu n-am dreptate ? Nu! N-ai dreptate! Şi ce te
-                          interesează că vorbeşte acela de rău ? Că poate dracul vorbeşte prin acela!
-                          
-                          Anticoncepţionalele şi alte mijloace asemănătoare sunt fraudă conjugală şi atentat împotriva planurilor lui Dumnezeu.
-                          Deci e o mare greşeală.
-                          
-                          Să nu credeţi că Mântuitorul a vorbit numai pentru veacul respectiv. A vorbit pentru toate timpurile.
-                          Şi atunci sigur că nu o să-l urmăm pe Tutankhamon sau pe Budha.
-                          Noi Îl urmăm pe Hristos.
-                          
-                          Naşterea de prunci nu este scop căsniciei, este o consecinţă. Scopul este stimularea reciprocă spre mântuire.
-                          
-                          Diavolul este un tolerat, nu este o putere. Atacă permanent, dar dacă te rogi cu insistență, nu are nici un fel de putere.Dacă te închini, închinarea și crucea au o foarte mare putere asupra lui.
-                          
-                          Atunci când facem crucea ne plecăm Sfintei Treimi. De aceea fuge dracul de cruce!
-                          Dar dacă o faci aşa, ca şi cum ai cânta la mandolină, atunci nu ştiu care draci vor mai fugi, mai mult îi încurajezi.
-                          
-                          Orice clipă poate fi un timp grozav de important pentru mântuirea noastră și, dacă nu trăim clipa prezentă nu o trăim nici pe următoarea, și asa mai departe.
-                          
-                          Dacă nu poţi să-ţi iubeşti vrăjmaşii, măcar să nu-i urăşti şi nu mai eşti în baltă, ci pe treaptă.
-                          
-                          Femeile sunt ca florile: toate sunt frumoase, dar fiecare în felul ei. Bărbatul trebuie să se plece să o ia - adică să-i arate eleganţă, preţuire. Atunci floarea îşi arată şi mirosul, şi calităţile ascunse, pentru că tu ai ştiut să răscoleşti adâncurile şi ai făcut din ea ceea ce nu ştia ea că este.
-                          
-                          Smerenia este arta de a sta la locul tău.
-                        
-                          Am văzut oameni pe patul de moarte, care toți doreau să mai traiască o zi.
-                          Îmi dădeam seama de starea lui disperată, căci începuse să vadă ceea ce de fapt îi spusese Biserica: duhurile rele; pe urmă, procesul conștiinței și al poruncilor.
-`
-    },
-    {
-        subjectName: "Teofil Părăian",
-        citat: `Învățăturile Părintelui Teofil Părăian
-
-                          Cine nu se roagă dimineaţa şi seara, cine nu-şi face vreme de Dumnezeu, acela poate să ştie că nici n-are Dumnezeu.
-                          Dacă ai Dumnezeu, nu poţi ocoli pe Dumnezeu.
-                          
-                          În principal, mântuirea ni se dă prin har, iar faptele bune ne fac receptivi pentru harul prin care primim mântuirea.                       
-
-                          Roagă-te cum poţi, ca să ajungi să te rogi cum trebuie.
-                          
-                          În mintea strâmbă şi lucrul drept se strâmbă.
-                          
-                          Prin gânduri ne înălțăm și tot prin gânduri ne coborâm. Dacă ocrotim în mintea noastră  gândurile rele scădem, iar dacă înmulțim gândurile cele bune ne ridicăm.                      
-
-                          Când ai ajuns la o viață curată, viață de nepătimitor, atunci ai ajuns și la rugăciunea curată.                       
-
-                          Dacă iubești pe cineva, îl iubești cu scăderile lui cu tot, cu patimi cu tot, cu răutăți cu tot.
-                          Dacă nu-l iubești, nu-l iubești nici cu calitățile lui, nu-l iubești nici cu virtuțile lui.                  
-
-                          Orice lucru în mâinile omului poate să fie şi bun şi rău. După cum îl foloseşti.
-                          
-                          Cineva care nu merge la biserică, să știe că nu crede în Dumnezeu ... sau credința lui este la  măsura superstiției.                     
-
-                          Toată lumea știe că viața de familie treabuie binecuvântată de Dumnezeu. Concubinajul este o improvizație.
-                          Nu e o mărturisire de credință, este o mărturisire de necredință.
-                          
-                          Prima dată dacă fumezi o ţigară, e păcat, iar dacă fumezi mai multe, e patimă.
-                          De ce? Pentru că e o practică nejustificată în existenţa umană. Nu-i ca şi când ai mânca.
-                          
-                          Prin gânduri ne înălțăm și tot prin gânduri coborâm.
-`
-    },
-    {
-        subjectName: "Dumitru Stăniloae",
-        citat: `Învățăturile Sfântului Preot Mărturisitor Dumitru Stăniloae
-
-                          Căsătoria e în același timp dragoste și ajutor, bucurie de celălalt și răbdare a lui.                   
-
-                          Cel mai frumos şi mai convingător discurs despre dragoste este imbrăţişarea!
-                          
-                          Religia nu e o teorie, ci un mod de-a fi.
-                          
-                          Crucea este puterea lui Hristos care, asumată de noi, poate transforma lumea în paradis.
-                          
-                          Blândeţea este sprijinul răbdării, uşa iubirii.
-                          
-                          Cel plin de frica lui Dumnezeu este plin de puterea Lui.
-                          
-                          Omul este un infinit în virtualitate, omul este făcut pentru infinit, dar nu este infinit în sine. Devine infinit în legătura cu Dumnezeu.
-                          
-                          Timpul este distanţa dintre chemarea lui Dumnezeu şi răspunsul tău.
-                          
-                          Iubirea cuprinde toate virtuţile şi este contrară tuturor păcatelor.                        
-
-                          A fi chip al lui Dumnezeu înseamnă a fi partener de dialog cu Dumnezeu.
-                          
-                          Iubirea lui Dumnezeu nu poate uita pe cel care a intrat o dată în dialog cu El.
-
-                          Sfintele Taine sunt lucrările invizibile ale lui Hristos săvârșite prin acte vizibile.
-                          
-                          Nașterea și creșterea de prunci, slujirea Bisericii și a societății, ca înfrânare a egoismului în doi, înseamnă o cruce.
-                          
-                          Istoria nu va ajunge la sfârșit prin ea însăși, ci prin voia lui Dumnezeu.
-`
-    },
-    {
-        subjectName: "Sofian Boghiu",
-        citat: `Învățăturile Sfântului Cuvios Mărturisitor Sofian Boghiu
-
-                          Pentru cel care este creștin, idealul este să se mântuiască, să dorească mântuirea.
-
-                          Canoanele nu sunt pedepse ci mijloace de îndreptare.
-                          
-                          Poți să te usuci și să mori de foame (în post), dar dacă ai răutate împotriva aproapelui tău și-l vorbești de rău când el nu e de față, zadarnic îți este postul.
-                          
-                          Un creștin adevărat este cel care se împărtășește de Tainele Bisericii, care își sfințește viața sa lăuntrică.
-                          
-                          Dumnezeu, care știe precis tot cursul vieții noastre, de când ne naștem și până murim, știe ce ne trebuie și ce nu ne trebuie, ce ne este de folos și ce ne este potrivnic.
-                          
-                          Rugăciunea trebuie făcută cu evlavie, cu inimă curată. Ea cere o anumită pregătire și supraveghere a simțurilor.
-                          
-                          Spovedania trebuie făcută fără să te ruşinezi a spune păcatul aşa cum l-ai făcut, adică arătând toată gravitatea lui.
-                          Să spui toate năravurile tale şi să nu arunci vina pe altul, ci să te învinovățeşti pe tine însuți.
-                          
-                          Să nu vii la Biserică ca să întoarcă alții capul după tine!
-                          
-                          Când dăruiești, să nu-ţi pară rău. Să dai cu bucurie că lângă tine e îngerul care te scrie în cartea cu fapte bune.
-                          Lui Dumnezeu nu-I plac îndoielile.
-                          
-                          Dumnezeu e drept şi bun şi vrea să fim şi noi la fel.
 `
     }
 ];
